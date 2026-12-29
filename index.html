@@ -779,6 +779,64 @@ a.inline-link:hover { border-color: var(--accent); }
 .dlbtn::after { display: none; }
 .cv-hero .cv-dl { grid-column: 1 / -1; margin-top: 28px; }
 @media (max-width: 560px) { .dlbtn span { display: none; } .dlbtn::before { content: "PDF"; } .dlbtn { margin-left: 4px; } }
+
+/* technical skills, extended */
+.skills li { align-items: start; }
+.sk-cat { align-items: flex-start; }
+.sk-cat > span { display: grid; row-gap: 3px; }
+.sk-cat small { font: 500 13px/1.3 var(--text); color: var(--accent); }
+.sk-body { display: grid; row-gap: 10px; min-width: 0; }
+.sk-body p { margin: 0; font-size: 15px; line-height: 1.5; }
+.sk-link { justify-self: start; font: 600 14.5px/1.4 var(--text); color: var(--accent); text-decoration: none; border-bottom: 1px solid currentColor; }
+.skills li.lead { background: var(--tint); box-shadow: inset 3px 0 0 var(--accent); padding: 16px 14px; }
+.print-only { display: none; }
+
+/* print version: source of Negin_Arvanloo_CV.pdf (A4) */
+@page { size: A4; margin: 9mm 10mm 8mm; }
+@media print {
+  html, body { background: #fff; font-size: 10px; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .print-only { display: block; }
+  .dots.print-only { display: grid; }
+  .snav, .strip, .cv-hero, .cv-id, .cv-body > figure, .gpa, .interests-fig, #cv-courses figure, .lang svg, .sk-cat svg, .pub-ic, .sk-link { display: none !important; }
+  .page { max-width: none; padding: 0; margin: 0; }
+  .cv-body { display: block; margin: 0; }
+  .js .anim *, .anim * { opacity: 1 !important; transform: none !important; animation: none !important; transition: none !important; }
+  .pr-top { display: flex; justify-content: space-between; font: 400 8px/1.3 var(--text); padding-bottom: 5px; border-bottom: 1px solid var(--line); color: var(--mute); }
+  .pr-top b { color: var(--ink); } .pr-top a { color: var(--accent); text-decoration: none; }
+  .pr-head p { margin: 0; } .pr-name { font: 600 21px/1.1 var(--display); letter-spacing: -.01em; margin-top: 8px !important; }
+  .pr-role { font: 600 10px/1.4 var(--text); color: var(--accent); margin-top: 3px !important; }
+  .pr-con { font: 400 9px/1.4 var(--text); margin: 3px 0 8px !important; } .pr-con a { text-decoration: none; }
+  .pr-head { border-bottom: 1.2px solid var(--ink); margin-bottom: 0; }
+  .cv-block { padding: 6px 0; border-top: 1px solid var(--line); column-gap: 10px; }
+  .pr-head + * + * .cv-block:first-of-type { border-top: 0; }
+  .cvh { position: static; grid-column: 1 / span 2; font-size: 9.5px; letter-spacing: .02em; }
+  .cvh i { font-size: 8px; margin-bottom: 3px; }
+  .cvc { grid-column: 3 / span 10; row-gap: 6px; }
+  .entry { grid-template-columns: 6.6rem minmax(0,1fr); column-gap: 10px; padding-bottom: 5px; break-inside: avoid; }
+  .entry .per { font-size: 9.5px; row-gap: 1px; } .entry .per small { font-size: 8.5px; }
+  .entry h4, .lname, .referee h4 { font-size: 11.5px; } .entry .org, .referee .org { font-size: 8px; letter-spacing: .06em; margin-top: 1px; }
+  .dots { margin-top: 3px; row-gap: 1px; } .cvc > .dots { margin-top: 0; }
+  .dots li, .contrib-list .dots li { font-size: 9.5px; line-height: 1.42; padding-left: 11px; max-width: none; } .dots li::before { width: 4px; height: 4px; top: .52em; }
+  .rank-chip, .status-chip { font-size: 7.5px; padding: 2px 6px; letter-spacing: .04em; vertical-align: 1px; }
+  .pub { display: block; padding: 7px 10px; break-inside: avoid; } .pub p { font-size: 9.5px; line-height: 1.42; } .pub .journal { font-size: 9.5px; }
+  .pub .journal span { display: inline; font-size: 9.5px; letter-spacing: 0; text-transform: none; margin-right: 6px; } .pub-text { row-gap: 4px; }
+  .contrib-list { padding-top: 4px; } .contrib-list > b { font-size: 9px; letter-spacing: .02em; }
+  .interests { display: grid !important; grid-template-columns: 1fr 1fr; gap: 1px 12px; }
+  .interests li { font: 400 9.5px/1.42 var(--text); padding: 0 0 0 11px; border: 0; position: relative; } .interests li::before { content: ""; position: absolute; left: 0; top: .52em; margin: 0; width: 4px; height: 4px; border-radius: 50%; background: var(--accent); }
+  .skills li, .skills li.lead { grid-template-columns: 11.5rem minmax(0,1fr); column-gap: 10px; padding: 4px 0; break-inside: avoid; } .skills li.lead { padding-left: 8px; }
+  .sk-cat { font-size: 9.5px; } .sk-cat small { font-size: 8.5px; } .sk-cat > span { row-gap: 0; }
+  .sk-body { row-gap: 1px; } .sk-body p { font-size: 9.5px; line-height: 1.42; }
+  .sk-tools { display: block; font: 400 9.5px/1.42 var(--text); } .sk-tools span, .sk-tools span.hl { display: inline; font: inherit; border: 0; padding: 0; background: none; color: var(--ink); } .sk-tools span + span::before { content: " · "; color: var(--accent); }
+  .honors, .referees { gap: 14px; } .honor { padding-top: 5px; row-gap: 3px; break-inside: avoid; } .hbig { font-size: 20px; } .hbig span { font-size: 8px; margin-left: 5px; } .honor p { font-size: 9.5px; line-height: 1.4; } .honor svg { max-width: 250px; }
+  .lval { font-size: 9.5px; } .lang { row-gap: 1px; } .langs { gap: 0 14px; }
+  .referee { padding: 6px 10px; row-gap: 1px; break-inside: avoid; border-top-width: 2px; } .referee .lab { font-size: 8px; } .referee dl { margin-top: 3px; row-gap: 0; grid-template-columns: 6rem minmax(0,1fr); font-size: 9.5px; } .referee dt { font-size: 8px; letter-spacing: .02em; text-transform: none; }
+  .honors, .referees { grid-template-columns: 1fr 1fr; } .langs { grid-template-columns: 1fr 1.6fr; }
+  .referee dl { grid-template-columns: 6.4rem minmax(0,1fr); } .referee dt { white-space: nowrap; }
+  #cv-skills { break-before: page; border-top: 0; }
+  .cv-block { zoom: 1.09; padding: 8px 0; } .pr-head { zoom: 1.09; }
+  .scroll-x { overflow: visible; }
+  .credit { display: none; }
+}
 </style>
 </head><body>
 <!-- shared symbols -->
@@ -822,8 +880,12 @@ a.inline-link:hover { border-color: var(--accent); }
 </svg>
 <!-- ===================== CV PAGE (#cv) ===================== -->
 <div class="view" id="view-cv">
-<nav class="snav" aria-label="CV sections"><div class="snav-in"><a class="backbtn" href="https://neginarwanlu.github.io/" data-site="research"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M13 7 H2 M7 2 L2 7 L7 12" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>Research</a><a class="snav-title" href="#cv">Negin Arvanloo <span>·</span> Curriculum vitae</a><ol><li><a class="lk" href="#cv-education" data-sec="cv-education"><i>01</i>Education</a></li><li><a class="lk" href="#cv-publication" data-sec="cv-publication"><i>02</i>Publication</a></li><li><a class="lk" href="#cv-research" data-sec="cv-research"><i>03</i>Research experience</a></li><li><a class="lk" href="#cv-interests" data-sec="cv-interests"><i>04</i>Research interests</a></li><li><a class="lk" href="#cv-skills" data-sec="cv-skills"><i>05</i>Tech skills</a></li><li><a class="lk" href="#cv-honors" data-sec="cv-honors"><i>06</i>Honors and awards</a></li><li><a class="lk" href="#cv-professional" data-sec="cv-professional"><i>07</i>Professional experience</a></li><li><a class="lk" href="#cv-courses" data-sec="cv-courses"><i>08</i>Selected courses</a></li><li><a class="lk" href="#cv-language" data-sec="cv-language"><i>09</i>Languages</a></li><li><a class="lk" href="#cv-references" data-sec="cv-references"><i>10</i>References</a></li></ol><a class="thbtn" href="https://neginarwanlu.github.io/#thesis" data-site="research" data-hash="thesis"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 9 C 4 7, 6 11, 9 9 S 13 7, 15 9 M3 5 A5 3 0 0 1 13 5 M11 3.5 L13 5 L11 6.5" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Master’s thesis</span></a><a class="cvbtn dlbtn" href="Negin_Arvanloo_CV.pdf" download="Negin_Arvanloo_CV.pdf"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5 V10.5 M4 7 L8 11 L12 7 M2.5 14.5 H13.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Download CV (PDF)</span></a></div></nav>
+<nav class="snav" aria-label="CV sections"><div class="snav-in"><a class="backbtn" href="https://neginarwanlu.github.io/" data-site="research"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M13 7 H2 M7 2 L2 7 L7 12" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>Research</a><a class="snav-title" href="#cv">Negin Arvanloo <span>·</span> Curriculum vitae</a><ol><li><a class="lk" href="#cv-education" data-sec="cv-education"><i>01</i>Education</a></li><li><a class="lk" href="#cv-publication" data-sec="cv-publication"><i>02</i>Publication</a></li><li><a class="lk" href="#cv-research" data-sec="cv-research"><i>03</i>Research experience</a></li><li><a class="lk" href="#cv-interests" data-sec="cv-interests"><i>04</i>Research interests</a></li><li><a class="lk" href="#cv-skills" data-sec="cv-skills"><i>05</i>Technical skills</a></li><li><a class="lk" href="#cv-honors" data-sec="cv-honors"><i>06</i>Honors and awards</a></li><li><a class="lk" href="#cv-professional" data-sec="cv-professional"><i>07</i>Professional experience</a></li><li><a class="lk" href="#cv-courses" data-sec="cv-courses"><i>08</i>Selected courses</a></li><li><a class="lk" href="#cv-language" data-sec="cv-language"><i>09</i>Languages</a></li><li><a class="lk" href="#cv-references" data-sec="cv-references"><i>10</i>References</a></li></ol><a class="thbtn" href="https://neginarwanlu.github.io/#thesis" data-site="research" data-hash="thesis"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 9 C 4 7, 6 11, 9 9 S 13 7, 15 9 M3 5 A5 3 0 0 1 13 5 M11 3.5 L13 5 L11 6.5" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Master’s thesis</span></a><a class="cvbtn dlbtn" href="Negin_Arvanloo_CV.pdf" download="Negin_Arvanloo_CV.pdf"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5 V10.5 M4 7 L8 11 L12 7 M2.5 14.5 H13.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Download CV (PDF)</span></a></div></nav>
 <main class="page" id="cv">
+<!-- print-only header: the downloadable PDF is printed from this page -->
+<div class="print-only pr-head"><div class="pr-top"><b>Negin Arvanloo</b><span>Curriculum vitae</span><a href="https://neginarwanlu.github.io/cv/">neginarwanlu.github.io/cv</a></div>
+<p class="pr-name">Negin Arvanloo</p><p class="pr-role">Civil Engineer | Water Resources &amp; Hydraulics</p>
+<p class="pr-con">Tehran, Iran · <a href="tel:+989106432346">+98 910 643 2346</a> · <a href="mailto:neginarwanlu@gmail.com">neginarwanlu@gmail.com</a> · LinkedIn: Negin Arvanloo</p></div>
 <header class="strip grid">
   <span class="lab s1">Negin Arvanloo</span>
   <span class="lab s2 mute">Civil Engineer | Water Resources &amp; Hydraulics</span>
@@ -854,35 +916,36 @@ a.inline-link:hover { border-color: var(--accent); }
 
   <!-- timeline overview -->
   <figure class="wide anim">
-  <div class="scroll-x"><svg class="fig fig-wide" viewBox="0 0 1000 360" role="img" aria-label="Timeline of education and experience from 2018: B.Sc. in Civil Engineering 2018 to 2022; structural designer for six months in 2022 to 2023; assistant project manager for six months in 2023 to 2024; M.Sc. in Water and Hydraulic Engineering from 2024, expected graduation December 2026; research assistant in February 2025; teaching assistant in Hydrodynamics from September 2025 to February 2026; research assistant from September 2025 to August 2026; publication under review in 2025.">
-    <g class="t-small"><text x="170" y="14">2018</text><text x="260" y="14">2019</text><text x="350" y="14">2020</text><text x="440" y="14">2021</text><text x="530" y="14">2022</text><text x="620" y="14">2023</text><text x="710" y="14">2024</text><text x="800" y="14">2025</text><text x="890" y="14">2026</text></g>
-    <path class="st thin ln" d="M170 22 V340 M260 22 V340 M350 22 V340 M440 22 V340 M530 22 V340 M620 22 V340 M710 22 V340 M800 22 V340 M890 22 V340"/>
-    <path class="st acc dash d" pathLength="1" style="--d:1800ms" d="M965.0 22 V340"/>
-    <text class="t-sq t-acc pop" style="--d:2000ms" x="965.0" y="14" text-anchor="middle">TODAY</text>
+  <div class="scroll-x"><svg class="fig fig-wide" viewBox="0 0 1000 360" role="img" aria-label="Timeline of education and experience from 2018: B.Sc. in Civil Engineering 2018 to 2022; structural designer for six months in 2022 to 2023; assistant project manager for six months in 2023 to 2024; M.Sc. in Water and Hydraulic Engineering from 2024, thesis defense scheduled for 28 January 2027, expected graduation February 2027; research assistant in February 2025; teaching assistant in Hydrodynamics from September 2025 to February 2026; research assistant from September 2025 to August 2026; publication under review in 2025.">
+    <g class="t-small"><text x="170" y="14">2018</text><text x="258" y="14">2019</text><text x="346" y="14">2020</text><text x="434" y="14">2021</text><text x="522" y="14">2022</text><text x="610" y="14">2023</text><text x="698" y="14">2024</text><text x="786" y="14">2025</text><text x="874" y="14">2026</text><text x="962" y="14">2027</text></g>
+    <path class="st thin ln" d="M170 22 V340 M258 22 V340 M346 22 V340 M434 22 V340 M522 22 V340 M610 22 V340 M698 22 V340 M786 22 V340 M874 22 V340 M962 22 V340"/>
+    
+    
     <text class="t-name" x="0" y="66">Education</text>
     <text class="t-name" x="0" y="146">Research</text>
     <text class="t-name" x="0" y="216">Teaching</text>
     <text class="t-name" x="0" y="276">Professional</text>
     <text class="t-name" x="0" y="330">Publication</text>
     <text class="t-cap pop" style="--d:200ms" x="170" y="44">B.Sc. in Civil Engineering · Azad Islamic University of Tehran</text>
-    <rect class="grow" style="--d:100ms" x="170" y="52" width="360" height="22" fill="var(--ink)"/>
-    <text class="t-white pop" style="--d:700ms" x="180" y="67" font-size="11.5" font-weight="600">2018 – 2022</text>
-    <rect class="grow" style="--d:500ms" x="710" y="52" width="255.0" height="22" fill="var(--accent)"/>
-    <rect x="965.0" y="52" width="7.5" height="22" fill="var(--bg)" stroke="var(--accent)" stroke-dasharray="2 2"/>
-    <text class="t-white pop" style="--d:1000ms" x="720" y="67" font-size="11.5" font-weight="600">2024 – Dec 2026, expected</text>
-    <text class="t-cap t-acc pop" style="--d:900ms" x="957.0" y="92" text-anchor="end">M.Sc. in Water &amp; Hydraulic Engineering · University of Tehran</text>
-    <rect class="grow" style="--d:900ms" x="807.5" y="132" width="7.5" height="22" fill="var(--accent)" fill-opacity=".55"/>
-    <text class="t-cap pop" style="--d:1100ms" x="799.5" y="147" text-anchor="end">Research Assistant · Feb 2025</text>
-    <rect class="grow" style="--d:1100ms" x="860.0" y="132" width="90.0" height="22" fill="var(--accent)"/>
-    <text class="t-cap t-acc pop" style="--d:1300ms" x="950.0" y="172" text-anchor="end">Research Assistant · Sep 2025 – Aug 2026</text>
-    <rect class="grow" style="--d:1250ms" x="860.0" y="202" width="45.0" height="22" fill="var(--ink)"/>
-    <text class="t-cap pop" style="--d:1400ms" x="852.0" y="217" text-anchor="end">Teaching Assistant · Hydrodynamics · Sep 2025 – Feb 2026</text>
-    <text class="t-cap pop" style="--d:1300ms" x="575" y="254" text-anchor="middle">Structural designer</text>
-    <rect class="grow" style="--d:1200ms" x="532" y="262" width="86" height="22" fill="url(#hatch)" stroke="var(--ink)" stroke-width="1"/>
-    <rect class="grow" style="--d:1350ms" x="622" y="262" width="86" height="22" fill="url(#hatch)" stroke="var(--ink)" stroke-width="1"/>
-    <text class="t-cap pop" style="--d:1450ms" x="665" y="302" text-anchor="middle">Assistant Project Manager</text>
-    <text class="t-sq pop" style="--d:1500ms" x="528" y="277" text-anchor="end">SIX MONTHS EACH</text>
-    <g class="pop" style="--d:1700ms"><path d="M845 316 L855 326 L845 336 L835 326 Z" fill="var(--accent)"/><text class="t-cap t-acc" x="830" y="331" text-anchor="end">Karamouz, Arvanloo et al. (2025) · under review</text></g>
+    <rect class="grow" style="--d:100ms" x="170" y="52" width="352.0" height="22" fill="var(--ink)"/>
+    <text class="t-white pop" style="--d:700ms" x="179.8" y="67" font-size="11.5" font-weight="600">2018 – 2022</text>
+    <rect class="grow" style="--d:500ms" x="698" y="52" width="278.7" height="22" fill="var(--accent)"/>
+    
+    <text class="t-white pop" style="--d:1000ms" x="707.8" y="67" font-size="11.5" font-weight="600">2024 – Feb 2027, expected</text>
+    <text class="t-cap t-acc pop" style="--d:900ms" x="976.9" y="92" text-anchor="end">M.Sc. in Water &amp; Hydraulic Engineering · University of Tehran</text>
+    <rect class="grow" style="--d:900ms" x="793.3" y="132" width="7.3" height="22" fill="var(--accent)" fill-opacity=".55"/>
+    <text class="t-cap pop" style="--d:1100ms" x="785.5" y="147" text-anchor="end">Research Assistant · Feb 2025</text>
+    <rect class="grow" style="--d:1100ms" x="844.7" y="132" width="88.0" height="22" fill="var(--accent)"/>
+    <text class="t-cap t-acc pop" style="--d:1300ms" x="932.7" y="172" text-anchor="end">Research Assistant · Sep 2025 – Aug 2026</text>
+    <rect class="grow" style="--d:1250ms" x="844.7" y="202" width="44.0" height="22" fill="var(--ink)"/>
+    <text class="t-cap pop" style="--d:1400ms" x="836.8" y="217" text-anchor="end">Teaching Assistant · Hydrodynamics · Sep 2025 – Feb 2026</text>
+    <text class="t-cap pop" style="--d:1300ms" x="566" y="254" text-anchor="middle">Structural designer</text>
+    <rect class="grow" style="--d:1200ms" x="524" y="262" width="84.1" height="22" fill="url(#hatch)" stroke="var(--ink)" stroke-width="1.0"/>
+    <rect class="grow" style="--d:1350ms" x="612" y="262" width="84.1" height="22" fill="url(#hatch)" stroke="var(--ink)" stroke-width="1.0"/>
+    <text class="t-cap pop" style="--d:1450ms" x="654" y="302" text-anchor="middle">Assistant Project Manager</text>
+    <text class="t-sq pop" style="--d:1500ms" x="520" y="277" text-anchor="end">SIX MONTHS EACH</text>
+    <g class="pop" style="--d:1600ms"><path d="M968.6 48 L974.6 42 L968.6 36 L962.6 42 Z" fill="var(--ink)"/><path class="st thin" d="M968.6 48 V74"/><text class="t-cap" x="954" y="46" text-anchor="end" style="fill:var(--ink)">Thesis defense scheduled · 28 Jan 2027</text></g>
+    <g class="pop" style="--d:1700ms"><path d="M830 316 L839.8 326 L830 336 L820.2 326 Z" fill="var(--accent)"/><text class="t-cap t-acc" x="815.3" y="331" text-anchor="end">Karamouz, Arvanloo et al. (2025) · under review</text></g>
     <defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#fff"/><path d="M0 0 V6" stroke="var(--ink)" stroke-width="1.6"/></pattern></defs>
   </svg></div>
   </figure>
@@ -892,13 +955,14 @@ a.inline-link:hover { border-color: var(--accent); }
     <h3 class="cvh"><i>01</i>Education</h3>
     <div class="cvc">
       <div class="entry">
-        <span class="per">2024 – 2026<small>Expected graduation: Dec 2026</small></span>
+        <span class="per">2024 – 2027<small>Expected graduation: February 2027</small></span>
         <div>
           <h4>M.Sc. in Water &amp; Hydraulic Engineering</h4>
           <span class="org">University of Tehran</span>
           <ul class="dots">
             <li><b>Thesis:</b> Conceptual design for river training and water recirculation, social and economic development implications in urban areas</li>
             <li><b>Supervisor:</b> Dr. Mohammad Karamouz</li>
+            <li><b>Thesis defense scheduled for 28 January 2027</b></li>
             <li><b>GPA:</b> 3.65 / 4 <span class="rank-chip">Ranked 3rd of 20</span></li>
           </ul>
         </div>
@@ -950,6 +1014,15 @@ a.inline-link:hover { border-color: var(--accent); }
   <div class="wide cv-block" id="cv-research">
     <h3 class="cvh"><i>03</i>Research experience</h3>
     <div class="cvc">
+      <div class="entry">
+        <span class="per">Ongoing</span>
+        <div><h4>Highwood River 2D Flood Modelling and Surrogate Research</h4><ul class="dots">
+          <li><b>HEC-RAS 2D workflow:</b> terrain and mesh preparation, breaklines, Manning’s roughness, boundary conditions and initial unsteady simulations, with the June 2013 flood as the historical reference.</li>
+          <li><b>Highway 543 bathymetry sensitivity:</b> investigating how the bridge-bed representation affects the model.</li>
+          <li><b>Proposed experiments:</b> paired baseline and intervention simulations for floodplain-reconnection designs.</li>
+          <li><b>Surrogate modelling:</b> CNN and U-Net prototypes were PyTorch practice. Highwood surrogate training and benchmarking are planned.</li>
+        </ul></div>
+      </div>
       <div class="entry">
         <span class="per">Sep 2025 – Aug 2026</span>
         <div><h4>Research Assistant</h4><ul class="dots"><li>Conceptual design and river training</li></ul></div>
@@ -1004,13 +1077,16 @@ a.inline-link:hover { border-color: var(--accent); }
 
   <!-- Software skills -->
   <div class="wide cv-block" id="cv-skills">
-    <h3 class="cvh"><i>05</i>Tech skills</h3>
+    <h3 class="cvh"><i>05</i>Technical skills</h3>
     <div class="cvc anim">
       <ul class="skills">
-        <li style="--d:0ms"><span class="sk-cat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6 L9 3 L15 6 L21 3 V18 L15 21 L9 18 L3 21 Z M9 3 V18 M15 6 V21"/></svg>GIS &amp; Spatial Analysis Software</span><span class="sk-tools"><span>ArcMap (ArcGIS)</span><span>Global Mapper</span></span></li>
-        <li style="--d:120ms"><span class="sk-cat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 14 C 5 11, 7 11, 10 14 S 15 17, 18 14 S 21 12, 22 12 M2 19 C 5 16, 7 16, 10 19 S 15 22, 18 19 M12 3 C 12 3 8 8 8 10 A4 4 0 0 0 16 10 C 16 8 12 3 12 3 Z"/></svg>Hydrologic &amp; Hydraulic Modeling Software</span><span class="sk-tools"><span class="hl">HEC-RAS</span><span>HEC-HMS</span></span></li>
-        <li style="--d:240ms"><span class="sk-cat"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="12" r="3"/><circle cx="6" cy="18" r="3"/><path d="M9 6 C 13 6, 15 8, 15.5 10 M15.5 14 C 15 16, 13 18, 9 18 M6 9 V15"/></svg>System Dynamics &amp; Simulation Software</span><span class="sk-tools"><span>Vensim</span></span></li>
-        <li style="--d:360ms"><span class="sk-cat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7 L3 12 L8 17 M16 7 L21 12 L16 17 M14 4 L10 20"/></svg>Programming Languages and Math Software</span><span class="sk-tools"><span>Python</span><span>Machine learning</span><span>MATLAB</span></span></li>
+        <li style="--d:0ms"><span class="sk-cat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7 L3 12 L8 17 M16 7 L21 12 L16 17 M14 4 L10 20"/></svg><span>Scientific Computing</span></span><div class="sk-body"><span class="sk-tools"><span>Python</span><span>MATLAB</span><span class="hl">PyTorch</span></span></div></li>
+        <li class="lead" style="--d:80ms"><span class="sk-cat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4 H8 V20 H3 Z M10 7 H14 V17 H10 Z M16 4 H21 V20 H16 Z"/></svg><span>Deep Learning<small>Hands-on practice</small></span></span><div class="sk-body"><p><b>Implemented CNN and U-Net prototypes in PyTorch.</b></p><span class="sk-tools"><span>Raster tensors</span><span>Encoder–decoder architectures</span><span>Skip connections</span><span>Patch extraction</span><span>Hydrograph encoding</span></span></div></li>
+        <li style="--d:160ms"><span class="sk-cat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 V4 M4 20 H20 M7 16 L11 11 L14 13 L19 6"/></svg><span>Machine Learning</span></span><div class="sk-body"><p>Supervised learning for regression and classification.</p><span class="sk-tools"><span>Feature engineering</span><span>Training and validation workflows</span><span>Model evaluation</span></span></div></li>
+        <li style="--d:240ms"><span class="sk-cat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5 H10 V10 H4 Z M14 5 H20 V10 H14 Z M9 15 H15 V20 H9 Z M7 10 V12.5 H17 V10 M12 12.5 V15"/></svg><span>Hydraulic Surrogate Architectures<small>Reviewed</small></span></span><div class="sk-body"><span class="sk-tools"><span>SGUnet</span><span>DeepONet / PI-DeepONet</span><span>mSWE-GNN</span><span>GINO</span><span>Multi-resolution neural operators</span><span>FloodSformer</span><span>Conditional diffusion</span></span><p>Statistical and machine-learning comparators reviewed: LSG, PCA–Gaussian process and Tweedie XGBoost.</p><a class="sk-link" href="https://neginarwanlu.github.io/#architectures" data-site="research" data-hash="architectures">See the architecture panels in the proposal →</a></div></li>
+        <li style="--d:320ms"><span class="sk-cat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 14 C 5 11, 7 11, 10 14 S 15 17, 18 14 S 21 12, 22 12 M2 19 C 5 16, 7 16, 10 19 S 15 22, 18 19 M12 3 C 12 3 8 8 8 10 A4 4 0 0 0 16 10 C 16 8 12 3 12 3 Z"/></svg><span>Hydraulic Modelling and GIS</span></span><div class="sk-body"><span class="sk-tools"><span class="hl">HEC-RAS 1D steady</span><span class="hl">HEC-RAS 2D unsteady</span><span>RAS Mapper</span><span>ArcGIS</span><span>HEC-GeoRAS</span></span><p>Terrain and mesh preparation, breaklines, roughness mapping and interpretation of spatial inundation outputs.</p></div></li>
+        <li style="--d:400ms"><span class="sk-cat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 19 C 8 19 8 5 12 5 C 16 5 16 19 22 19 M12 5 V19 M7 21 H17"/></svg><span>Uncertainty and Decision Analysis</span></span><div class="sk-body"><p>Applied in my master’s research:</p><span class="sk-tools"><span>Monte Carlo simulation</span><span>Multi-criteria assessment</span></span><p>Studied for the proposed Highwood experiments: deep ensembles, conformal prediction and active learning.</p></div></li>
+        <li style="--d:480ms"><span class="sk-cat"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="12" r="3"/><circle cx="6" cy="18" r="3"/><path d="M9 6 C 13 6, 15 8, 15.5 10 M15.5 14 C 15 16, 13 18, 9 18 M6 9 V15"/></svg><span>Additional Software</span></span><div class="sk-body"><span class="sk-tools"><span>HEC-HMS</span><span>Global Mapper</span><span>Vensim</span></span></div></li>
       </ul>
     </div>
   </div>
@@ -1083,6 +1159,7 @@ a.inline-link:hover { border-color: var(--accent); }
   <div class="wide cv-block" id="cv-courses">
     <h3 class="cvh"><i>08</i>Selected courses</h3>
     <div class="cvc">
+      <ul class="dots print-only"><li><b>Hydrodynamics</b> — Grade: 18 / 20 (4 / 4) · Ranked 1st of 16</li><li><b>Hydraulic structure design</b> — Grade: 17 / 20 (4 / 4)</li><li><b>Advanced Hydrology</b> — Grade: 16 / 20 (4 / 4)</li><li><b>Advanced Groundwater Hydrology</b> — Grade: 17.7 / 20 (4 / 4)</li><li><b>Climate Change</b> — Grade: 17.49 / 20 (4 / 4)</li></ul>
       <figure class="anim">
       <div class="scroll-x"><svg class="fig fig-wide" viewBox="0 0 990 270" role="img" aria-label="Selected course grades: Hydrodynamics 18 out of 20, ranked first of 16; Hydraulic structure design 17 out of 20; Advanced Hydrology 16 out of 20; Advanced Groundwater Hydrology 17.7 out of 20; Climate Change 17.49 out of 20. Each course is 4 out of 4 on the 4.0 scale.">
         <g class="t-sq"><text x="260" y="14" text-anchor="middle">0</text><text x="385" y="14" text-anchor="middle">5</text><text x="510" y="14" text-anchor="middle">10</text><text x="635" y="14" text-anchor="middle">15</text><text x="760" y="14" text-anchor="middle">20</text><text class="t-acc" x="812" y="14" text-anchor="middle">4.0 SCALE</text></g>
@@ -1120,7 +1197,7 @@ a.inline-link:hover { border-color: var(--accent); }
       <div class="langs anim">
         <div class="lang"><span class="lname">Persian</span><span class="lval">Native language</span>
           <svg class="fig" viewBox="0 0 300 30" aria-hidden="true"><rect x="0" y="10" width="300" height="10" fill="var(--tint)"/><rect class="grow" x="0" y="10" width="300" height="10" fill="var(--ink)"/></svg></div>
-        <div class="lang"><span class="lname">English</span><span class="lval">IELTS Academic (Mock Test): Overall Band 6.5 <span class="mute">(Official test planned for January 2027)</span></span>
+        <div class="lang"><span class="lname">English</span><span class="lval">IELTS Academic (mock test result): overall band 6.5 <span class="mute">(Official test planned for July 2027)</span></span>
           <svg class="fig" viewBox="0 0 560 74" role="img" aria-label="IELTS band scale from 0 to 9 with a marker at overall band 6.5 from a mock test.">
             <rect x="20" y="22" width="520" height="10" fill="var(--tint)"/>
             <rect class="grow" style="--d:100ms" x="20" y="22" width="375.6" height="10" fill="var(--accent)"/>
