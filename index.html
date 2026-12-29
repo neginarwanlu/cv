@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>Negin Arvanloo · Curriculum vitae</title>
-<meta name="description" content="Curriculum vitae of Negin Arvanloo, civil engineer in water resources and hydraulics (M.Sc., University of Tehran).">
+<meta name="description" content="Curriculum vitae of Negin Arvanloo, MSc student in Water and Hydraulic Engineering at the University of Tehran. Computational hydraulics, flood modelling and machine learning. Seeking funded PhD opportunities for 2028 entry.">
 <meta name="author" content="Negin Arvanloo">
 <script>
 /* ===== Links between the two sites =====
@@ -14,1213 +14,117 @@ window.SITE_LINKS = { research: 'https://neginarwanlu.github.io/', cv: 'https://
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300..700&display=swap">
 <style>
-:root {
-  --bg: #FFFFFF;
-  --ink: #122B39;
-  --mute: #526571;
-  --line: #D7E1E5;
-  --accent: #006D77;
-  --tint: #F0F6F7;
-  --text: "Inter", "Helvetica Neue", Arial, sans-serif;
-  --display: "Inter", "Helvetica Neue", Arial, sans-serif;
-  --col-gap: clamp(12px, 1.5vw, 22px);
-  --ease: cubic-bezier(.2,.7,.2,1);
-  color-scheme: light;
+:root { --bg: #fff; --ink: #122B39; --mute: #526571; --line: #D7E1E5; --accent: #006D77; --tint: #F0F6F7; --text: "Inter", "Helvetica Neue", Arial, sans-serif; --display: var(--text); --ease: cubic-bezier(.2,.7,.2,1); color-scheme: light; }
+* { box-sizing: border-box; } html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 400 17px/1.6 var(--text); -webkit-font-smoothing: antialiased; } a { color: inherit; }
+:root { --blue: #4F9BCB; --blue2: #BFDDEF; --blue-t: #1F6A9A; --warm: #B8652F; --warm-t: #96501F; --warm-bg: #FAF1E9; --paper: #F5F8F9; --teal2: #6FB3B8; --aqua: #8FD3D9; --w: 1240px; --gut: clamp(18px, 3.4vw, 48px); }
+b, strong { font-weight: 650; }
+.al { position: absolute; margin-top: -84px; }
+.in { max-width: calc(var(--w) + 2 * var(--gut)); margin: 0 auto; padding-inline: max(var(--gut), env(safe-area-inset-left, 0px)) max(var(--gut), env(safe-area-inset-right, 0px)); }
+button { font-family: var(--text); }
+:where(a, button, input, summary, [tabindex]):focus-visible { outline: 2.5px solid var(--accent); outline-offset: 3px; }
+.s-navy :where(a, button, input, summary):focus-visible { outline-color: var(--aqua); }
+.skip { position: absolute; left: -999px; top: 8px; z-index: 90; background: var(--ink); color: #fff; padding: 12px 18px; } .skip:focus { left: 12px; }
+/* navigation */
+.nav { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 50; background: #fff; border-bottom: 1px solid var(--line); }
+.nav .in { display: flex; align-items: center; justify-content: space-between; gap: 24px; min-height: 62px; }
+.brand { font: 650 17px/1 var(--text); letter-spacing: -.01em; text-decoration: none; padding: 10px 0; }
+.nav ul { list-style: none; display: flex; gap: clamp(16px, 2.2vw, 32px); margin: 0; padding: 0; }
+.nav li a { display: block; padding: 21px 0 19px; font: 500 15px/1.4 var(--text); text-decoration: none; border-bottom: 2.5px solid transparent; white-space: nowrap; }
+.nav li a:hover { color: var(--accent); } .nav li a[aria-current] { color: var(--accent); border-color: var(--accent); }
+.navb { display: none; }
+@media (max-width: 760px) {
+  .nav .in { min-height: 56px; position: relative; }
+  .navb { display: block; appearance: none; border: 1px solid var(--ink); background: #fff; color: var(--ink); font: 600 15px/1 var(--text); padding: 12px 16px; cursor: pointer; }
+  .navb[aria-expanded="true"] { background: var(--ink); color: #fff; }
+  .nav ul { display: none; position: absolute; left: 0; right: 0; top: 100%; background: #fff; border-bottom: 1px solid var(--ink); padding: 6px var(--gut) 14px; }
+  .nav ul.open { display: block; } .nav li a { padding: 13px 0; font-size: 17px; border-bottom: 1px solid var(--line); }
 }
-* { box-sizing: border-box; }
-html { scroll-behavior: smooth; }
-body { margin: 0; background: var(--bg); color: var(--ink); font: 400 17px/1.62 var(--text); -webkit-font-smoothing: antialiased; }
-a { color: inherit; }
-.page { max-width: 1320px; margin: 0 auto; padding-block: 22px 72px;
-  padding-left: max(clamp(18px, 3vw, 40px), env(safe-area-inset-left, 0px));
-  padding-right: max(clamp(18px, 3vw, 40px), env(safe-area-inset-right, 0px)); }
-.grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: var(--col-gap); }
-.lab { font: 400 12px/1.35 var(--text); letter-spacing: .01em; color: var(--ink); }
-.mute { color: var(--mute); }
-svg text { font-family: var(--text); }
-a:focus-visible, summary:focus-visible { outline: 1.5px solid var(--accent); outline-offset: 4px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 46px; padding: 11px 20px; border: 1.5px solid var(--ink); background: #fff; color: var(--ink); font: 600 16px/1.2 var(--text); text-decoration: none; cursor: pointer; transition: background .18s, color .18s, border-color .18s; }
+.btn:hover { background: var(--ink); color: #fff; } .btn.pri { background: var(--accent); border-color: var(--accent); color: #fff; } .btn.pri:hover { background: var(--ink); border-color: var(--ink); }
+.tl { font-weight: 600; font-size: 16px; color: var(--accent); text-underline-offset: 4px; padding: 11px 4px; }
+@media (max-width: 760px) { .nav nav { width: 0; } .navb { margin-left: auto; } .nav .in { gap: 0; } }
+@media (min-width: 1700px) { :root { --w: 1360px; } }
 
-/* sticky section navigation */
-body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); background: var(--bg); z-index: 60; }
-.snav { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 50; background: rgba(255,255,255,.96); backdrop-filter: blur(6px); border-bottom: 1px solid var(--line); }
-.snav-in { max-width: 1320px; margin: 0 auto; display: flex; align-items: center; gap: 24px; padding-block: 12px;
-  padding-left: max(clamp(18px, 3vw, 40px), env(safe-area-inset-left, 0px)); padding-right: max(clamp(18px, 3vw, 40px), env(safe-area-inset-right, 0px)); }
-.snav-title { font: 600 13px/1 var(--display); text-transform: uppercase; white-space: nowrap; color: var(--ink); text-decoration: none; }
-.snav-title span { color: var(--accent); }
-.snav ol { list-style: none; margin: 0 0 0 auto; padding: 0; display: flex; gap: 18px; overflow-x: auto; scrollbar-width: none; min-width: 0; }
-.snav ol::-webkit-scrollbar { display: none; }
-.snav a.lk { display: inline-flex; gap: 6px; align-items: baseline; white-space: nowrap; font: 400 12px/1 var(--text); color: var(--ink); text-decoration: none; padding-block: 4px; border-bottom: 1px solid transparent; transition: color .2s ease, border-color .2s ease; }
-.snav a.lk i { font-style: normal; font-size: 10px; color: var(--mute); }
-.snav a.lk:hover, .snav a.lk.on { color: var(--accent); border-bottom-color: var(--accent); }
-.snav a.lk.on i { color: var(--accent); }
-section, .unit, #top { scroll-margin-top: 64px; }
-main.page { scroll-margin-top: 120px; }
-
-/* header strip */
-.strip { align-items: center; row-gap: 6px; }
-.strip .s1 { grid-column: 1 / span 3; font-weight: 600; }
-.strip .s2 { grid-column: 3 / span 4; }
-.strip .s3 { grid-column: 7 / span 2; }
-.strip .s4 { grid-column: 9 / span 4; justify-self: end; display: flex; align-items: center; gap: 16px; white-space: nowrap; }
-.strip .s4 a { text-decoration: none; border-bottom: 1px solid var(--line); padding-bottom: 2px; transition: color .2s, border-color .2s; }
-.strip .s4 a:hover { color: var(--accent); border-color: var(--accent); }
-
-/* D1 — three themes */
-.qwrap { margin-top: 52px; }
-.qmeta { display: flex; justify-content: space-between; gap: 16px; padding-bottom: 12px; border-bottom: 1px solid var(--line); }
-.qs { list-style: none; margin: 0; padding: 28px 0 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: var(--col-gap); }
-.q { display: grid; row-gap: 10px; align-content: start; }
-.q .idx { font: 400 11px/1 var(--text); color: var(--mute); }
-.picto { width: min(180px, 100%); height: auto; aspect-ratio: 160 / 110; color: var(--ink); margin-block: 8px 6px; transition: color .25s ease; overflow: visible; }
-.qname { font: 600 clamp(17px, 1.6vw, 22px)/1 var(--display); letter-spacing: -.01em; text-transform: uppercase; transition: color .25s ease; }
-.cap { font: 400 12.5px/1.45 var(--text); color: var(--mute); max-width: 34ch; }
-.q:hover .picto, .q:hover .qname { color: var(--accent); }
-.p-lab { font-size: 7.5px; letter-spacing: .08em; text-transform: uppercase; fill: var(--mute); }
-.p-lab.acc { fill: var(--accent); }
-
-/* hero title */
-.title-row { margin-top: clamp(56px, 8vw, 116px); align-items: start; }
-.eyebrow { grid-column: 1 / -1; margin-bottom: 18px; color: var(--accent); }
-.display { font: 600 clamp(44px, 8.4vw, 128px)/.88 var(--display); letter-spacing: -.045em; text-transform: uppercase; margin: 0; }
-.title-row .display { grid-column: 1 / span 11; }
-.display .ln { display: block; }
-.display em { font-style: normal; color: var(--accent); }
-.rtitle { grid-column: 1 / span 8; margin: 34px 0 0; font: 600 clamp(17px, 1.6vw, 22px)/1.25 var(--text); letter-spacing: -.01em; }
-.subt { grid-column: 1 / span 8; margin: 8px 0 0; font: 400 clamp(16px, 1.35vw, 19px)/1.45 var(--text); color: var(--mute); max-width: 62ch; }
-.byline { grid-column: 9 / span 4; justify-self: end; text-align: right; display: grid; row-gap: 4px; margin-top: 34px; align-self: start; }
-
-/* lead rows */
-.lead-row { margin-top: clamp(52px, 7vw, 100px); align-items: start; }
-.arrow { grid-column: 1 / span 1; width: clamp(34px, 3.6vw, 56px); height: auto; color: var(--ink); }
-.lead-lab { grid-column: 2 / span 2; padding-top: 3px; }
-.lead-stack { grid-column: 4 / span 7; display: grid; row-gap: 1em; }
-.block { margin: 0; font: 500 clamp(17px, 1.45vw, 20px)/1.5 var(--text); letter-spacing: -.005em; text-wrap: pretty; max-width: 64ch; }
-.lead-stack p.block + p.block { font-weight: 400; }
-.ctas { display: flex; flex-wrap: wrap; gap: 12px 28px; margin-top: 8px; }
-.cta { display: inline-flex; align-items: center; gap: 10px; text-decoration: none; font: 600 14px/1 var(--text); text-transform: uppercase; letter-spacing: .03em; padding: 14px 18px; border: 1px solid var(--ink); transition: background .2s, color .2s, border-color .2s; }
-.cta.pri { background: var(--accent); border-color: var(--accent); color: #fff; }
-.cta:hover { background: var(--ink); border-color: var(--ink); color: #fff; }
-.cta svg { width: 14px; height: 14px; }
-
-/* at a glance notes */
-.glance { margin-top: clamp(56px, 7vw, 96px); }
-.glance-head { align-items: baseline; padding-bottom: 14px; border-bottom: 1px solid var(--ink); }
-.glance-head h2 { grid-column: 1 / span 5; margin: 0; font: 600 clamp(22px, 2.2vw, 32px)/1.05 var(--display); text-transform: uppercase; letter-spacing: -.02em; }
-.glance-head .gl { grid-column: 6 / span 7; display: grid; row-gap: .6em; }
-.glance-head .gl p { margin: 0; font-size: 16px; line-height: 1.55; max-width: 66ch; }
-.themes { display: grid; grid-template-columns: 1fr 2fr; gap: var(--col-gap); padding-block: 16px; border-bottom: 1px solid var(--line); }
-.themes div { display: grid; row-gap: 4px; }
-.themes b { font: 600 18px/1.25 var(--text); }
-.notes { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); column-gap: var(--col-gap); }
-.notes li { border-bottom: 1px solid var(--line); }
-details > summary { list-style: none; cursor: pointer; }
-details > summary::-webkit-details-marker { display: none; }
-.pm { flex: none; width: 18px; height: 18px; position: relative; }
-.pm::before, .pm::after { content: ""; position: absolute; left: 3px; right: 3px; top: 8.5px; height: 1.25px; background: currentColor; transition: transform .3s var(--ease); }
-.pm::after { transform: rotate(90deg); }
-details[open] > summary .pm::after { transform: rotate(0deg); }
-.note summary { display: flex; justify-content: space-between; gap: 12px; padding: 16px 0 14px; align-items: start; }
-.note summary span.t { display: grid; row-gap: 4px; }
-.note summary small { font: 400 11px/1.2 var(--text); letter-spacing: .1em; text-transform: uppercase; color: var(--mute); }
-.note summary strong { font: 600 16px/1.3 var(--text); }
-.note summary:hover strong, .note summary:hover .pm { color: var(--accent); }
-.note ul { margin: 0 0 18px; padding: 0; list-style: none; display: grid; row-gap: 4px; }
-.note ul li { border: 0; font-size: 15.5px; line-height: 1.5; padding-left: 16px; position: relative; }
-.note ul li::before { content: ""; position: absolute; left: 0; top: .72em; width: 7px; height: 1.25px; background: var(--accent); }
-
-/* claim band */
-.claim { margin-top: clamp(72px, 10vw, 150px); padding-block: clamp(36px, 5vw, 64px); border-block: 1px solid var(--line); }
-.claim .display { font-size: clamp(30px, 4vw, 62px); line-height: .92; display: grid; grid-template-columns: repeat(12, minmax(0,1fr)); column-gap: var(--col-gap); }
-.claim .w1 { grid-column: 1 / -1; }
-.claim .w2 { grid-column: 3 / -1; color: var(--accent); }
-
-/* units */
-.units { margin-top: clamp(72px, 9vw, 130px); }
-.unit { border-top: 1px solid var(--line); padding-block: 18px clamp(56px, 7vw, 104px); }
-.unit-head { align-items: baseline; }
-.unit-head .lab { grid-column: 1 / span 3; }
-.unit-head .lab b { font-weight: 400; color: var(--accent); margin-right: 8px; }
-.unit-title { grid-column: 4 / span 7; margin: 0; font: 600 clamp(28px, 3.3vw, 46px)/1.02 var(--display); letter-spacing: -.03em; text-transform: uppercase; text-wrap: balance; }
-.unit-head .cf { grid-column: 11 / span 2; justify-self: end; text-align: right; }
-.unit-body { margin-top: clamp(36px, 4.5vw, 64px); row-gap: clamp(40px, 5vw, 72px); align-items: start; }
-.prose { grid-column: 4 / span 5; min-width: 0; display: grid; row-gap: 1em; }
-.prose p { margin: 0; font: 400 17px/1.65 var(--text); max-width: 64ch; text-wrap: pretty; }
-.prose h3 { margin: .8em 0 0; font: 600 13px/1.3 var(--text); text-transform: uppercase; letter-spacing: .05em; color: var(--accent); }
-.prose h3:first-child { margin-top: 0; }
-.prose .key { font-weight: 500; }
-.prose .small { font-size: 14px; line-height: 1.55; color: var(--mute); }
-.side { grid-column: 9 / span 4; min-width: 0; display: grid; row-gap: 36px; }
-.wide { grid-column: 1 / -1; min-width: 0; }
-.prose-full { grid-column: 4 / span 8; }
-a.cite { color: var(--accent); text-decoration: none; font-size: .86em; }
-a.cite:hover { text-decoration: underline; }
-
-.statement { grid-column: 4 / span 8; margin: 0; padding: 22px 0 22px 22px; border-left: 3px solid var(--accent); background: linear-gradient(90deg, var(--tint), rgba(240,246,247,0)); font: 600 clamp(19px, 1.8vw, 25px)/1.35 var(--text); letter-spacing: -.01em; text-wrap: balance; }
-.statement span { display: block; margin-bottom: 8px; font: 400 11px/1.2 var(--text); letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
-
-figure { margin: 0; }
-.fig { display: block; width: 100%; height: auto; overflow: visible; }
-.scroll-x { overflow-x: auto; -webkit-overflow-scrolling: touch; }
-.capline { display: flex; justify-content: space-between; gap: 16px; margin-top: 12px; padding-top: 8px; border-top: 1px solid var(--line);
-  font: 400 10.5px/1.45 var(--text); letter-spacing: .12em; text-transform: uppercase; color: var(--mute); }
-.capline span:last-child { text-align: right; color: var(--accent); }
-
-/* diagram strokes */
-.st { fill: none; stroke: currentColor; stroke-width: 1.25; stroke-linecap: round; stroke-linejoin: round; }
-.st.thin { stroke-width: 1; }
-.st.bold { stroke-width: 2; }
-.st.acc { stroke: var(--accent); }
-.st.ln { stroke: var(--line); }
-.st.mu { stroke: var(--mute); }
-.st.dash { stroke-dasharray: 3 4; }
-.dot { fill: currentColor; stroke: none; }
-.node { fill: var(--bg); stroke: currentColor; stroke-width: 1.25; }
-.box { fill: var(--bg); stroke: var(--ink); stroke-width: 1.25; }
-.box.acc { stroke: var(--accent); }
-.box.fill { fill: var(--accent); stroke: var(--accent); }
-.box.tint { fill: var(--tint); stroke: var(--accent); stroke-width: 1.5; }
-.box.ghost { stroke-dasharray: 4 4; stroke: var(--mute); }
-.t-name { font-size: 13px; font-weight: 600; letter-spacing: .02em; text-transform: uppercase; fill: var(--ink); }
-.t-box { font-size: 13.5px; font-weight: 600; fill: var(--ink); }
-.t-cap { font-size: 11.5px; fill: var(--mute); }
-.t-small { font-size: 10px; letter-spacing: .12em; text-transform: uppercase; fill: var(--mute); }
-.t-sq { font-size: 9.5px; letter-spacing: .12em; fill: var(--mute); }
-.t-body { font-size: 13px; fill: var(--ink); }
-.t-acc { fill: var(--accent); }
-.t-white { fill: #fff; }
-.strip-fill { fill: var(--accent); opacity: .08; }
-
-/* D3 + DTM */
-.dtm { margin: 0; }
-.dtm-frame { position: relative; aspect-ratio: 4 / 3; background: var(--tint); border: 1px solid var(--line); display: grid; place-items: center; text-align: center; padding: 24px; }
-.dtm-frame img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; background: #fff; }
-.dtm-frame .ph { display: grid; row-gap: 8px; justify-items: center; color: var(--mute); font-size: 13px; line-height: 1.45; max-width: 30ch; }
-.dtm-frame .ph svg { width: 54px; height: 54px; color: var(--accent); }
-.dtm-frame .crn { position: absolute; width: 16px; height: 16px; border: 1.25px solid var(--ink); }
-.dtm-frame .crn.a { top: 10px; left: 10px; border-right: 0; border-bottom: 0; }
-.dtm-frame .crn.b { top: 10px; right: 10px; border-left: 0; border-bottom: 0; }
-.dtm-frame .crn.c { bottom: 10px; left: 10px; border-right: 0; border-top: 0; }
-.dtm-frame .crn.d { bottom: 10px; right: 10px; border-left: 0; border-top: 0; }
-.dtm figcaption.long { margin-top: 12px; padding-top: 8px; border-top: 1px solid var(--line); font-size: 13.5px; line-height: 1.5; }
-.dtm figcaption.long b { font-weight: 600; }
-.dtm figcaption.long span { display: block; margin-top: 4px; color: var(--mute); font-size: 12.5px; }
-
-.status { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); column-gap: var(--col-gap); border-top: 1px solid var(--ink); }
-.status > li { padding-top: 16px; display: grid; row-gap: 10px; align-content: start; }
-.status .sh { display: flex; align-items: center; gap: 10px; font: 600 14px/1.2 var(--text); text-transform: uppercase; letter-spacing: .04em; }
-.status .sh svg { width: 20px; height: 20px; flex: none; }
-.status ul { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
-.status ul li { padding-block: 9px; border-bottom: 1px solid var(--line); font-size: 15.5px; line-height: 1.45; }
-
-/* D4 — questions */
-.mainq-lab { grid-column: 1 / -1; margin-bottom: 14px; color: var(--accent); }
-.mainq { max-width: 1100px; margin: 0; font: 600 clamp(22px, 2.5vw, 36px)/1.2 var(--display); letter-spacing: -.02em; text-wrap: balance; }
-.rqs { grid-column: 1 / -1; list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); column-gap: var(--col-gap); position: relative; }
-.rqs::before { content: ""; position: absolute; left: 0; right: 0; top: 7px; height: 1.25px; background: var(--ink); transform-origin: left; }
-.rq { position: relative; padding: 30px 22px 24px; display: grid; row-gap: 12px; align-content: start; border: 1px solid var(--line); border-top: 0; background: var(--bg); }
-.rq::before { content: ""; position: absolute; left: 22px; top: 0; width: 15px; height: 15px; border-radius: 50%; background: var(--ink); }
-.rq::after { content: ""; position: absolute; left: 50%; bottom: -29px; width: 1.25px; height: 28px; background: var(--line); }
-.rq.main { background: var(--tint); border-color: var(--accent); }
-.rq.main::before { background: var(--accent); box-shadow: 0 0 0 5px rgba(0,109,119,.16); }
-.rq.main::after { background: var(--accent); }
-.rq .tagrow { display: flex; justify-content: space-between; gap: 10px; align-items: baseline; }
-.rq .k { font: 500 clamp(30px, 3vw, 44px)/1 var(--display); letter-spacing: -.03em; }
-.rq .k em { font-style: normal; color: var(--accent); }
-.rq .role { font: 600 11px/1.2 var(--text); text-transform: uppercase; letter-spacing: .12em; color: var(--mute); }
-.rq.main .role { color: var(--accent); }
-.chip { display: inline-block; font: 500 10px/1 var(--text); letter-spacing: .1em; text-transform: uppercase; color: var(--mute); border: 1px solid var(--line); padding: 5px 7px; border-radius: 999px; background: var(--bg); white-space: nowrap; }
-.rq h3 { margin: 0; font: 600 20px/1.2 var(--text); letter-spacing: -.01em; }
-.rq .picto2 { width: 140px; height: auto; color: var(--ink); overflow: visible; }
-.rq .short { margin: 0; font: 500 15px/1.5 var(--text); }
-.rq .full { margin: 0; font: 400 15px/1.6 var(--text); color: var(--ink); }
-.rq details { border-top: 1px solid var(--line); }
-.rq.main details { border-color: rgba(0,109,119,.3); }
-.rq summary { display: flex; justify-content: space-between; align-items: center; padding: 12px 0 2px; font: 600 12px/1 var(--text); text-transform: uppercase; letter-spacing: .1em; color: var(--accent); }
-.rq details p { margin: 10px 0 0; font-size: 15px; line-height: 1.6; }
-.evalstrip { grid-column: 1 / -1; margin-top: 28px; display: flex; flex-wrap: wrap; align-items: center; gap: 10px 22px; padding: 16px 20px; background: var(--ink); color: #fff; }
-.evalstrip .el { font: 600 11px/1.2 var(--text); text-transform: uppercase; letter-spacing: .14em; color: #8FD3D9; }
-.evalstrip ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px 22px; }
-.evalstrip li { font: 500 15px/1.3 var(--text); display: flex; align-items: center; gap: 22px; }
-.evalstrip li + li::before { content: ""; width: 4px; height: 4px; border-radius: 50%; background: #8FD3D9; margin-left: -12px; margin-right: -10px; }
-
-/* methodology */
-.d5-mob { display: none; }
-.formula { display: inline-block; font: 500 16px/1.4 var(--text); padding: 10px 14px; background: var(--tint); border-left: 3px solid var(--accent); }
-.formula sub { font-size: .7em; }
-.wplist { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--ink); }
-.wplist > li { border-bottom: 1px solid var(--line); }
-.wp summary { display: grid; grid-template-columns: 5.6em minmax(0,1fr) 24px; column-gap: 18px; padding-block: 20px; align-items: start; }
-.wp .w { font: 600 22px/1 var(--display); letter-spacing: -.02em; }
-.wp .w small { display: block; margin-top: 8px; font: 500 10.5px/1.4 var(--text); color: var(--mute); letter-spacing: .1em; text-transform: uppercase; }
-.wp h3 { margin: 0 0 6px; font: 600 18px/1.3 var(--text); }
-.wp .lede { margin: 0; font: 400 16px/1.55 var(--text); color: var(--mute); max-width: 76ch; }
-.wp summary .pm { margin-top: 4px; }
-.wp summary:hover h3, .wp summary:hover .pm { color: var(--accent); }
-.wp.acc .w { color: var(--accent); }
-.wp-body { display: grid; grid-template-columns: 5.6em minmax(0,1fr) 24px; column-gap: 18px; padding-bottom: 26px; }
-.wp-body > div { grid-column: 2; display: grid; row-gap: .9em; max-width: 80ch; }
-.wp-body p { margin: 0; font-size: 16.5px; line-height: 1.65; }
-.wp-body .oe { display: grid; grid-template-columns: 7.5em minmax(0,1fr); column-gap: 14px; padding-top: 10px; border-top: 1px solid var(--line); font-size: 15.5px; line-height: 1.55; }
-.wp-body .oe b { font: 600 11px/1.9 var(--text); text-transform: uppercase; letter-spacing: .12em; color: var(--accent); }
-.wp-tools { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; margin-bottom: 12px; }
-.textbtn { white-space: nowrap; appearance: none; border: 0; background: none; padding: 0; font: 500 12px/1 var(--text); letter-spacing: .1em; text-transform: uppercase; color: var(--accent); cursor: pointer; border-bottom: 1px solid currentColor; padding-bottom: 3px; }
-
-/* D7 — contributions */
-.contrib { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--ink); }
-.contrib li { display: grid; grid-template-columns: 3em minmax(0, 4fr) minmax(0, 5fr) minmax(0, 3.4fr); column-gap: var(--col-gap); padding-block: 20px; border-bottom: 1px solid var(--line); align-items: start; }
-.contrib .n { font: 500 30px/1 var(--display); color: var(--accent); letter-spacing: -.03em; }
-.contrib h3 { margin: 0; font: 600 18px/1.3 var(--text); }
-.contrib p { margin: 0; font: 400 16px/1.55 var(--text); }
-.contrib .ev { display: flex; align-items: center; gap: 10px; font: 500 14px/1.35 var(--text); color: var(--accent); }
-.contrib .ev svg { width: 46px; height: 12px; flex: none; overflow: visible; }
-
-/* D8 — timeline */
-.years { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--ink); }
-.years li { display: grid; grid-template-columns: 6rem minmax(0, 1.5fr) minmax(0, 1fr); column-gap: var(--col-gap); padding-block: 12px; border-bottom: 1px solid var(--line); font: 400 15.5px/1.5 var(--text); }
-.years li.hd { font: 500 10.5px/1.4 var(--text); letter-spacing: .12em; text-transform: uppercase; color: var(--mute); padding-block: 10px; }
-.years b { font-weight: 600; }
-.years .ms { color: var(--accent); }
-
-/* references + contact */
-.refs { grid-column: 4 / span 8; margin: 0; padding: 0; list-style: none; display: grid; row-gap: 12px; counter-reset: r; }
-.refs li { display: grid; grid-template-columns: 2.6em minmax(0,1fr); font: 400 14.5px/1.55 var(--text); scroll-margin-top: 90px; }
-.refs li .rn { color: var(--accent); font-weight: 500; }
-.refs li:target { background: var(--tint); }
-.refs a { color: var(--accent); text-decoration: none; word-break: break-word; }
-.refs a:hover { text-decoration: underline; }
-.refnote { grid-column: 4 / span 8; margin: 0; font-size: 14px; color: var(--mute); }
-.contact { grid-column: 1 / -1; margin-top: 24px; padding-top: 24px; border-top: 1px solid var(--ink); }
-.contact .nm { grid-column: 1 / span 3; font: 600 22px/1.15 var(--display); text-transform: uppercase; letter-spacing: -.01em; }
-.contact .nm span { display: block; margin-top: 8px; font: 400 13px/1.4 var(--text); text-transform: none; letter-spacing: 0; color: var(--mute); }
-.contact .ri { grid-column: 4 / span 5; margin: 0; font-size: 16px; line-height: 1.6; }
-.contact .ri b { display: block; font: 500 10.5px/1.4 var(--text); letter-spacing: .12em; text-transform: uppercase; color: var(--mute); margin-bottom: 6px; }
-.contact .lk2 { grid-column: 9 / span 4; display: grid; row-gap: 8px; align-content: start; }
-.contact .lk2 b { font: 500 10.5px/1.4 var(--text); letter-spacing: .12em; text-transform: uppercase; color: var(--mute); }
-.pending { font-size: 15px; color: var(--mute); border-bottom: 1px solid var(--line); padding-bottom: 6px; display: flex; justify-content: space-between; gap: 12px; }
-.pending i { font-style: normal; font-size: 11px; letter-spacing: .1em; text-transform: uppercase; }
-
-.credit { margin-top: 40px; padding-top: 12px; border-top: 1px solid var(--line); display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap;
-  font: 400 10.5px/1.4 var(--text); letter-spacing: .12em; text-transform: uppercase; color: var(--mute); }
-
-/* motion: the page is complete at rest; motion only when JS is on and allowed */
-@media (prefers-reduced-motion: no-preference) {
-  .title-row > *, .lead-row.hero > * { animation: rise 1s var(--ease) both; animation-delay: var(--d, 0ms); }
-  @keyframes rise { from { opacity: 0; transform: translateY(26px); } }
-  .js .anim .d { stroke-dasharray: 1; stroke-dashoffset: 1; }
-  .js .anim.in .d { stroke-dashoffset: 0; transition: stroke-dashoffset 1.2s var(--ease) var(--d, 0ms); }
-  .js .anim .pop { opacity: 0; transform: translateY(6px); transform-box: fill-box; }
-  .js .anim.in .pop { opacity: 1; transform: none; transition: opacity .6s ease var(--d, 0ms), transform .6s var(--ease) var(--d, 0ms); }
-  .js .anim .strip-fill { opacity: 0; }
-  .js .anim.in .strip-fill { animation: flag 2.6s ease var(--d, 0ms) both; }
-  @keyframes flag { 0% { opacity: 0; } 35% { opacity: .5; } 60% { opacity: .1; } 80% { opacity: .38; } 100% { opacity: .08; } }
-  .js .anim .rqs::before { transform: scaleX(0); }
-  .js .anim.in .rqs::before { transform: scaleX(1); transition: transform 1.4s var(--ease) .1s; }
-  .js .anim .rq { opacity: 0; transform: translateY(14px); }
-  .js .anim.in .rq { opacity: 1; transform: none; transition: opacity .7s ease, transform .7s var(--ease); }
-  .js .anim.in .rq:nth-child(2) { transition-delay: .25s; }
-  .js .anim.in .rq:nth-child(3) { transition-delay: .5s; }
-  .js .anim .evalstrip { opacity: 0; }
-  .js .anim.in .evalstrip { opacity: 1; transition: opacity .8s ease .9s; }
-  .js .anim .contrib li { opacity: 0; transform: translateX(-10px); }
-  .js .anim.in .contrib li { opacity: 1; transform: none; transition: opacity .6s ease var(--d,0ms), transform .6s var(--ease) var(--d,0ms); }
-  /* D1 pictograms */
-  .picto .flow { stroke-dasharray: 1; stroke-dashoffset: 1; animation: drawloop 7s var(--ease) infinite; }
-  @keyframes drawloop { 0% { stroke-dashoffset: 1; opacity: 1; } 40% { stroke-dashoffset: 0; } 82% { stroke-dashoffset: 0; opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
-  .picto .lvL { animation: setL 6s ease-in-out infinite alternate; }
-  .picto .lvR { animation: setR 6s ease-in-out infinite alternate; }
-  @keyframes setL { 0%, 25% { transform: translateX(0); } 75%, 100% { transform: translateX(-12px); } }
-  @keyframes setR { 0%, 25% { transform: translateX(0); } 75%, 100% { transform: translateX(12px); } }
-  .picto .hop { animation: hop 8s var(--ease) infinite; }
-  @keyframes hop { 0%, 14% { transform: translate(44px, 70px); } 26%, 40% { transform: translate(116px, 22px); } 52%, 92% { transform: translate(92px, 46px); } 100% { transform: translate(44px, 70px); } }
-  .picto .sel { animation: sel 8s ease infinite; }
-  @keyframes sel { 0%, 50% { opacity: .15; } 56%, 92% { opacity: 1; } 100% { opacity: .15; } }
-  .pulse { transform-box: fill-box; transform-origin: center; animation: pulse 2.6s ease-out infinite; }
-  @keyframes pulse { 0% { transform: scale(.7); opacity: .9; } 100% { transform: scale(1.6); opacity: 0; } }
-  .ring { transform-box: fill-box; transform-origin: center; animation: turn 30s linear infinite; }
-  @keyframes turn { to { transform: rotate(360deg); } }
-  .contrib .ev .aw { stroke-dasharray: 1; stroke-dashoffset: 1; }
-  .js .anim.in .contrib .ev .aw { stroke-dashoffset: 0; transition: stroke-dashoffset 1s var(--ease) calc(var(--d,0ms) + 300ms); }
+main h1, main h2, main h3, main p, main ul, main dl, main dd, main ol, figure { margin: 0; } main ul, main ol { padding: 0; list-style: none; } main p, main li { text-wrap: pretty; } .fig { display: block; width: 100%; height: auto; }
+main [id] { scroll-margin-top: 78px; } .print-only { display: none; }
+.cvh1 { padding: clamp(30px, 4.4vw, 64px) 0 clamp(28px, 3.6vw, 48px); } .cvh1 .in { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); gap: 30px clamp(30px, 6vw, 96px); align-items: end; }
+.lab { font: 600 16px/1.4 var(--text); color: var(--accent); }
+h1 { font: 650 clamp(42px, 6vw, 80px)/1.02 var(--display); letter-spacing: -.035em; margin: 6px 0 18px !important; }
+.role b { display: block; font-size: clamp(19px, 1.7vw, 23px); line-height: 1.35; } .role span { display: block; font-size: clamp(16px, 1.35vw, 18px); color: var(--mute); }
+.pf { margin-top: 24px !important; max-width: 66ch; font-size: clamp(17px, 1.35vw, 18.5px); }
+.act { display: flex; flex-wrap: wrap; gap: 12px 16px; margin-top: 26px; align-items: center; } .btn svg { width: 15px; height: 15px; margin-left: 10px; }
+.con { background: var(--ink); color: #DCE9EC; padding: 24px 26px 26px; display: grid; gap: 14px; } .con dt { font: 600 14px/1.3 var(--text); color: var(--aqua); } .con dd { font-size: 16.5px; line-height: 1.45; overflow-wrap: anywhere; } .con a { color: #fff; text-underline-offset: 4px; text-decoration-color: #5B8790; } .con a:focus-visible { outline-color: var(--aqua); }
+.con div + div { border-top: 1px solid #2D4552; padding-top: 13px; }
+.jump { border-block: 1px solid var(--line); background: #fff; } .jump ul { display: flex; flex-wrap: wrap; gap: 0 clamp(16px, 2vw, 28px); padding-block: 8px; } .jump a { display: block; padding: 9px 0; font: 600 15px/1.4 var(--text); color: var(--accent); text-decoration: none; } .jump a:hover { text-decoration: underline; text-underline-offset: 5px; }
+.tlw { background: var(--tint); padding: clamp(26px, 3vw, 42px) 0; } .tlw h2 { font: 650 20px/1.3 var(--text); margin-bottom: 18px; }
+.tlw text { font-family: var(--text); font-size: 14.5px; fill: var(--ink); } .tlw .y { fill: var(--mute); } .tlw .n { font-weight: 650; } .tlw .w { fill: #fff; font-weight: 600; }
+.blk { padding: clamp(34px, 4vw, 58px) 0; } .blk + .blk { border-top: 1px solid var(--line); } .blk.t { background: var(--tint); border: 0; } .blk.t + .blk { border: 0; }
+.blk > .in { display: grid; grid-template-columns: minmax(0, 230px) minmax(0, 1fr); gap: 18px clamp(28px, 4vw, 64px); } .blk h2 { font: 650 clamp(23px, 2vw, 28px)/1.2 var(--display); letter-spacing: -.018em; text-wrap: balance; } .blk h2 small { display: block; margin-top: 8px; font: 400 15px/1.45 var(--text); color: var(--mute); letter-spacing: 0; }
+.ent { display: grid; grid-template-columns: 158px minmax(0, 1fr); gap: 6px 26px; } .ent + .ent { border-top: 1px solid var(--line); margin-top: 24px; padding-top: 24px; } .t .ent + .ent { border-color: #C5D3D8; }
+.per { font: 600 16px/1.5 var(--text); color: var(--accent); } .per small { display: block; font: 400 15px/1.4 var(--text); color: var(--mute); }
+.ent h3, .ref h3 { font: 650 20px/1.3 var(--text); letter-spacing: -.01em; } .org { font-size: 16px; color: var(--mute); }
+.dots { margin-top: 10px !important; display: grid; gap: 7px; max-width: 74ch; } .dots li { position: relative; padding-left: 18px; } .dots li::before { content: ""; position: absolute; left: 0; top: .66em; width: 7px; height: 1.5px; background: var(--accent); }
+.st1 { display: inline-flex; align-items: center; gap: 7px; font: 600 15px/1.4 var(--text); white-space: nowrap; } .st1 i { width: 11px; height: 11px; border-radius: 50%; border: 2px solid var(--accent); flex: none; } .a i { background: var(--accent); } .b i { background: linear-gradient(90deg, var(--accent) 50%, #fff 50%); } .c i { background: #fff; } .d i { background: #fff; border-style: dotted; border-color: var(--mute); }
+.lnk { font-weight: 600; color: var(--accent); text-underline-offset: 4px; }
+.pubc { max-width: 78ch; } .pubc .ti { font-size: 19px; line-height: 1.5; } .kv { display: flex; flex-wrap: wrap; gap: 8px 34px; margin: 16px 0 !important; } .kv dt { font: 600 14.5px/1.4 var(--text); color: var(--accent); } .kv dd { font-weight: 600; font-size: 16.5px; line-height: 1.45; }
+.int text { font-family: var(--text); fill: var(--ink); } .int .big { font-size: 22px; font-weight: 650; letter-spacing: -.012em; } .int .sm { font-size: 18px; font-weight: 550; } .intl { display: none; }
+.key { display: flex; flex-wrap: wrap; gap: 6px 24px; margin-bottom: 8px !important; } .skh { font: 650 18px/1.35 var(--text); margin: 30px 0 0 !important; padding-bottom: 10px; border-bottom: 1.5px solid var(--ink); } .key + .skh { margin-top: 18px !important; }
+.sk { display: grid; grid-template-columns: minmax(0, 232px) minmax(0, 1fr); gap: 4px 28px; padding: 17px 0; border-bottom: 1px solid #C5D3D8; } .sk h4 { margin: 0; font: 650 17px/1.4 var(--text); } .sk dl { display: grid; gap: 8px; } .sk dl > div { display: grid; grid-template-columns: 148px minmax(0, 1fr); gap: 2px 16px; } .sk dt { padding-top: 1px; } .sk dd b { font-weight: 650; }
+.two2 { display: grid; grid-template-columns: 1fr 1fr; gap: 24px clamp(26px, 4vw, 60px); } .hn b.n { display: block; font: 650 38px/1.1 var(--display); letter-spacing: -.03em; color: var(--accent); margin-bottom: 8px; } .hn b.n span { font: 600 16px/1 var(--text); letter-spacing: 0; color: var(--ink); margin-left: 8px; }
+table { border-collapse: collapse; width: 100%; max-width: 760px; font-size: 17px; } th { text-align: left; font-weight: 600; } th, td { padding: 11px 14px 11px 0; border-bottom: 1px solid var(--line); line-height: 1.4; } thead th { font: 600 15px/1.4 var(--text); color: var(--mute); border-color: var(--ink); padding-top: 0; } td { white-space: nowrap; font-variant-numeric: tabular-nums; } .rk { font-weight: 400; color: var(--mute); margin-left: 12px; white-space: nowrap; }
+.ref dl { margin-top: 10px; display: grid; grid-template-columns: 128px minmax(0, 1fr); gap: 4px 12px; font-size: 16px; } .ref dt { color: var(--mute); } .ref dd { overflow-wrap: anywhere; } .ref a { color: var(--accent); text-underline-offset: 4px; }
+.end { background: var(--ink); color: #DCE9EC; padding: clamp(30px, 4vw, 54px) 0; } .end .in { display: flex; flex-wrap: wrap; gap: 16px 40px; justify-content: space-between; align-items: center; } .end p { max-width: 54ch; color: #fff; font-size: 19px; line-height: 1.45; } .end div div { display: flex; flex-wrap: wrap; gap: 10px 24px; } .end a { color: #fff; font-weight: 600; text-underline-offset: 5px; padding: 8px 0; } .end a:focus-visible { outline-color: var(--aqua); }
+@media (max-width: 960px) { .cvh1 .in { grid-template-columns: minmax(0, 1fr); } .con { grid-template-columns: 1fr 1fr; gap: 16px 24px; } .con div + div { border: 0; padding: 0; } .blk > .in { grid-template-columns: minmax(0, 1fr); } .int .big { font-size: 24px; } .int .sm { font-size: 20px; } .tlw { display: none; } .sk { grid-template-columns: 186px minmax(0, 1fr); gap: 4px 20px; } .sk dl > div { grid-template-columns: 132px minmax(0, 1fr); gap: 2px 10px; } }
+@media (max-width: 640px) {
+  .con { grid-template-columns: minmax(0, 1fr); padding: 20px; } .ent, .two2, .sk, .sk dl > div { grid-template-columns: minmax(0, 1fr); } .tlw, .int { display: none; } .act .btn { flex: 1 1 auto; } .sk dl { gap: 12px; } .sk dl > div { gap: 2px; } .jump ul { gap: 0 20px; }
+  .intl { display: block; position: relative; padding: 0 0 0 30px !important; } .intl::before { content: ""; position: absolute; left: 8px; top: 0; bottom: 27px; width: 1.5px; background: var(--accent); }
+  .intl li { position: relative; padding: 11px 0 11px 10px; font: 600 17px/1.35 var(--text); } .intl li::before { content: ""; position: absolute; left: -22px; top: 22px; width: 14px; height: 1.5px; background: var(--accent); } .intl li::after { content: ""; position: absolute; left: -12px; top: 17px; width: 11px; height: 11px; border: 2px solid var(--accent); border-radius: 50%; background: #fff; box-sizing: border-box; } .intl li:nth-child(-n+3) { font-size: 20px; font-weight: 650; } .intl li:nth-child(-n+3)::after { background: var(--accent); }
+  table { font-size: 16px; } th, td { padding-right: 8px; } .ref dl { grid-template-columns: minmax(0, 1fr); gap: 0; } .ref dd + dt { margin-top: 6px; }
 }
-.picto .hop { transform: translate(92px, 46px); }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .runner { display: none; } }
-
-/* narrow screens */
-@media (max-width: 900px) {
-  .strip .s2, .strip .s3 { display: none; }
-  .strip .s1 { grid-column: 1 / span 5; }
-  .strip .s4 { grid-column: 6 / span 7; gap: 12px; flex-wrap: wrap; justify-content: flex-end; }
-  .qs { grid-template-columns: 1fr; padding-top: 0; }
-  .q { grid-template-columns: 104px minmax(0,1fr); column-gap: 18px; row-gap: 4px; padding-block: 16px; border-bottom: 1px solid var(--line); }
-  .q .picto { grid-row: 1 / span 3; grid-column: 1; width: 104px; margin: 0; }
-  .q .idx, .q .qname, .q .cap { grid-column: 2; }
-  .hide-narrow { display: none; }
-  .title-row .display, .rtitle, .subt, .byline { grid-column: 1 / -1; }
-  .byline { justify-self: start; text-align: left; margin-top: 22px; }
-  .arrow { grid-column: 1 / span 2; }
-  .lead-lab { grid-column: 3 / -1; }
-  .lead-stack { grid-column: 1 / -1; margin-top: 18px; }
-  .glance-head h2, .glance-head .gl { grid-column: 1 / -1; }
-  .glance-head .gl { margin-top: 14px; }
-  .themes { grid-template-columns: 1fr; }
-  .notes { grid-template-columns: 1fr; }
-  .claim .w1, .claim .w2 { grid-column: 1 / -1; }
-  .unit-head .lab { grid-column: 1 / -1; margin-bottom: 10px; }
-  .unit-title { grid-column: 1 / -1; }
-  .unit-head .cf { display: none; }
-  .prose, .side, .prose-full, .statement, .refs, .refnote { grid-column: 1 / -1; }
-  .scroll-x .fig-wide { min-width: 760px; }
-  .capline { flex-direction: column; gap: 4px; }
-  .capline span:last-child { text-align: left; }
-  .status { grid-template-columns: 1fr; }
-  .status > li { padding-bottom: 14px; }
-  .mainq { grid-column: 1 / -1; }
-  .rqs { grid-template-columns: 1fr; row-gap: 18px; }
-  .rqs::before { left: 7px; right: auto; top: 0; bottom: 0; width: 1.25px; height: auto; transform-origin: top; }
-  .rq { border-top: 1px solid var(--line); margin-left: 24px; }
-  .rq::before { left: -24px; top: 26px; }
-  .rq::after { display: none; }
-  .wp summary, .wp-body { grid-template-columns: 4.2em minmax(0,1fr) 20px; column-gap: 12px; }
-  .wp-body .oe { grid-template-columns: 1fr; row-gap: 4px; }
-  .contrib li { grid-template-columns: 2.4em minmax(0,1fr); row-gap: 8px; }
-  .contrib li > :nth-child(n+3) { grid-column: 2; }
-  .years li { grid-template-columns: 4.6rem minmax(0,1fr); row-gap: 4px; }
-  .years li > :nth-child(3) { grid-column: 2; }
-  .years li.hd { display: none; }
-  .contact .nm, .contact .ri, .contact .lk2 { grid-column: 1 / -1; margin-top: 16px; }
-}
-@media (max-width: 900px) and (prefers-reduced-motion: no-preference) {
-  .js .anim .rqs::before { transform: scaleY(0); }
-  .js .anim.in .rqs::before { transform: scaleY(1); }
-}
-@media (max-width: 700px) {
-  .d5-desk { display: none; }
-  .d5-mob { display: block; max-width: 420px; }
-}
-@media (max-width: 560px) {
-  .snav-title { display: none; }
-  .snav ol { margin-left: 0; gap: 16px; }
-  .strip .s1 { grid-column: 1 / -1; }
-  .strip .s4 { grid-column: 1 / -1; justify-self: start; margin-top: 6px; }
-}
-
-/* CV section */
-.cv-id { background: var(--ink); color: #fff; padding: clamp(26px, 4vw, 48px); position: relative; overflow: hidden; }
-.cv-id::after { content: ""; position: absolute; right: -80px; top: -80px; width: 320px; height: 320px; border-radius: 50%; border: 1.25px dashed rgba(143,211,217,.45); }
-.cv-id-in { position: relative; z-index: 1; display: grid; grid-template-columns: minmax(0,1.1fr) minmax(0,1fr); gap: 28px var(--col-gap); align-items: end; }
-.cv-name .lab { color: #8FD3D9; letter-spacing: .14em; text-transform: uppercase; font-size: 11px; }
-.cv-name p { margin: 12px 0 14px; font: 600 clamp(40px, 6vw, 88px)/.9 var(--display); letter-spacing: -.04em; text-transform: uppercase; }
-.cv-role { font: 500 clamp(15px, 1.4vw, 19px)/1.35 var(--text); color: #CFE6E9; }
-.cv-contact { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 0 var(--col-gap); border-top: 1px solid rgba(255,255,255,.2); }
-.cv-contact li { display: flex; gap: 12px; align-items: flex-start; padding: 14px 0; border-bottom: 1px solid rgba(255,255,255,.2); font-size: 15px; line-height: 1.35; min-width: 0; }
-.cv-contact li > span { min-width: 0; overflow-wrap: anywhere; }
-.cv-contact small { display: block; font-size: 10.5px; letter-spacing: .12em; text-transform: uppercase; color: #8FD3D9; margin-bottom: 3px; }
-.cv-contact svg { width: 22px; height: 22px; flex: none; fill: none; stroke: #8FD3D9; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
-.cv-contact a { color: #fff; text-decoration: none; border-bottom: 1px solid rgba(255,255,255,.35); }
-.cv-contact a:hover { border-color: #fff; }
-.cv-block { display: grid; grid-template-columns: repeat(12, minmax(0,1fr)); column-gap: var(--col-gap); border-top: 1px solid var(--line); padding-top: 18px; }
-.cvh { grid-column: 1 / span 3; margin: 0; font: 600 15px/1.2 var(--text); text-transform: uppercase; letter-spacing: .04em; align-self: start; position: sticky; top: 70px; }
-.cvh i { display: block; font: 400 11px/1 var(--text); color: var(--accent); font-style: normal; margin-bottom: 8px; letter-spacing: .02em; }
-.cvc { grid-column: 4 / span 9; min-width: 0; display: grid; row-gap: 26px; }
-.entry { display: grid; grid-template-columns: 9.5rem minmax(0,1fr); column-gap: var(--col-gap); padding-bottom: 22px; border-bottom: 1px solid var(--line); }
-.entry:last-of-type { border-bottom: 0; padding-bottom: 0; }
-.entry .per { font: 600 15px/1.35 var(--text); display: grid; row-gap: 4px; align-content: start; }
-.entry .per small { font: 400 12px/1.3 var(--text); color: var(--mute); letter-spacing: .04em; }
-.entry h4 { margin: 0; font: 600 20px/1.25 var(--text); letter-spacing: -.01em; }
-.entry .org, .referee .org { display: block; margin-top: 4px; font: 500 12px/1.4 var(--text); letter-spacing: .1em; text-transform: uppercase; color: var(--accent); }
-.dots { list-style: none; margin: 12px 0 0; padding: 0; display: grid; row-gap: 6px; }
-.dots li { position: relative; padding-left: 18px; font-size: 16.5px; line-height: 1.6; max-width: 74ch; }
-.dots li::before { content: ""; position: absolute; left: 0; top: .66em; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
-.dots b { font-weight: 600; }
-.live { display: inline-flex; align-items: center; gap: 6px; font: 500 11px/1 var(--text); letter-spacing: .1em; text-transform: uppercase; color: var(--accent); }
-.live i { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); position: relative; }
-.gpa { max-width: 640px; }
-.pub { display: grid; grid-template-columns: 48px minmax(0,1fr); gap: 20px; align-items: start; padding: 22px; background: var(--tint); border-left: 3px solid var(--accent); }
-.pub-ic { width: 40px; height: auto; color: var(--accent); }
-.pub p { margin: 0; font-size: 17px; line-height: 1.6; }
-.status-chip { display: inline-block; font: 600 10.5px/1 var(--text); letter-spacing: .12em; text-transform: uppercase; color: #fff; background: var(--accent); padding: 5px 9px; border-radius: 999px; vertical-align: 2px; }
-.langs { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1.6fr); gap: 0 calc(var(--col-gap) * 2); }
-.lang { display: grid; row-gap: 6px; align-content: start; }
-.lname { font: 600 20px/1.2 var(--text); }
-.lval { font-size: 16px; line-height: 1.5; }
-.lang svg { margin-top: 8px; max-width: 560px; }
-.interests { list-style: none; margin: 0; padding: 0; display: none; }
-.skills { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--ink); }
-.skills li { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1.4fr); column-gap: var(--col-gap); align-items: center; padding-block: 14px; border-bottom: 1px solid var(--line); }
-.sk-cat { display: flex; align-items: center; gap: 12px; font: 600 15.5px/1.35 var(--text); }
-.sk-cat svg { width: 24px; height: 24px; flex: none; fill: none; stroke: var(--accent); stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
-.sk-tools { display: flex; flex-wrap: wrap; gap: 8px; }
-.sk-tools span { font: 500 14px/1 var(--text); padding: 8px 12px; border: 1px solid var(--line); border-radius: 999px; background: var(--bg); transition: border-color .2s, color .2s, background .2s; }
-.sk-tools span.hl { border-color: var(--accent); color: var(--accent); }
-.skills li:hover .sk-tools span { border-color: var(--accent); }
-.honors { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: var(--col-gap); }
-.honor { border-top: 1px solid var(--ink); padding-top: 16px; display: grid; row-gap: 12px; align-content: start; }
-.hbig { font: 600 clamp(52px, 6vw, 84px)/.9 var(--display); letter-spacing: -.04em; color: var(--accent); }
-.hbig sup { font-size: .36em; letter-spacing: 0; vertical-align: super; line-height: 0; }
-.hbig span { display: inline-block; vertical-align: baseline; margin-left: 12px; font: 500 12px/1 var(--text); letter-spacing: .12em; text-transform: uppercase; color: var(--mute); }
-.honor p { margin: 0; font-size: 16px; line-height: 1.55; }
-.extra { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0,1fr)) minmax(0, 1.6fr); gap: var(--col-gap); }
-.extra li { display: grid; row-gap: 12px; align-content: start; padding: 18px; border: 1px solid var(--line); transition: border-color .25s, background .25s; }
-.extra li:hover { border-color: var(--accent); background: var(--tint); }
-.extra svg { width: 48px; height: 48px; color: var(--ink); overflow: visible; }
-.extra .acc-dot { fill: var(--accent); }
-.extra span { font: 600 17px/1.4 var(--text); }
-.extra li.soft span { font-weight: 500; font-size: 16px; }
-.extra small { display: block; margin-bottom: 4px; font: 500 10.5px/1.2 var(--text); letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
-.referees { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: var(--col-gap); }
-.referee { padding: 20px 22px; border: 1px solid var(--line); border-top: 3px solid var(--accent); display: grid; row-gap: 6px; align-content: start; }
-.referee h4 { margin: 0; font: 600 19px/1.25 var(--text); }
-.referee dl { margin: 10px 0 0; display: grid; grid-template-columns: 8.5rem minmax(0,1fr); row-gap: 6px; font-size: 15px; line-height: 1.45; }
-.referee dt { font: 500 10.5px/1.9 var(--text); letter-spacing: .12em; text-transform: uppercase; color: var(--mute); }
-.referee dd { margin: 0; overflow-wrap: anywhere; }
-.referee a, .contact .lk2 a { color: var(--accent); text-decoration: none; border-bottom: 1px solid rgba(0,109,119,.3); }
-.referee a:hover { border-color: var(--accent); }
-.t-leaf { font-size: 14px; fill: var(--ink); }
-.cvc > * { min-width: 0; }
-.grow { transform-box: fill-box; transform-origin: left center; }
-@media (prefers-reduced-motion: no-preference) {
-  .js .anim .grow { transform: scaleX(0); }
-  .js .anim.in .grow { transform: none; transition: transform 1.2s var(--ease) var(--d, 0ms); }
-  .js .anim .skills li, .js .anim .extra li { opacity: 0; transform: translateY(10px); }
-  .js .anim.in .skills li, .js .anim.in .extra li { opacity: 1; transform: none; transition: opacity .6s ease var(--d,0ms), transform .6s var(--ease) var(--d,0ms); }
-  .js .anim .sk-tools span { opacity: 0; }
-  .js .anim.in .sk-tools span { opacity: 1; transition: opacity .5s ease calc(var(--d,0ms) + 250ms); }
-  .live i::after { content: ""; position: absolute; inset: -4px; border-radius: 50%; border: 1.2px solid var(--accent); animation: pulse 2.2s ease-out infinite; }
-  .cv-id::after { animation: turn 60s linear infinite; }
-  .spin-slow { transform-box: fill-box; transform-origin: center; }
-  .extra li:hover .spin-slow { animation: turn 2.4s linear infinite; }
-  .extra .key { transform-box: fill-box; transform-origin: top; }
-  .extra li:hover .k1 { animation: press 1.2s ease infinite; }
-  .extra li:hover .k2 { animation: press 1.2s ease .3s infinite; }
-  .extra li:hover .k3 { animation: press 1.2s ease .6s infinite; }
-  @keyframes press { 0%, 40%, 100% { transform: scaleY(1); fill: var(--ink); } 20% { transform: scaleY(.82); fill: var(--accent); } }
-}
-@media (max-width: 900px) {
-  .cv-id-in { grid-template-columns: 1fr; }
-  .cv-contact { grid-template-columns: 1fr; }
-  .cvh { grid-column: 1 / -1; position: static; margin-bottom: 16px; }
-  .cvc { grid-column: 1 / -1; }
-  .entry { grid-template-columns: 1fr; row-gap: 8px; }
-  .langs, .honors, .referees { grid-template-columns: 1fr; row-gap: 26px; }
-  .skills li { grid-template-columns: 1fr; row-gap: 10px; }
-  .extra { grid-template-columns: 1fr 1fr; }
-  .extra li.soft { grid-column: 1 / -1; }
-  .referee dl { grid-template-columns: 1fr; row-gap: 0; }
-  .referee dd { margin-bottom: 6px; }
-  .pub { grid-template-columns: 1fr; }
-  .extra { grid-template-columns: repeat(3, minmax(0,1fr)); gap: 10px; }
-  .extra li { padding: 12px; }
-  .extra span { font-size: 15px; }
-}
-@media (max-width: 700px) {
-  .interests-fig { display: none; }
-  .interests { display: flex; flex-wrap: wrap; gap: 8px; }
-  .interests li { font: 500 14.5px/1.2 var(--text); padding: 9px 13px 9px 26px; border: 1px solid var(--line); border-radius: 999px; position: relative; }
-  .interests li::before { content: ""; position: absolute; left: 11px; top: 50%; width: 7px; height: 7px; margin-top: -3.5px; border-radius: 50%; background: var(--accent); }
-}
-
-/* views + CV entry points */
-.view[hidden] { display: none !important; }
-.cvbtn { flex: none; display: inline-flex; align-items: center; gap: 8px; margin-left: 6px; padding: 9px 14px 9px 12px; background: var(--accent); color: #fff; text-decoration: none; font: 600 12px/1 var(--text); letter-spacing: .06em; text-transform: uppercase; border-radius: 999px; position: relative; transition: background .2s; white-space: nowrap; }
-.cvbtn svg { width: 15px; height: 15px; }
-.cvbtn .ar { width: 12px; height: 12px; transition: transform .25s var(--ease); }
-.cvbtn:hover { background: var(--ink); }
-.cvbtn:hover .ar { transform: translateX(3px); }
-.cvbtn::after { content: ""; position: absolute; inset: -4px; border-radius: 999px; border: 1.5px solid var(--accent); opacity: 0; pointer-events: none; }
-.strip .s4 a.cvlink { background: var(--accent); color: #fff; border: 0; padding: 7px 13px; margin-block: -7px; border-radius: 999px; font-weight: 600; }
-.strip .s4 a.cvlink:hover { background: var(--ink); color: #fff; }
-.backbtn { flex: none; display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; border: 1px solid var(--ink); border-radius: 999px; color: var(--ink); text-decoration: none; font: 600 12px/1 var(--text); letter-spacing: .06em; text-transform: uppercase; transition: background .2s, color .2s; }
-.backbtn svg { width: 12px; height: 12px; }
-.backbtn:hover { background: var(--ink); color: #fff; }
-.cv-hero { margin-top: clamp(48px, 7vw, 100px); }
-.cv-hero .display { grid-column: 1 / -1; }
-.cv-body { margin-top: clamp(40px, 5vw, 72px); }
-.cv-block, #cv-timeline { scroll-margin-top: 70px; }
-@media (prefers-reduced-motion: no-preference) {
-  .cvbtn::after { animation: cvping 3.2s ease-out 1.2s infinite; }
-  @keyframes cvping { 0% { opacity: .7; transform: scale(1); } 60%, 100% { opacity: 0; transform: scale(1.12, 1.45); } }
-  .cv-hero > * { animation: rise 1s var(--ease) both; animation-delay: var(--d, 0ms); }
-}
-@media (max-width: 900px) {
-  .snav-in { gap: 10px; }
-  .backbtn { padding: 8px 11px; }
-}
-@media (max-width: 560px) {
-  .cvbtn span, .cvbtn svg:first-child { display: none; }
-  .cvbtn { padding: 9px 11px; margin-left: 0; }
-  .cvbtn::before { content: "CV"; }
-  .strip .s4 a.cvlink { margin-top: 0; }
-}
-
-/* DTM figure + lightbox */
-.dtm-open { display: block; width: 100%; padding: 0; margin: 0; border: 1px solid var(--line); background: #fff; cursor: zoom-in; position: relative; overflow: hidden; }
-.dtm-open img { display: block; width: 100%; height: auto; transition: transform .6s var(--ease); }
-.dtm-open:hover img { transform: scale(1.03); }
-.dtm-open .zoom { position: absolute; right: 10px; bottom: 10px; display: inline-flex; align-items: center; gap: 6px; padding: 6px 10px; border-radius: 999px; background: var(--ink); color: #fff; font: 600 10.5px/1 var(--text); letter-spacing: .1em; text-transform: uppercase; opacity: .9; transition: background .2s, opacity .2s; }
-.dtm-open .zoom svg { width: 13px; height: 13px; }
-.dtm-open:hover .zoom { background: var(--accent); opacity: 1; }
-.dtm-open:focus-visible { outline: 1.5px solid var(--accent); outline-offset: 4px; }
-.dtm figcaption.long .meta { font-size: 11.5px; letter-spacing: .02em; }
-.lightbox { position: fixed; inset: 0; z-index: 100; background: rgba(18,43,57,.92); display: grid; place-items: center; padding: clamp(12px, 4vw, 48px); opacity: 0; visibility: hidden; transition: opacity .3s ease, visibility .3s; }
-.lightbox.open { opacity: 1; visibility: visible; }
-.lightbox figure { margin: 0; max-width: min(1500px, 100%); display: grid; row-gap: 10px; transform: scale(.97); transition: transform .4s var(--ease); }
-.lightbox.open figure { transform: none; }
-.lightbox img { display: block; max-width: 100%; max-height: calc(100vh - 140px); width: auto; height: auto; margin: 0 auto; background: #fff; }
-.lightbox figcaption { color: #CFE6E9; font-size: 13px; line-height: 1.5; text-align: center; }
-.lightbox .lb-close { position: absolute; top: max(14px, env(safe-area-inset-top, 0px)); right: 16px; width: 42px; height: 42px; border-radius: 50%; border: 1px solid rgba(255,255,255,.4); background: transparent; color: #fff; font-size: 22px; line-height: 1; cursor: pointer; }
-.lightbox .lb-close:hover { background: var(--accent); border-color: var(--accent); }
-
-/* ===== thesis page ===== */
-.thbtn { flex: none; display: inline-flex; align-items: center; gap: 8px; padding: 8px 13px; border: 1.5px solid var(--accent); color: var(--accent); background: var(--bg); text-decoration: none; font: 600 12px/1 var(--text); letter-spacing: .06em; text-transform: uppercase; border-radius: 999px; white-space: nowrap; transition: background .2s, color .2s; }
-.thbtn svg { width: 15px; height: 15px; }
-.thbtn:hover { background: var(--accent); color: #fff; }
-.snav .thbtn + .cvbtn { margin-left: 8px; }
-#view-cv .snav .thbtn { margin-left: 6px; }
-.strip .s4 a.thlink { border: 1.5px solid var(--accent); color: var(--accent); padding: 5.5px 12px; margin-block: -7px; border-radius: 999px; font-weight: 600; }
-.strip .s4 a.thlink:hover { background: var(--accent); color: #fff; }
-a.inline-link { color: var(--accent); font-weight: 600; text-decoration: none; border-bottom: 1px solid rgba(0,109,119,.35); }
-a.inline-link:hover { border-color: var(--accent); }
-.dots li.nolead::before { display: none; }
-.dots li.nolead { padding-left: 0; }
-
-.th-q { font-size: clamp(36px, 6.2vw, 96px) !important; }
-.tags { grid-column: 1 / -1; list-style: none; margin: 26px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
-.tags li { font: 500 13px/1 var(--text); padding: 8px 12px; border: 1px solid var(--line); border-radius: 999px; }
-.tags li:nth-child(2) { border-color: var(--accent); color: var(--accent); }
-.picto .tilt { transform-box: view-box; transform-origin: 80px 30px; }
-.flowdash { stroke-dasharray: 8 12; }
-
-.zoomable { display: block; width: 100%; padding: 0; margin: 0; border: 1px solid var(--line); background: #fff; cursor: zoom-in; position: relative; overflow: hidden; }
-.zoomable img { display: block; width: 100%; height: auto; transition: transform .6s var(--ease); }
-.zoomable:hover img { transform: scale(1.025); }
-.zoomable .zoom { position: absolute; right: 10px; bottom: 10px; display: inline-flex; align-items: center; gap: 6px; padding: 6px 10px; border-radius: 999px; background: var(--ink); color: #fff; font: 600 10.5px/1 var(--text); letter-spacing: .1em; text-transform: uppercase; opacity: .9; transition: background .2s; }
-.zoomable .zoom svg { width: 13px; height: 13px; }
-.zoomable:hover .zoom { background: var(--accent); }
-.zoomable .badge { position: absolute; left: 10px; top: 10px; padding: 6px 10px; border-radius: 999px; background: var(--accent); color: #fff; font: 600 10px/1 var(--text); letter-spacing: .12em; text-transform: uppercase; }
-.zoomable:focus-visible { outline: 1.5px solid var(--accent); outline-offset: 4px; }
-.th-hero { margin-top: clamp(40px, 5vw, 72px); }
-
-.stats { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); column-gap: var(--col-gap); }
-.stats li { padding: 18px 0 16px; border-bottom: 1px solid var(--line); display: grid; row-gap: 6px; align-content: start; }
-.stats small { font: 500 10.5px/1.2 var(--text); letter-spacing: .12em; text-transform: uppercase; color: var(--mute); }
-.stats b { font: 600 clamp(26px, 2.6vw, 36px)/1 var(--display); letter-spacing: -.02em; color: var(--accent); }
-.stats span { font-size: 15px; line-height: 1.45; }
-
-.aims { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); column-gap: var(--col-gap); border-top: 1px solid var(--ink); }
-.aims li { padding-top: 16px; display: grid; row-gap: 10px; align-content: start; }
-.aims .an { font: 500 clamp(28px, 2.8vw, 40px)/1 var(--display); color: var(--accent); letter-spacing: -.03em; }
-.aims svg { width: 40px; height: 40px; overflow: visible; }
-.aims h3 { margin: 0; font: 600 18px/1.3 var(--text); }
-.aims p { margin: 0; font-size: 15.5px; line-height: 1.55; }
-
-.flowcards { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-.fc { padding: 16px; border: 1px solid var(--line); display: grid; row-gap: 8px; align-content: start; position: relative; }
-.fc small { font: 500 10.5px/1.3 var(--text); letter-spacing: .1em; text-transform: uppercase; color: var(--mute); }
-.fc b { font: 600 36px/1 var(--display); letter-spacing: -.03em; }
-.fc b span { font-size: 14px; font-weight: 500; margin-left: 4px; letter-spacing: 0; color: var(--mute); }
-.fc.plus b { color: var(--accent); }
-.fc.eq { grid-column: 1 / -1; background: var(--ink); color: #fff; border-color: var(--ink); }
-.fc.eq small, .fc.eq b span { color: #8FD3D9; }
-.fc.madi { grid-column: 1 / -1; border-style: dashed; }
-.fc.madi em { font-style: normal; font-size: 13.5px; color: var(--mute); }
-
-.grid2 { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1fr); gap: var(--col-gap); align-items: start; }
-.panel { border-top: 1px solid var(--ink); border-bottom: 1px solid var(--line); }
-.panel summary { display: flex; justify-content: space-between; gap: 12px; padding: 14px 0; align-items: start; }
-.panel summary span:first-child { display: grid; row-gap: 4px; }
-.panel summary small { font: 500 10.5px/1.2 var(--text); letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
-.panel summary strong { font: 600 16px/1.35 var(--text); }
-.panel summary:hover strong, .panel summary:hover .pm { color: var(--accent); }
-.panel-body { padding-bottom: 18px; display: grid; row-gap: 12px; }
-.panel-body .small, .prose .small { font-size: 14px; line-height: 1.55; color: var(--mute); margin: 0; }
-.kv { margin: 0; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 8px 14px; font-size: 14.5px; line-height: 1.45; }
-.kv dt { color: var(--mute); }
-.kv dd { margin: 0; font-weight: 500; }
-
-.stages { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); column-gap: var(--col-gap); }
-.stages li { padding-top: 14px; border-top: 1px solid var(--ink); display: grid; row-gap: 8px; align-content: start; }
-.stages li.acc { border-top: 3px solid var(--accent); }
-.stages .sn { font: 500 11px/1 var(--text); letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
-.stages h3 { margin: 0; font: 600 17px/1.3 var(--text); }
-.stages p { margin: 0; font-size: 15px; line-height: 1.55; }
-.methods { margin-top: 28px; display: grid; grid-template-columns: 9rem minmax(0,1fr); gap: 10px var(--col-gap); align-items: start; }
-.methods ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; }
-.methods li { font: 500 13.5px/1 var(--text); padding: 8px 12px; border-radius: 999px; background: var(--tint); }
-
-#eco-index-framework { margin-top: 12px; }
-.eco-head { display: grid; row-gap: 6px; margin-bottom: 12px; }
-.eco-head h3 { margin: 0; font: 600 clamp(22px, 2.2vw, 30px)/1.1 var(--display); text-transform: uppercase; letter-spacing: -.02em; }
-.crit { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); column-gap: var(--col-gap); margin-top: 18px; }
-.crit h4 { margin: 0; padding-bottom: 10px; border-bottom: 1px solid var(--ink); font: 600 14px/1.2 var(--text); text-transform: uppercase; letter-spacing: .05em; display: flex; justify-content: space-between; }
-.crit h4 i { font-style: normal; color: var(--accent); }
-.crit ul { list-style: none; margin: 0; padding: 0; }
-.crit li { display: grid; grid-template-columns: 3.4em minmax(0,1fr); padding: 8px 0; border-bottom: 1px solid var(--line); font-size: 14.5px; line-height: 1.4; }
-.crit .cd { font-weight: 600; color: var(--accent); font-size: 13.5px; }
-.crit .cd sub { font-size: .72em; }
-.crit li em { display: block; grid-column: 2; font-style: normal; font: 600 9.5px/1.4 var(--text); letter-spacing: .12em; text-transform: uppercase; color: var(--accent); }
-.crit li.rev { background: linear-gradient(90deg, var(--tint), rgba(240,246,247,0)); }
-
-.results-cards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); column-gap: var(--col-gap); }
-.results-cards li { padding: 18px 0; border-top: 1px solid var(--ink); display: grid; row-gap: 8px; align-content: start; }
-.results-cards b { font: 600 clamp(40px, 4.6vw, 64px)/1 var(--display); letter-spacing: -.04em; }
-.results-cards b em { font-style: normal; color: var(--accent); }
-.results-cards span:last-child { font-size: 15px; line-height: 1.45; color: var(--mute); }
-.ev-tag { justify-self: start; display: inline-block; font: 600 10px/1 var(--text); letter-spacing: .12em; text-transform: uppercase; color: var(--accent); border: 1px solid var(--accent); padding: 5px 8px; border-radius: 999px; }
-.contrib .ev { flex-wrap: wrap; gap: 6px; }
-
-.tbl { width: 100%; border-collapse: collapse; font-size: 15.5px; }
-.tbl th { text-align: left; font: 500 10.5px/1.4 var(--text); letter-spacing: .1em; text-transform: uppercase; color: var(--mute); padding: 8px 0; border-bottom: 1px solid var(--ink); }
-.tbl td { padding: 10px 0; border-bottom: 1px solid var(--line); }
-.tbl td:first-child { font-weight: 600; width: 5em; }
-
-.wtp { padding: 22px; background: var(--ink); color: #fff; display: grid; row-gap: 14px; }
-.wtp .ev-tag { color: #8FD3D9; border-color: #8FD3D9; }
-.wtp-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
-.wtp small { display: block; font: 500 10.5px/1.2 var(--text); letter-spacing: .12em; text-transform: uppercase; color: #8FD3D9; margin-bottom: 6px; }
-.wtp b { font: 600 clamp(28px, 2.6vw, 38px)/1 var(--display); letter-spacing: -.02em; }
-.wtp b span { font-size: 14px; font-weight: 500; color: #CFE6E9; margin-left: 3px; }
-.wtp p { margin: 0; font-size: 13.5px; line-height: 1.5; color: #CFE6E9; }
-
-.zoning { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); gap: var(--col-gap); align-items: start; }
-.zones { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--ink); }
-.zones li { display: grid; grid-template-columns: 44px minmax(0,1fr); gap: 12px; padding: 12px 0; border-bottom: 1px solid var(--line); }
-.zones .zn { width: 40px; height: 40px; border-radius: 50%; display: grid; place-items: center; font: 600 13px/1 var(--text); color: #fff; background: var(--accent); }
-.zones li:nth-child(2) .zn { background: var(--ink); }
-.zones li:nth-child(3) .zn { background: var(--bg); color: var(--accent); border: 1.5px solid var(--accent); }
-.zones li:nth-child(4) .zn { background: var(--tint); color: var(--ink); border: 1.5px dashed var(--ink); }
-.zones h4 { margin: 0 0 4px; font: 600 15.5px/1.3 var(--text); }
-.zones p { margin: 0; font-size: 14.5px; line-height: 1.5; }
-.zones li.znote { display: block; font-size: 12.5px; line-height: 1.5; color: var(--mute); border-bottom: 0; }
-
-.bounds { padding: 20px 22px; border: 1px solid var(--line); border-left: 3px solid var(--mute); background: #fff; display: grid; row-gap: 10px; }
-.bounds .lab { font-weight: 600; text-transform: uppercase; letter-spacing: .1em; font-size: 11px; color: var(--mute); }
-.bounds p { margin: 0; font-size: 15px; line-height: 1.6; }
-.prose p.ref { font-size: 15px; line-height: 1.55; }
-.prose p.ref a { color: var(--accent); text-decoration: none; word-break: break-word; }
-.th-contact { display: grid; row-gap: 8px; padding-top: 14px; border-top: 1px solid var(--ink); }
-.th-contact b { font: 600 20px/1.2 var(--display); text-transform: uppercase; }
-.th-contact > span:not(.lab):not(.pending) { color: var(--mute); font-size: 14px; }
-.th-contact p { margin: 4px 0; font-size: 15px; line-height: 1.55; }
-.th-contact .pending a { color: var(--accent); text-decoration: none; }
-.pub > div { display: grid; row-gap: 6px; }
-
-@media (prefers-reduced-motion: no-preference) {
-  .flowdash { animation: flowmove 1.4s linear infinite; }
-  @keyframes flowmove { to { stroke-dashoffset: -20; } }
-  .picto .tilt { animation: tilt 5s ease-in-out infinite alternate; }
-  @keyframes tilt { 0%, 20% { transform: rotate(-5deg); } 80%, 100% { transform: rotate(4deg); } }
-  .spin-slow[style*="animation-duration"] { animation-name: turn; animation-timing-function: linear; animation-iteration-count: infinite; }
-  .js .anim .aims li, .js .anim .zones li, .js .anim .results-cards li, .js .anim .fc { opacity: 0; transform: translateY(12px); }
-  .js .anim.in .aims li, .js .anim.in .zones li, .js .anim.in .results-cards li, .js .anim.in .fc { opacity: 1; transform: none; transition: opacity .6s ease var(--d,0ms), transform .6s var(--ease) var(--d,0ms); }
-}
-@media (max-width: 1100px) {
-  .snav .thbtn span { display: none; }
-  .snav .thbtn::before { content: "MSc"; }
-  .snav .thbtn svg { display: none; }
-}
-@media (max-width: 900px) {
-  .stats { grid-template-columns: 1fr 1fr; }
-  .aims, .stages, .crit { grid-template-columns: 1fr 1fr; row-gap: 22px; }
-  .grid2, .zoning { grid-template-columns: 1fr; }
-  .results-cards { grid-template-columns: 1fr; }
-  .methods { grid-template-columns: 1fr; }
-}
-@media (max-width: 560px) {
-  .stats, .aims, .stages, .crit { grid-template-columns: 1fr; }
-  .snav .thbtn { padding: 8px 10px; }
-  .snav .thbtn + .cvbtn { margin-left: 4px; }
-  .strip .s4 a.thlink { margin-block: 0; }
-  .kv { grid-template-columns: 1fr; }
-  .kv dd { margin-bottom: 6px; }
-}
-
-.strip .s1 { grid-column: 1 / span 2; }
-#view-research .strip .s3 { display: none; }
-
-.growy { transform-box: fill-box; transform-origin: center bottom; }
-@media (prefers-reduced-motion: no-preference) {
-  .js .anim .growy { transform: scaleY(0); }
-  .js .anim.in .growy { transform: none; transition: transform 1s var(--ease) var(--d, 0ms); }
-}
-@media (max-width: 900px) { .th-hero .scroll-x .fig-wide { min-width: 820px; } }
-
-.bridge-art .st { stroke: var(--ink); vector-effect: non-scaling-stroke; }
-.bridge-art .st.thin { stroke-width: .8; }
-.bridge-art .st.mu { stroke: var(--mute); }
-.bridge-art .br-mass { fill: #fff; stroke: var(--ink); stroke-width: 1; vector-effect: non-scaling-stroke; }
-.bridge-art .br-open { fill: var(--tint); stroke: var(--ink); stroke-width: .9; vector-effect: non-scaling-stroke; }
-.bridge-art .br-open.soft { fill: #fff; }
-.bridge-art .br-dark { fill: var(--ink); }
-
-@media (max-width: 900px) { .f5 .scroll-x .fig-wide { min-width: 820px; } }
-
-.halo { paint-order: stroke; stroke: #fff; stroke-width: 4px; stroke-linejoin: round; }
-
-@media (max-width: 900px) { .f6 .scroll-x .fig-wide { min-width: 820px; } }
-
-/* CV edits */
-.rank-chip { display: inline-block; margin-left: 8px; font: 600 10.5px/1 var(--text); letter-spacing: .1em; text-transform: uppercase; color: var(--accent); border: 1px solid var(--accent); padding: 5px 9px; border-radius: 999px; vertical-align: 2px; }
-.pub-text { display: grid; row-gap: 12px; }
-.pub .journal { margin: 0; font: 600 16px/1.4 var(--text); color: var(--accent); }
-.pub .journal span { display: block; font: 500 10.5px/1.4 var(--text); letter-spacing: .12em; text-transform: uppercase; color: var(--ink); margin-bottom: 2px; }
-.contrib-list { border-top: 1px solid rgba(0,109,119,.25); padding-top: 12px; }
-.contrib-list > b { font: 600 13px/1.3 var(--text); text-transform: uppercase; letter-spacing: .08em; }
-.contrib-list .dots { margin-top: 8px; }
-.contrib-list .dots li { font-size: 15.5px; }
-.dtm figcaption.long span { color: var(--ink); }
-/* simulation video */
-.sim-frame { position: relative; border: 1px solid var(--line); background: #000; display: flex; justify-content: center; }
-.sim-frame video { display: block; width: 100%; max-width: 360px; height: auto; aspect-ratio: 400 / 618; background: #000; }
-.sim-frame .badge { position: absolute; left: 10px; top: 10px; padding: 6px 10px; border-radius: 999px; background: var(--accent); color: #fff; font: 600 10px/1 var(--text); letter-spacing: .12em; text-transform: uppercase; }
-.sim-frame .vctl { position: absolute; right: 10px; bottom: 10px; width: 34px; height: 34px; border-radius: 50%; border: 0; background: rgba(18,43,57,.85); color: #fff; cursor: pointer; display: grid; place-items: center; }
-.sim-frame .vctl svg { width: 14px; height: 14px; }
-.sim-frame .vctl:hover { background: var(--accent); }
-
-.dlbtn { margin-left: 8px; }
-.dlbtn::after { display: none; }
-.cv-hero .cv-dl { grid-column: 1 / -1; margin-top: 28px; }
-@media (max-width: 560px) { .dlbtn span { display: none; } .dlbtn::before { content: "PDF"; } .dlbtn { margin-left: 4px; } }
-
-/* technical skills, extended */
-.skills li { align-items: start; }
-.sk-cat { align-items: flex-start; }
-.sk-cat > span { display: grid; row-gap: 3px; }
-.sk-cat small { font: 500 13px/1.3 var(--text); color: var(--accent); }
-.sk-body { display: grid; row-gap: 10px; min-width: 0; }
-.sk-body p { margin: 0; font-size: 15px; line-height: 1.5; }
-.sk-link { justify-self: start; font: 600 14.5px/1.4 var(--text); color: var(--accent); text-decoration: none; border-bottom: 1px solid currentColor; }
-.skills li.lead { background: var(--tint); box-shadow: inset 3px 0 0 var(--accent); padding: 16px 14px; }
-.sk-comp { color: var(--mute); } .sk-comp b { font-weight: 600; }
-.sk-tools span.hl { font-weight: 600; }
-.pub .journal + .journal { margin-top: -4px; }
-.print-only { display: none; }
-
-/* print version: source of Negin_Arvanloo_CV.pdf (A4) */
-@page { size: A4; margin: 9mm 10mm 8mm; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+@page { size: A4; margin: 11mm 13mm 11mm; }
 @media print {
-  html, body { background: #fff; font-size: 10px; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
-  .print-only { display: block; }
-  .dots.print-only { display: grid; }
-  .snav, .strip, .cv-hero, .cv-id, .cv-body > figure, .gpa, .interests-fig, #cv-courses figure, .lang svg, .sk-cat svg, .pub-ic, .sk-link { display: none !important; }
-  .page { max-width: none; padding: 0; margin: 0; }
-  .cv-body { display: block; margin: 0; }
-  .js .anim *, .anim * { opacity: 1 !important; transform: none !important; animation: none !important; transition: none !important; }
-  .pr-top { display: flex; justify-content: space-between; font: 400 8px/1.3 var(--text); padding-bottom: 5px; border-bottom: 1px solid var(--line); color: var(--mute); }
-  .pr-top b { color: var(--ink); } .pr-top a { color: var(--accent); text-decoration: none; }
-  .pr-head p { margin: 0; } .pr-name { font: 600 21px/1.1 var(--display); letter-spacing: -.01em; margin-top: 8px !important; }
-  .pr-role { font: 600 10px/1.4 var(--text); color: var(--accent); margin-top: 3px !important; }
-  .pr-con { font: 400 9px/1.4 var(--text); margin: 3px 0 8px !important; } .pr-con a { text-decoration: none; }
-  .pr-head { border-bottom: 1.2px solid var(--ink); margin-bottom: 0; }
-  .cv-block { padding: 6px 0; border-top: 1px solid var(--line); column-gap: 10px; }
-  .pr-head + * + * .cv-block:first-of-type { border-top: 0; }
-  .cvh { position: static; grid-column: 1 / span 2; font-size: 9.5px; letter-spacing: .02em; }
-  .cvh i { font-size: 8px; margin-bottom: 3px; }
-  .cvc { grid-column: 3 / span 10; row-gap: 6px; }
-  .entry { grid-template-columns: 6.6rem minmax(0,1fr); column-gap: 10px; padding-bottom: 5px; break-inside: avoid; }
-  .entry .per { font-size: 9.5px; row-gap: 1px; } .entry .per small { font-size: 8.5px; }
-  .entry h4, .lname, .referee h4 { font-size: 11.5px; } .entry .org, .referee .org { font-size: 8px; letter-spacing: .06em; margin-top: 1px; }
-  .dots { margin-top: 3px; row-gap: 1px; } .cvc > .dots { margin-top: 0; }
-  .dots li, .contrib-list .dots li { font-size: 9.5px; line-height: 1.42; padding-left: 11px; max-width: none; } .dots li::before { width: 4px; height: 4px; top: .52em; }
-  .rank-chip, .status-chip { font-size: 7.5px; padding: 2px 6px; letter-spacing: .04em; vertical-align: 1px; }
-  .pub { display: block; padding: 7px 10px; break-inside: avoid; } .pub p { font-size: 9.5px; line-height: 1.42; } .pub .journal { font-size: 9.5px; }
-  .pub .journal span { display: inline; font-size: 9.5px; letter-spacing: 0; text-transform: none; margin-right: 6px; } .pub-text { row-gap: 4px; }
-  .contrib-list { padding-top: 4px; } .contrib-list > b { font-size: 9px; letter-spacing: .02em; }
-  .interests { display: grid !important; grid-template-columns: 1fr 1fr; gap: 1px 12px; }
-  .interests li { font: 400 9.5px/1.42 var(--text); padding: 0 0 0 11px; border: 0; position: relative; } .interests li::before { content: ""; position: absolute; left: 0; top: .52em; margin: 0; width: 4px; height: 4px; border-radius: 50%; background: var(--accent); }
-  .skills li, .skills li.lead { grid-template-columns: 11.5rem minmax(0,1fr); column-gap: 10px; padding: 4px 0; break-inside: avoid; } .skills li.lead { padding-left: 8px; }
-  .sk-cat { font-size: 9.5px; } .sk-cat small { font-size: 8.5px; } .sk-cat > span { row-gap: 0; }
-  .sk-body { row-gap: 1px; } .sk-body p { font-size: 9.5px; line-height: 1.42; }
-  .sk-tools { display: block; font: 400 9.5px/1.42 var(--text); } .sk-tools span, .sk-tools span.hl { display: inline; font: inherit; border: 0; padding: 0; background: none; color: var(--ink); } .sk-tools span.hl { font-weight: 600 !important; } .sk-tools span + span::before { content: " · "; color: var(--accent); }
-  .honors, .referees { gap: 14px; } .honor { padding-top: 5px; row-gap: 3px; break-inside: avoid; } .hbig { font-size: 20px; } .hbig span { font-size: 8px; margin-left: 5px; } .honor p { font-size: 9.5px; line-height: 1.4; } .honor svg { max-width: 250px; }
-  .lval { font-size: 9.5px; } .lang { row-gap: 1px; } .langs { gap: 0 14px; }
-  .referee { padding: 6px 10px; row-gap: 1px; break-inside: avoid; border-top-width: 2px; } .referee .lab { font-size: 8px; } .referee dl { margin-top: 3px; row-gap: 0; grid-template-columns: 6rem minmax(0,1fr); font-size: 9.5px; } .referee dt { font-size: 8px; letter-spacing: .02em; text-transform: none; }
-  .honors, .referees { grid-template-columns: 1fr 1fr; } .langs { grid-template-columns: 1fr 1.6fr; }
-  .referee dl { grid-template-columns: 6.4rem minmax(0,1fr); } .referee dt { white-space: nowrap; }
-  #cv-skills { break-before: page; border-top: 0; }
-  .cv-block { zoom: 1.09; padding: 8px 0; } .pr-head { zoom: 1.09; }
-  .scroll-x { overflow: visible; }
-  .credit { display: none; }
+  body { font-size: 9.6px; line-height: 1.42; -webkit-print-color-adjust: exact; print-color-adjust: exact; } .nav, .skip, .jump, .tlw, .int, .end, .act, .no-print { display: none !important; } .print-only { display: block; } .in { padding: 0; max-width: none; }
+  main { zoom: 1.07; }
+  .cvh1 { padding: 0 0 8px; border-bottom: 1.4px solid var(--ink); } .cvh1 .in { display: block; } .lab { font-size: 9.5px; } h1 { font-size: 25px; margin: 1px 0 3px !important; letter-spacing: -.02em; } .role b, .role span { display: inline; font-size: 10.4px; } .role b::after { content: " | "; color: var(--mute); } .pf { font-size: 9.8px; margin-top: 5px !important; max-width: none; }
+  .con { display: flex; flex-wrap: wrap; gap: 2px 16px; background: none; color: var(--ink); padding: 0; margin-top: 5px !important; } .con div + div { border: 0; padding: 0; } .con div { display: flex; gap: 4px; } .con dt { font-size: 9.4px; color: var(--accent); } .con dd { font-size: 9.4px; line-height: 1.4; } .con a { color: var(--ink); text-decoration: none; }
+  .blk, .blk.t { padding: 7px 0; background: none; border-top: 1px solid var(--line) !important; } .cvh1 + * + * + .blk { border-top: 0 !important; } .blk > .in { grid-template-columns: 88px minmax(0, 1fr); gap: 0 14px; } .blk h2 { font-size: 11px; letter-spacing: 0; color: var(--accent); } .blk h2 small { font-size: 8.6px; margin-top: 2px; }
+  .ent { grid-template-columns: 88px minmax(0, 1fr); gap: 0 12px; break-inside: avoid; } .ent + .ent { margin-top: 5px; padding-top: 5px; } .per { font-size: 9.4px; line-height: 1.45; color: var(--ink); } .per small { font-size: 8.8px; } .ent h3, .ref h3 { font-size: 10.8px; } .org { font-size: 9.4px; } .dots { gap: 1px; margin-top: 2px !important; max-width: none; } .dots li { padding-left: 10px; } .dots li::before { width: 4px; height: 1.2px; }
+  .st1 { font-size: 9.2px; gap: 4px; } .st1 i { width: 7px; height: 7px; border-width: 1.2px; } .pubc { max-width: none; } .pubc .ti { font-size: 9.8px; line-height: 1.42; } .kv { margin: 3px 0 !important; gap: 0 20px; } .kv div { display: flex; gap: 5px; } .kv dt, .kv dd { font-size: 9.4px; }
+  .intl { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 2px 14px; } .intl li:nth-child(-n+3) { font-weight: 650; }
+  .key { gap: 0 14px; margin-bottom: 0 !important; } .skh { font-size: 10.4px; margin: 6px 0 0 !important; padding-bottom: 2px; border-width: 1px; } .key + .skh { margin-top: 4px !important; } .sk { grid-template-columns: 118px minmax(0, 1fr); gap: 0 10px; padding: 3.5px 0; break-inside: avoid; } .sk h4 { font-size: 9.6px; } .sk dl { gap: 1px; } .sk dl > div { grid-template-columns: 92px minmax(0, 1fr); gap: 0 8px; }
+  .two2 { gap: 0 20px; } .hn b.n { font-size: 10.8px; margin: 0; color: var(--ink); letter-spacing: 0; } .hn b.n span { font-size: 10.8px; margin-left: 3px; } table { font-size: 9.5px; max-width: none; } th, td { padding: 2px 8px 2px 0; } thead th { font-size: 8.8px; } .ref { break-inside: avoid; } .ref dl { font-size: 9.3px; grid-template-columns: 78px minmax(0, 1fr); gap: 0 8px; margin-top: 2px; } .ref a, .lnk { text-decoration: none; }
+  #cv-skills { break-before: page; border-top: 0 !important; padding-top: 0; }
 }
 </style>
 </head><body>
-<!-- shared symbols -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
-<defs>
-  <symbol id="g-hy-in" viewBox="0 0 48 32" overflow="visible">
-    <path class="st thin ln" d="M2 30 H46"/><path class="st thin mu dash" d="M2 12 H46"/>
-    <path class="st" d="M4 30 C 14 30, 18 16, 24 16 C 30 16, 36 29, 46 29"/>
-  </symbol>
-  <symbol id="g-hy-out" viewBox="0 0 48 32" overflow="visible">
-    <path class="st thin ln" d="M2 30 H46"/><path class="st thin mu dash" d="M2 12 H46"/>
-    <path class="st acc" d="M4 30 C 13 30, 17 1, 23 1 C 30 1, 36 29, 46 29"/>
-  </symbol>
-  <symbol id="g-ds-seen" viewBox="0 0 40 32" overflow="visible">
-    <rect class="st thin" x="1" y="1" width="38" height="30"/>
-    <path class="st ln" stroke-width="4" d="M20 1 C 15 11, 25 21, 20 31"/>
-    <path class="st thin" d="M14 1 C 9 11, 19 21, 14 31 M26 1 C 21 11, 31 21, 26 31"/>
-  </symbol>
-  <symbol id="g-ds-held" viewBox="0 0 40 32" overflow="visible">
-    <rect class="st thin acc dash" x="1" y="1" width="38" height="30"/>
-    <path class="st ln" stroke-width="4" d="M20 1 C 15 11, 25 21, 20 31"/>
-    <path class="st thin acc" d="M7 1 C 2 11, 12 21, 7 31 M33 1 C 28 11, 38 21, 33 31"/>
-  </symbol>
-  <symbol id="m-base" viewBox="0 0 140 86" overflow="visible">
-    <rect class="box" x=".5" y=".5" width="139" height="85"/>
-    <path class="st ln" stroke-width="11" d="M70 1 C 56 28, 86 56, 70 85"/>
-    <path class="st thin mu" d="M70 1 C 56 28, 86 56, 70 85"/>
-    <path class="st" d="M54 1 C 40 28, 70 56, 54 85 M86 1 C 72 28, 102 56, 86 85"/>
-  </symbol>
-  <symbol id="m-int" viewBox="0 0 140 86" overflow="visible">
-    <rect class="box" x=".5" y=".5" width="139" height="85"/>
-    <path class="st ln" stroke-width="11" d="M70 1 C 56 28, 86 56, 70 85"/>
-    <path class="st thin mu" d="M70 1 C 56 28, 86 56, 70 85"/>
-    <path class="st thin mu dash" d="M54 1 C 40 28, 70 56, 54 85 M86 1 C 72 28, 102 56, 86 85"/>
-    <path class="st acc" d="M22 1 C 8 28, 38 56, 22 85 M118 1 C 104 28, 134 56, 118 85"/>
-  </symbol>
-  <symbol id="s-done" viewBox="0 0 20 20"><circle cx="10" cy="10" r="8.5" fill="var(--ink)"/><path d="M6 10.4 L8.7 13 L14 7.4" fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
-  <symbol id="s-eval" viewBox="0 0 20 20"><circle cx="10" cy="10" r="8.5" fill="#fff" stroke="var(--accent)" stroke-width="1.4"/><path d="M10 1.5 A8.5 8.5 0 0 0 10 18.5 Z" fill="var(--accent)"/></symbol>
-  <symbol id="s-prop" viewBox="0 0 20 20"><circle cx="10" cy="10" r="8.5" fill="#fff" stroke="var(--mute)" stroke-width="1.3" stroke-dasharray="3 2.6"/></symbol>
-</defs>
-</svg>
-<!-- ===================== CV PAGE (#cv) ===================== -->
-<div class="view" id="view-cv">
-<nav class="snav" aria-label="CV sections"><div class="snav-in"><a class="backbtn" href="https://neginarwanlu.github.io/" data-site="research"><svg viewBox="0 0 14 14" aria-hidden="true"><path d="M13 7 H2 M7 2 L2 7 L7 12" fill="none" stroke="currentColor" stroke-width="1.5"/></svg>Research</a><a class="snav-title" href="#cv">Negin Arvanloo <span>·</span> Curriculum vitae</a><ol><li><a class="lk" href="#cv-education" data-sec="cv-education"><i>01</i>Education</a></li><li><a class="lk" href="#cv-publication" data-sec="cv-publication"><i>02</i>Publication</a></li><li><a class="lk" href="#cv-research" data-sec="cv-research"><i>03</i>Research experience</a></li><li><a class="lk" href="#cv-interests" data-sec="cv-interests"><i>04</i>Research interests</a></li><li><a class="lk" href="#cv-skills" data-sec="cv-skills"><i>05</i>Technical skills</a></li><li><a class="lk" href="#cv-honors" data-sec="cv-honors"><i>06</i>Honors and awards</a></li><li><a class="lk" href="#cv-professional" data-sec="cv-professional"><i>07</i>Professional experience</a></li><li><a class="lk" href="#cv-courses" data-sec="cv-courses"><i>08</i>Selected courses</a></li><li><a class="lk" href="#cv-language" data-sec="cv-language"><i>09</i>Languages</a></li><li><a class="lk" href="#cv-references" data-sec="cv-references"><i>10</i>References</a></li></ol><a class="thbtn" href="https://neginarwanlu.github.io/#thesis" data-site="research" data-hash="thesis"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 9 C 4 7, 6 11, 9 9 S 13 7, 15 9 M3 5 A5 3 0 0 1 13 5 M11 3.5 L13 5 L11 6.5" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Master’s thesis</span></a><a class="cvbtn dlbtn" href="Negin_Arvanloo_CV.pdf" download="Negin_Arvanloo_CV.pdf"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5 V10.5 M4 7 L8 11 L12 7 M2.5 14.5 H13.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span>Download CV (PDF)</span></a></div></nav>
-<main class="page" id="cv">
-<!-- print-only header: the downloadable PDF is printed from this page -->
-<div class="print-only pr-head"><div class="pr-top"><b>Negin Arvanloo</b><span>Curriculum vitae</span><a href="https://neginarwanlu.github.io/cv/">neginarwanlu.github.io/cv</a></div>
-<p class="pr-name">Negin Arvanloo</p><p class="pr-role">Civil Engineer | Water Resources &amp; Hydraulics</p>
-<p class="pr-con">Tehran, Iran · <a href="tel:+989106432346">+98 910 643 2346</a> · <a href="mailto:neginarwanlu@gmail.com">neginarwanlu@gmail.com</a> · LinkedIn: Negin Arvanloo</p></div>
-<header class="strip grid">
-  <span class="lab s1">Negin Arvanloo</span>
-  <span class="lab s2 mute">Civil Engineer | Water Resources &amp; Hydraulics</span>
-  <span class="lab s3 mute">Curriculum vitae</span>
-  <nav class="lab s4" aria-label="Quick links"><a href="https://neginarwanlu.github.io/" data-site="research">Research</a><a href="https://neginarwanlu.github.io/#progress" data-site="research" data-hash="progress">Progress</a><a href="https://neginarwanlu.github.io/#method" data-site="research" data-hash="method">Method</a><a href="https://neginarwanlu.github.io/#contact" data-site="research" data-hash="contact">Contact</a></nav>
-</header>
-<div class="cv-hero grid">
-  <span class="lab eyebrow">Negin Arvanloo</span>
-  <h1 class="display"><span class="ln" style="--d:80ms">Curriculum</span><span class="ln" style="--d:160ms"><em>vitae</em></span></h1>
-  <div class="ctas cv-dl" style="--d:240ms"><a class="cta pri" href="Negin_Arvanloo_CV.pdf" download="Negin_Arvanloo_CV.pdf">Download CV · PDF <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5 V10.5 M4 7 L8 11 L12 7 M2.5 14.5 H13.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a></div>
-</div>
-
-<!-- 10 · CURRICULUM VITAE -->
-<div class="unit-body grid cv-body">
-
-  <!-- identity band -->
-  <div class="wide cv-id anim">
-    <div class="cv-id-in">
-      <div class="cv-name"><span class="lab">Negin Arvanloo</span><p>Negin<br>Arvanloo</p><span class="cv-role">Civil Engineer | Water Resources &amp; Hydraulics</span></div>
-      <ul class="cv-contact">
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21 C 12 21 5 14 5 9.5 A7 7 0 0 1 19 9.5 C 19 14 12 21 12 21 Z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span><small>Location</small>Tehran, Iran</span></li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3 H10 L11.5 8 L9 9.5 C 10 12 12 14 14.5 15 L16 12.5 L21 14 V18 C 21 19.5 19.5 21 18 21 C 10 21 3 14 3 6 C 3 4.5 4.5 3 6 3 Z"/></svg><span><small>Phone</small><a href="tel:+989106432346">+98 910 643 2346</a></span></li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10 V17 M8 7 V7.2 M12 17 V10 M12 13 C 12 11 13.5 10 15 10 C 16.5 10 17 11 17 13 V17"/></svg><span><small>LinkedIn</small>Negin Arvanloo</span></li>
-        <li><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6 L12 13 L20.5 6"/></svg><span><small>Email</small><a href="mailto:neginarwanlu@gmail.com">neginarwanlu@gmail.com</a></span></li>
-      </ul>
-    </div>
-  </div>
-
-  <!-- timeline overview -->
-  <figure class="wide anim">
-  <div class="scroll-x"><svg class="fig fig-wide" viewBox="0 0 1000 360" role="img" aria-label="Timeline of education and experience from 2018: B.Sc. in Civil Engineering 2018 to 2022; structural designer for six months in 2022 to 2023; assistant project manager for six months in 2023 to 2024; M.Sc. in Water and Hydraulic Engineering from 2024, thesis defense scheduled for 28 January 2027, expected graduation February 2027; research assistant in February 2025; teaching assistant in Hydrodynamics from September 2025 to February 2026; research assistant from September 2025 to August 2026; manuscript submitted on 9 September 2026.">
-    <g class="t-small"><text x="170" y="14">2018</text><text x="258" y="14">2019</text><text x="346" y="14">2020</text><text x="434" y="14">2021</text><text x="522" y="14">2022</text><text x="610" y="14">2023</text><text x="698" y="14">2024</text><text x="786" y="14">2025</text><text x="874" y="14">2026</text><text x="962" y="14">2027</text></g>
-    <path class="st thin ln" d="M170 22 V340 M258 22 V340 M346 22 V340 M434 22 V340 M522 22 V340 M610 22 V340 M698 22 V340 M786 22 V340 M874 22 V340 M962 22 V340"/>
-    
-    
-    <text class="t-name" x="0" y="66">Education</text>
-    <text class="t-name" x="0" y="146">Research</text>
-    <text class="t-name" x="0" y="216">Teaching</text>
-    <text class="t-name" x="0" y="276">Professional</text>
-    <text class="t-name" x="0" y="330">Publication</text>
-    <text class="t-cap pop" style="--d:200ms" x="170" y="44">B.Sc. in Civil Engineering · Azad Islamic University of Tehran</text>
-    <rect class="grow" style="--d:100ms" x="170" y="52" width="352.0" height="22" fill="var(--ink)"/>
-    <text class="t-white pop" style="--d:700ms" x="179.8" y="67" font-size="11.5" font-weight="600">2018 – 2022</text>
-    <rect class="grow" style="--d:500ms" x="698" y="52" width="278.7" height="22" fill="var(--accent)"/>
-    
-    <text class="t-white pop" style="--d:1000ms" x="707.8" y="67" font-size="11.5" font-weight="600">2024 – Feb 2027, expected</text>
-    <text class="t-cap t-acc pop" style="--d:900ms" x="976.9" y="92" text-anchor="end">M.Sc. in Water &amp; Hydraulic Engineering · University of Tehran</text>
-    <rect class="grow" style="--d:900ms" x="793.3" y="132" width="7.3" height="22" fill="var(--accent)" fill-opacity=".55"/>
-    <text class="t-cap pop" style="--d:1100ms" x="785.5" y="147" text-anchor="end">Research Assistant · Feb 2025</text>
-    <rect class="grow" style="--d:1100ms" x="844.7" y="132" width="88.0" height="22" fill="var(--accent)"/>
-    <text class="t-cap t-acc pop" style="--d:1300ms" x="932.7" y="172" text-anchor="end">Research Assistant · Sep 2025 – Aug 2026</text>
-    <rect class="grow" style="--d:1250ms" x="844.7" y="202" width="44.0" height="22" fill="var(--ink)"/>
-    <text class="t-cap pop" style="--d:1400ms" x="836.8" y="217" text-anchor="end">Teaching Assistant · Hydrodynamics · Sep 2025 – Feb 2026</text>
-    <text class="t-cap pop" style="--d:1300ms" x="566" y="254" text-anchor="middle">Structural designer</text>
-    <rect class="grow" style="--d:1200ms" x="524" y="262" width="84.1" height="22" fill="url(#hatch)" stroke="var(--ink)" stroke-width="1.0"/>
-    <rect class="grow" style="--d:1350ms" x="612" y="262" width="84.1" height="22" fill="url(#hatch)" stroke="var(--ink)" stroke-width="1.0"/>
-    <text class="t-cap pop" style="--d:1450ms" x="654" y="302" text-anchor="middle">Assistant Project Manager</text>
-    <text class="t-sq pop" style="--d:1500ms" x="520" y="277" text-anchor="end">SIX MONTHS EACH</text>
-    <g class="pop" style="--d:1600ms"><path d="M968.6 48 L974.6 42 L968.6 36 L962.6 42 Z" fill="var(--ink)"/><path class="st thin" d="M968.6 48 V74"/><text class="t-cap" x="954" y="46" text-anchor="end" style="fill:var(--ink)">Thesis defense scheduled · 28 Jan 2027</text></g>
-    <g class="pop" style="--d:1700ms"><path d="M934.6 316 L944.4 326 L934.6 336 L924.8 326 Z" fill="var(--accent)"/><text class="t-cap t-acc" x="919.8" y="331" text-anchor="end">Karamouz, Arvanloo et al. · submitted 9 Sep 2026</text></g>
-    <defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#fff"/><path d="M0 0 V6" stroke="var(--ink)" stroke-width="1.6"/></pattern></defs>
-  </svg></div>
-  </figure>
-
-  <!-- Education -->
-  <div class="wide cv-block" id="cv-education">
-    <h3 class="cvh"><i>01</i>Education</h3>
-    <div class="cvc">
-      <div class="entry">
-        <span class="per">2024 – 2027<small>Expected graduation: February 2027</small></span>
-        <div>
-          <h4>M.Sc. in Water &amp; Hydraulic Engineering</h4>
-          <span class="org">University of Tehran</span>
-          <ul class="dots">
-            <li><b>Thesis:</b> Conceptual design for river training and water recirculation, social and economic development implications in urban areas</li>
-            <li><b>Supervisor:</b> Dr. Mohammad Karamouz</li>
-            <li><b>Thesis defense scheduled for 28 January 2027</b></li>
-            <li><b>GPA:</b> 16.25/20</li>
-          </ul>
-        </div>
-      </div>
-      <div class="entry">
-        <span class="per">2018 – 2022</span>
-        <div>
-          <h4>B.Sc. in Civil Engineering</h4>
-          <span class="org">Azad Islamic University of Tehran</span>
-          <ul class="dots"><li><b>GPA:</b> 3 / 4</li></ul>
-        </div>
-      </div>
-      <figure class="anim gpa">
-        <svg class="fig" viewBox="0 0 560 76" role="img" aria-label="M.Sc. grade point average: 16.25 out of 20."><g class="t-sq"><text x="130" y="12" text-anchor="middle">0</text><text x="235" y="12" text-anchor="middle">5</text><text x="340" y="12" text-anchor="middle">10</text><text x="445" y="12" text-anchor="middle">15</text><text x="550" y="12" text-anchor="end">20</text></g><path class="st thin ln" d="M130 20 V62 M235 20 V62 M340 20 V62 M445 20 V62 M550 20 V62"/><text class="t-body" font-weight="600" x="0" y="46">M.Sc. GPA</text><rect x="130" y="30" width="420" height="22" fill="var(--tint)"/><rect class="grow" style="--d:100ms" x="130" y="30" width="341.25" height="22" fill="var(--accent)"/><text class="pop" style="--d:900ms" x="463" y="46" text-anchor="end" font-size="12" font-weight="600" fill="#fff">16.25</text></svg>
-      </figure>
-    </div>
-  </div>
-
-  <!-- Publication -->
-  <div class="wide cv-block" id="cv-publication">
-    <h3 class="cvh"><i>02</i>Publication</h3>
-    <div class="cvc">
-      <div class="pub">
-        <svg class="pub-ic" viewBox="0 0 48 60" aria-hidden="true"><path class="st" d="M4 4 H32 L44 16 V56 H4 Z M32 4 V16 H44"/><path class="st thin" d="M12 26 H36 M12 33 H36 M12 40 H28"/></svg>
-        <div class="pub-text"><p>Karamouz, M., <b>Arvanloo, N.</b>, Kolahdouz, S., Moridi, A. (2026). Conceptual design of urban river training and water recirculation impacts on economic prosperity, social viability, and eco-solidarity. <span class="status-chip">Submitted manuscript</span></p>
-          <p class="journal"><span>Journal</span>Journal of Water Resources Planning and Management (ASCE)</p>
-          <p class="journal"><span>Submitted</span>9 September 2026</p>
-          <div class="contrib-list"><b>My contributions</b><ul class="dots">
-            <li>Led the hydraulic modelling and scenario evaluation. Prepared river cross-sections in ArcGIS and HEC-GeoRAS and ran 1D HEC-RAS simulations.</li>
-            <li>Conducted the multi-criteria Eco-Index assessment and Monte Carlo uncertainty analysis.</li>
-            <li>Performed the cost–benefit analysis of the proposed recirculation design.</li>
-            <li>Wrote the full manuscript and submitted it to the journal.</li>
-          </ul></div></div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Research experience -->
-  <div class="wide cv-block" id="cv-research">
-    <h3 class="cvh"><i>03</i>Research experience</h3>
-    <div class="cvc">
-      <div class="entry">
-        <span class="per">Ongoing</span>
-        <div><h4>Highwood River 2D Flood Modelling and Surrogate Research</h4><ul class="dots">
-          <li><b>HEC-RAS 2D workflow:</b> terrain and mesh preparation, breaklines, Manning’s roughness, boundary conditions and initial unsteady simulations, with the June 2013 flood as the historical reference.</li>
-          <li><b>Highway 543 bathymetry sensitivity:</b> investigating how the bridge-bed representation affects the model.</li>
-          <li><b>Proposed experiments:</b> paired baseline and intervention simulations for floodplain-reconnection designs.</li>
-          <li><b>Surrogate modelling:</b> CNN and U-Net prototypes were PyTorch practice. Highwood surrogate training and benchmarking are planned.</li>
-        </ul></div>
-      </div>
-      <div class="entry">
-        <span class="per">Sep 2025 – Aug 2026</span>
-        <div><h4>Research Assistant</h4><ul class="dots"><li>Conceptual design and river training</li></ul></div>
-      </div>
-      <div class="entry">
-        <span class="per">Sep 2025 – Feb 2026</span>
-        <div><h4>Teaching Assistant</h4><ul class="dots"><li>Hydrodynamics</li></ul></div>
-      </div>
-      <div class="entry">
-        <span class="per">February 2025</span>
-        <div><h4>Research Assistant</h4><ul class="dots"><li>Recirculation of water in semi-arid areas</li><li>M.Sc. Thesis, University of Tehran</li></ul></div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Research interests -->
-  <div class="wide cv-block" id="cv-interests">
-    <h3 class="cvh"><i>04</i>Research interests</h3>
-    <div class="cvc">
-      <figure class="anim interests-fig">
-      <div class="scroll-x"><svg class="fig fig-wide" viewBox="0 0 1000 460" role="img" aria-label="Six research interests: decision-making under uncertainty, nature-based solutions, multi-criteria decision analysis, probabilistic inundation, urban river training, hydraulic design.">
-        <circle class="ring" cx="500" cy="230" r="102" fill="none" stroke="var(--accent)" stroke-width="1.25" stroke-dasharray="3 7"/>
-        <circle cx="500" cy="230" r="88" fill="var(--ink)"/>
-        <text class="t-white" x="500" y="216" text-anchor="middle" font-size="11" letter-spacing="1.5">RESEARCH</text>
-        <text class="t-white" x="500" y="242" text-anchor="middle" font-size="20" font-weight="600" letter-spacing="-0.4">Interests</text>
-        <text x="500" y="264" text-anchor="middle" font-size="11" fill="#8FD3D9" letter-spacing="1">SIX THEMES</text>
-<path class="st thin d" pathLength="1" style="--d:300ms" d="M500.0 128.0 L500.0 60.0"/>
-<circle class="pop" style="--d:600ms" cx="500.0" cy="60.0" r="7" fill="var(--bg)" stroke="var(--accent)" stroke-width="1.5"/><circle class="pop" style="--d:600ms" cx="500.0" cy="60.0" r="3" fill="var(--accent)"/>
-<text class="t-leaf pop" style="--d:680ms" x="500.0" y="44.0" text-anchor="middle">Decision-making under uncertainty</text>
-<path class="st thin d" pathLength="1" style="--d:430ms" d="M588.3 179.0 L716.5 145.0"/>
-<circle class="pop" style="--d:730ms" cx="716.5" cy="145.0" r="7" fill="var(--bg)" stroke="var(--accent)" stroke-width="1.5"/><circle class="pop" style="--d:730ms" cx="716.5" cy="145.0" r="3" fill="var(--accent)"/>
-<text class="t-leaf pop" style="--d:810ms" x="732.5" y="150.0" text-anchor="start">Nature-based Solutions</text>
-<path class="st thin d" pathLength="1" style="--d:560ms" d="M588.3 281.0 L716.5 315.0"/>
-<circle class="pop" style="--d:860ms" cx="716.5" cy="315.0" r="7" fill="var(--bg)" stroke="var(--accent)" stroke-width="1.5"/><circle class="pop" style="--d:860ms" cx="716.5" cy="315.0" r="3" fill="var(--accent)"/>
-<text class="t-leaf pop" style="--d:940ms" x="732.5" y="320.0" text-anchor="start">Multi-criteria decision analysis</text>
-<path class="st thin d" pathLength="1" style="--d:690ms" d="M500.0 332.0 L500.0 400.0"/>
-<circle class="pop" style="--d:990ms" cx="500.0" cy="400.0" r="7" fill="var(--bg)" stroke="var(--accent)" stroke-width="1.5"/><circle class="pop" style="--d:990ms" cx="500.0" cy="400.0" r="3" fill="var(--accent)"/>
-<text class="t-leaf pop" style="--d:1070ms" x="500.0" y="426.0" text-anchor="middle">Probabilistic Inundation</text>
-<path class="st thin d" pathLength="1" style="--d:820ms" d="M411.7 281.0 L283.5 315.0"/>
-<circle class="pop" style="--d:1120ms" cx="283.5" cy="315.0" r="7" fill="var(--bg)" stroke="var(--accent)" stroke-width="1.5"/><circle class="pop" style="--d:1120ms" cx="283.5" cy="315.0" r="3" fill="var(--accent)"/>
-<text class="t-leaf pop" style="--d:1200ms" x="267.5" y="320.0" text-anchor="end">Urban river training</text>
-<path class="st thin d" pathLength="1" style="--d:950ms" d="M411.7 179.0 L283.5 145.0"/>
-<circle class="pop" style="--d:1250ms" cx="283.5" cy="145.0" r="7" fill="var(--bg)" stroke="var(--accent)" stroke-width="1.5"/><circle class="pop" style="--d:1250ms" cx="283.5" cy="145.0" r="3" fill="var(--accent)"/>
-<text class="t-leaf pop" style="--d:1330ms" x="267.5" y="150.0" text-anchor="end">Hydraulic design</text>
-      </svg></div>
-      </figure>
-      <ul class="interests">
-        <li>Decision-making under uncertainty</li><li>Nature-based Solutions</li><li>Multi-criteria decision analysis</li><li>Probabilistic Inundation</li><li>Urban river training</li><li>Hydraulic design</li>
-      </ul>
-    </div>
-  </div>
-
-  <!-- Software skills -->
-  <div class="wide cv-block" id="cv-skills">
-    <h3 class="cvh"><i>05</i>Technical skills</h3>
-    <div class="cvc anim">
-      <ul class="skills">
-        <li class="lead" style="--d:0ms"><span class="sk-cat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 14 C 5 11, 7 11, 10 14 S 15 17, 18 14 S 21 12, 22 12 M2 19 C 5 16, 7 16, 10 19 S 15 22, 18 19 M12 3 C 12 3 8 8 8 10 A4 4 0 0 0 16 10 C 16 8 12 3 12 3 Z"/></svg><span>Hydraulic Modelling<small>Main tool</small></span></span><div class="sk-body"><p>Terrain and mesh preparation, breaklines, roughness mapping and interpretation of inundation outputs.</p><span class="sk-tools"><span class="hl">HEC-RAS 2D unsteady</span><span>HEC-RAS 1D steady</span><span>RAS Mapper</span></span><p class="sk-comp"><b>Complementary:</b> HEC-HMS</p></div></li>
-        <li class="lead" style="--d:80ms"><span class="sk-cat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7 L3 12 L8 17 M16 7 L21 12 L16 17 M14 4 L10 20"/></svg><span>Programming<small>Main tools</small></span></span><div class="sk-body"><span class="sk-tools"><span class="hl">Python</span><span class="hl">PyTorch</span><span>MATLAB</span></span></div></li>
-        <li class="lead" style="--d:160ms"><span class="sk-cat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4 H8 V20 H3 Z M10 7 H14 V17 H10 Z M16 4 H21 V20 H16 Z"/></svg><span>Deep Learning<small>Hands-on practice</small></span></span><div class="sk-body"><p><b>Implemented CNN and U-Net prototypes in PyTorch.</b></p><span class="sk-tools"><span class="hl">CNN</span><span class="hl">U-Net</span><span>Encoder–decoder architectures</span><span>Skip connections</span><span>Raster tensors</span><span>Patch extraction</span><span>Hydrograph encoding</span></span></div></li>
-        <li style="--d:240ms"><span class="sk-cat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 V4 M4 20 H20 M7 16 L11 11 L14 13 L19 6"/></svg><span>Machine Learning</span></span><div class="sk-body"><p>Supervised learning for regression and classification.</p><span class="sk-tools"><span>Feature engineering</span><span>Training and validation workflows</span><span>Model evaluation</span></span></div></li>
-        <li style="--d:320ms"><span class="sk-cat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6 L9 3 L15 6 L21 3 V18 L15 21 L9 18 L3 21 Z M9 3 V18 M15 6 V21"/></svg><span>GIS and Terrain</span></span><div class="sk-body"><span class="sk-tools"><span>ArcGIS</span><span>HEC-GeoRAS</span></span><p class="sk-comp"><b>Complementary:</b> Global Mapper</p></div></li>
-        <li style="--d:400ms"><span class="sk-cat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5 H10 V10 H4 Z M14 5 H20 V10 H14 Z M9 15 H15 V20 H9 Z M7 10 V12.5 H17 V10 M12 12.5 V15"/></svg><span>Hydraulic Surrogate Architectures<small>Reviewed</small></span></span><div class="sk-body"><span class="sk-tools"><span>SGUnet</span><span>DeepONet / PI-DeepONet</span><span>mSWE-GNN</span><span>GINO</span><span>Multi-resolution neural operators</span><span>FloodSformer</span><span>Conditional diffusion</span></span><p>Statistical and machine-learning comparators reviewed: LSG, PCA–Gaussian process and Tweedie XGBoost.</p><a class="sk-link" href="https://neginarwanlu.github.io/#architectures" data-site="research" data-hash="architectures">See the architecture panels in the proposal →</a></div></li>
-        <li style="--d:480ms"><span class="sk-cat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 19 C 8 19 8 5 12 5 C 16 5 16 19 22 19 M12 5 V19 M7 21 H17"/></svg><span>Uncertainty and Decision Analysis</span></span><div class="sk-body"><p>Applied in my master’s research:</p><span class="sk-tools"><span>Monte Carlo simulation</span><span>Multi-criteria assessment</span></span><p>Studied for the proposed Highwood experiments: deep ensembles, conformal prediction and active learning.</p></div></li>
-        <li style="--d:560ms"><span class="sk-cat"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="12" r="3"/><circle cx="6" cy="18" r="3"/><path d="M9 6 C 13 6, 15 8, 15.5 10 M15.5 14 C 15 16, 13 18, 9 18 M6 9 V15"/></svg><span>System Dynamics</span></span><div class="sk-body"><span class="sk-tools"><span>Vensim</span></span></div></li>
-      </ul>
-    </div>
-  </div>
-
-  <!-- Honors -->
-  <div class="wide cv-block" id="cv-honors">
-    <h3 class="cvh"><i>06</i>Honors and awards</h3>
-    <div class="cvc anim">
-      <div class="honors">
-        <div class="honor">
-          <div class="hbig">250<span>rank</span></div>
-          <p>Ranked 250 among more than 10000 participants in the national annual entrance exam of Iranian universities for graduate students in civil engineering.</p>
-          <svg class="fig" viewBox="0 0 400 54" role="img" aria-label="Rank 250 marked on a scale of more than 10,000 participants.">
-            <rect x="0" y="18" width="400" height="8" fill="var(--tint)"/>
-            <rect class="grow" style="--d:200ms" x="0" y="18" width="400" height="8" fill="var(--line)"/>
-            <path class="pop" style="--d:900ms" d="M10 8 L10 34" stroke="var(--accent)" stroke-width="2"/>
-            <circle class="pop" style="--d:900ms" cx="10" cy="22" r="5" fill="var(--accent)"/>
-            <text class="t-sq t-acc pop" style="--d:1000ms" x="20" y="12">250</text>
-            <text class="t-sq" x="0" y="48">1</text><text class="t-sq" x="400" y="48" text-anchor="end">10,000+ PARTICIPANTS</text>
-          </svg>
-        </div>
-        <div class="honor">
-          <div class="hbig">3<sup>rd</sup><span>of 20</span></div>
-          <p>Ranked 3rd out of 20 M.Sc. students in the first year.</p>
-          <svg class="fig" viewBox="0 0 400 54" role="img" aria-label="Twenty students, with the third position highlighted.">
-            <circle class="pop" style="--d:300ms" cx="10" cy="28" r="5" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.1"/>
-<circle class="pop" style="--d:340ms" cx="30" cy="28" r="5" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.1"/>
-<circle class="pop" style="--d:380ms" cx="50" cy="28" r="7" fill="var(--accent)"/>
-<circle class="pop" style="--d:420ms" cx="70" cy="28" r="5" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.1"/>
-<circle class="pop" style="--d:460ms" cx="90" cy="28" r="5" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.1"/>
-<circle class="pop" style="--d:500ms" cx="110" cy="28" r="5" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.1"/>
-<circle class="pop" style="--d:540ms" cx="130" cy="28" r="5" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.1"/>
-<circle class="pop" style="--d:580ms" cx="150" cy="28" r="5" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.1"/>
-<circle class="pop" style="--d:620ms" cx="170" cy="28" r="5" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.1"/>
-<circle class="pop" style="--d:660ms" cx="190" cy="28" r="5" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.1"/>
-<circle class="pop" style="--d:700ms" cx="210" cy="28" r="5" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.1"/>
-<circle class="pop" style="--d:740ms" cx="230" cy="28" r="5" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.1"/>
-<circle class="pop" style="--d:780ms" cx="250" cy="28" r="5" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.1"/>
-<circle class="pop" style="--d:820ms" cx="270" cy="28" r="5" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.1"/>
-<circle class="pop" style="--d:860ms" cx="290" cy="28" r="5" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.1"/>
-<circle class="pop" style="--d:900ms" cx="310" cy="28" r="5" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.1"/>
-<circle class="pop" style="--d:940ms" cx="330" cy="28" r="5" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.1"/>
-<circle class="pop" style="--d:980ms" cx="350" cy="28" r="5" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.1"/>
-<circle class="pop" style="--d:1020ms" cx="370" cy="28" r="5" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.1"/>
-<circle class="pop" style="--d:1060ms" cx="390" cy="28" r="5" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.1"/>
-            <text class="t-sq t-acc pop" style="--d:1200ms" x="50" y="12" text-anchor="middle">3RD</text>
-            <text class="t-sq" x="0" y="50">1</text><text class="t-sq" x="400" y="50" text-anchor="end">20 M.SC. STUDENTS</text>
-          </svg>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Professional experience -->
-  <div class="wide cv-block" id="cv-professional">
-    <h3 class="cvh"><i>07</i>Professional experience</h3>
-    <div class="cvc">
-      <div class="entry">
-        <span class="per">2023 – 2024<small>six months</small></span>
-        <div><h4>Assistant Project Manager</h4><span class="org">at Aloom Gostar Company, Tehran, Iran.</span></div>
-      </div>
-      <div class="entry">
-        <span class="per">2022 – 2023<small>six months</small></span>
-        <div><h4>Structural designer</h4><span class="org">At Faraadco Company, Tehran, Iran.</span></div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Selected courses -->
-  <div class="wide cv-block" id="cv-courses">
-    <h3 class="cvh"><i>08</i>Selected courses</h3>
-    <div class="cvc">
-      <ul class="dots print-only"><li><b>Hydrodynamics</b> — Grade: 18 / 20 · Ranked 1st of 16</li><li><b>Hydraulic structure design</b> — Grade: 17 / 20</li><li><b>Advanced Hydrology</b> — Grade: 16 / 20</li><li><b>Advanced Groundwater Hydrology</b> — Grade: 17.7 / 20</li><li><b>Climate Change</b> — Grade: 17.49 / 20</li></ul>
-      <figure class="anim">
-      <div class="scroll-x"><svg class="fig fig-wide" viewBox="0 0 990 270" role="img" aria-label="Selected course grades: Hydrodynamics 18 out of 20, ranked first of 16; Hydraulic structure design 17 out of 20; Advanced Hydrology 16 out of 20; Advanced Groundwater Hydrology 17.7 out of 20; Climate Change 17.49 out of 20.">
-        <g class="t-sq"><text x="260" y="14" text-anchor="middle">0</text><text x="385" y="14" text-anchor="middle">5</text><text x="510" y="14" text-anchor="middle">10</text><text x="635" y="14" text-anchor="middle">15</text><text x="760" y="14" text-anchor="middle">20</text></g>
-        <path class="st thin ln" d="M260 22 V250 M385 22 V250 M510 22 V250 M635 22 V250 M760 22 V250"/>
-        <text class="t-body" font-weight="600" x="0" y="50">Hydrodynamics</text>
-        <rect class="grow" style="--d:100ms" x="260" y="34" width="450" height="24" fill="var(--accent)"/>
-        <text class="pop" style="--d:900ms" x="702" y="51" text-anchor="end" font-size="12.5" font-weight="600" fill="#fff">18</text>
-        <text class="t-body" font-weight="600" x="0" y="96">Hydraulic structure design</text>
-        <rect class="grow" style="--d:220ms" x="260" y="80" width="425" height="24" fill="var(--ink)"/>
-        <text class="pop" style="--d:1000ms" x="677" y="97" text-anchor="end" font-size="12.5" font-weight="600" fill="#fff">17</text>
-        <text class="t-body" font-weight="600" x="0" y="142">Advanced Hydrology</text>
-        <rect class="grow" style="--d:340ms" x="260" y="126" width="400" height="24" fill="var(--ink)"/>
-        <text class="pop" style="--d:1100ms" x="652" y="143" text-anchor="end" font-size="12.5" font-weight="600" fill="#fff">16</text>
-        <text class="t-body" font-weight="600" x="0" y="188">Advanced Groundwater Hydrology</text>
-        <rect class="grow" style="--d:460ms" x="260" y="172" width="442.5" height="24" fill="var(--ink)"/>
-        <text class="pop" style="--d:1200ms" x="694.5" y="189" text-anchor="end" font-size="12.5" font-weight="600" fill="#fff">17.7</text>
-        <text class="t-body" font-weight="600" x="0" y="234">Climate Change</text>
-        <rect class="grow" style="--d:580ms" x="260" y="218" width="437.25" height="24" fill="var(--ink)"/>
-        <text class="pop" style="--d:1300ms" x="689.25" y="235" text-anchor="end" font-size="12.5" font-weight="600" fill="#fff">17.49</text>
-        <g class="pop" style="--d:1500ms"><rect x="784" y="34" width="124" height="24" rx="12" fill="var(--bg)" stroke="var(--accent)" stroke-width="1.3"/><text class="t-sq t-acc" x="846" y="50" text-anchor="middle">RANKED 1ST OF 16</text></g>
-        </svg></div>
-      </figure>
-    </div>
-  </div>
-
-  <!-- Language -->
-  <div class="wide cv-block" id="cv-language">
-    <h3 class="cvh"><i>09</i>Languages</h3>
-    <div class="cvc">
-      <div class="langs anim">
-        <div class="lang"><span class="lname">Persian</span><span class="lval">Native language</span>
-          <svg class="fig" viewBox="0 0 300 30" aria-hidden="true"><rect x="0" y="10" width="300" height="10" fill="var(--tint)"/><rect class="grow" x="0" y="10" width="300" height="10" fill="var(--ink)"/></svg></div>
-        <div class="lang"><span class="lname">English</span><span class="lval">IELTS Academic (mock test result): overall band 6.5 <span class="mute">(Official test planned for July 2027)</span></span>
-          <svg class="fig" viewBox="0 0 560 74" role="img" aria-label="IELTS band scale from 0 to 9 with a marker at overall band 6.5 from a mock test.">
-            <rect x="20" y="22" width="520" height="10" fill="var(--tint)"/>
-            <rect class="grow" style="--d:100ms" x="20" y="22" width="375.6" height="10" fill="var(--accent)"/>
-            <g class="t-sq"><text x="20" y="60" text-anchor="middle">0</text><text x="77.8" y="60" text-anchor="middle">1</text><text x="135.6" y="60" text-anchor="middle">2</text><text x="193.3" y="60" text-anchor="middle">3</text><text x="251.1" y="60" text-anchor="middle">4</text><text x="308.9" y="60" text-anchor="middle">5</text><text x="366.7" y="60" text-anchor="middle">6</text><text x="424.4" y="60" text-anchor="middle">7</text><text x="482.2" y="60" text-anchor="middle">8</text><text x="540" y="60" text-anchor="middle">9</text></g>
-            <path class="st thin mu" d="M20 36 V42 M77.8 36 V42 M135.6 36 V42 M193.3 36 V42 M251.1 36 V42 M308.9 36 V42 M366.7 36 V42 M424.4 36 V42 M482.2 36 V42 M540 36 V42"/>
-            <g class="pop" style="--d:1100ms"><circle cx="395.6" cy="27" r="9" fill="var(--bg)" stroke="var(--accent)" stroke-width="1.5" stroke-dasharray="3 2.5"/><text class="t-sq t-acc" x="395.6" y="10" text-anchor="middle">6.5 · MOCK</text></g>
-          </svg></div>
-      </div>
-    </div>
-  </div>
-
-  <!-- References -->
-  <div class="wide cv-block" id="cv-references">
-    <h3 class="cvh"><i>10</i>References</h3>
-    <div class="cvc">
-      <div class="referees">
-        <div class="referee"><span class="lab mute">Referee</span><h4>Dr. Mohammad Karamouz</h4><span class="org">Professor · University of Tehran</span>
-          <dl><dt>ResearchGate</dt><dd>Mohammad Karamouz</dd><dt>Google Scholar</dt><dd>Mohammad Karamouz</dd><dt>Email</dt><dd><a href="mailto:karamouz@ut.ac.ir">karamouz@ut.ac.ir</a></dd></dl></div>
-        <div class="referee"><span class="lab mute">Referee</span><h4>Dr. Seyed Taghi Omid Naeeni</h4><span class="org">Associate Professor · University of Tehran</span>
-          <dl><dt>ResearchGate</dt><dd><a href="https://www.researchgate.net/profile/Seyed-Taghi-Omid-Naeeni">Seyed Taghi Omid Naeeni</a></dd><dt>Google Scholar</dt><dd>Seyed Taghi Omid Naeeni</dd><dt>Email</dt><dd><a href="mailto:stnaeeni@ut.ac.ir">stnaeeni@ut.ac.ir</a></dd></dl></div>
-      </div>
-    </div>
-  </div>
-
-</div>
-<footer class="credit"><span>Negin Arvanloo · Civil Engineer | Water Resources &amp; Hydraulics</span><span><a href="https://neginarwanlu.github.io/" data-site="research" style="text-decoration:none">← Back to the research proposal</a></span></footer>
+<a class="skip" href="#cv">Skip to content</a>
+<header class="nav"><div class="in"><a class="brand" href="https://neginarwanlu.github.io/" data-site="research">Negin Arvanloo</a><button class="navb" type="button" aria-expanded="false" aria-controls="navl">Menu</button><nav aria-label="Main"><ul id="navl"><li><a href="https://neginarwanlu.github.io/#problem" data-site="research" data-hash="problem">Research</a></li><li><a href="https://neginarwanlu.github.io/#progress" data-site="research" data-hash="progress">Current work</a></li><li><a href="https://neginarwanlu.github.io/#method" data-site="research" data-hash="method">Methodology</a></li><li><a href="https://neginarwanlu.github.io/#thesis" data-site="research" data-hash="thesis">Master’s thesis</a></li><li><a href="#top" aria-current="page">CV</a></li><li><a href="https://neginarwanlu.github.io/#contact" data-site="research" data-hash="contact">Contact</a></li></ul></nav></div></header>
+<main id="cv">
+<div class="cvh1"><div class="in"><div><p class="lab">Curriculum vitae</p><h1>Negin Arvanloo</h1><p class="role"><b>Water and Hydraulic Engineering</b><span>Computational Hydraulics | Flood Modelling | Machine Learning</span></p>
+<p class="pf">MSc student in Water and Hydraulic Engineering at the University of Tehran, specialising in <b>computational hydraulics and flood modelling</b>. Applied HEC-RAS 1D and Monte Carlo analysis in master’s research that led to a <b>manuscript submitted to an ASCE journal</b>. Now developing a HEC-RAS 2D model of the Highwood River in Canada. Works with Python and PyTorch, and is interested in <b>reliable machine learning surrogates</b> for hydrodynamic models.</p><p class="pf" style="margin-top:12px!important;font-weight:600">Seeking funded PhD opportunities for 2028 entry.</p>
+<div class="act"><a class="btn pri" href="Negin_Arvanloo_CV.pdf" download="Negin_Arvanloo_CV.pdf">Download CV (PDF)<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.5 V10.5 M4 7 L8 11 L12 7 M2.5 14.5 H13.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></a><a class="btn" href="https://neginarwanlu.github.io/" data-site="research">Proposed research</a></div></div>
+<dl class="con"><div><dt>Location</dt><dd>Tehran, Iran</dd></div><div><dt>Email</dt><dd><a href="mailto:neginarwanlu@gmail.com">neginarwanlu@gmail.com</a></dd></div><div><dt>Phone</dt><dd><a href="tel:+989106432346">+98 910 643 2346</a></dd></div><div><dt>LinkedIn</dt><dd>Negin Arvanloo</dd></div><div class="print-only"><dt>Website</dt><dd><a href="https://neginarwanlu.github.io/">neginarwanlu.github.io</a></dd></div></dl></div></div>
+<nav class="jump" aria-label="CV sections"><div class="in"><ul><li><a href="#cv-education">Education</a></li><li><a href="#cv-research">Research experience</a></li><li><a href="#cv-publication">Submitted manuscript</a></li><li><a href="#cv-interests">Research interests</a></li><li><a href="#cv-skills">Technical skills</a></li><li><a href="#cv-teaching">Teaching</a></li><li><a href="#cv-honors">Honours</a></li><li><a href="#cv-professional">Professional experience</a></li><li><a href="#cv-courses">Selected courses</a></li><li><a href="#cv-language">Languages</a></li><li><a href="#cv-references">References</a></li></ul></div></nav>
+<div class="tlw"><div class="in"><h2>Education and experience at a glance</h2><figure class="sx" tabindex="0" role="region" aria-label="Timeline"><svg class="fig" viewBox="0 0 1180 316" role="img" aria-label="Timeline from 2018 to the intended PhD entry in 2028. B.Sc. in Civil Engineering 2018 to 2022. M.Sc. in Water and Hydraulic Engineering 2024 to February 2027, with the thesis defence scheduled for 28 January 2027. Research assistant in February 2025 and from September 2025 to August 2026. Teaching assistant from September 2025 to February 2026. Structural designer for six months in 2022 to 2023, and assistant project manager for six months in 2023 to 2024. Manuscript submitted on 9 September 2026. Official IELTS Academic examination planned for July 2027."><path d="M120 26 V304" stroke="#C5D3D8"/><text class="y" x="120" y="16" text-anchor="middle">2018</text><path d="M220 26 V304" stroke="#C5D3D8"/><text class="y" x="220" y="16" text-anchor="middle">2019</text><path d="M320 26 V304" stroke="#C5D3D8"/><text class="y" x="320" y="16" text-anchor="middle">2020</text><path d="M420 26 V304" stroke="#C5D3D8"/><text class="y" x="420" y="16" text-anchor="middle">2021</text><path d="M520 26 V304" stroke="#C5D3D8"/><text class="y" x="520" y="16" text-anchor="middle">2022</text><path d="M620 26 V304" stroke="#C5D3D8"/><text class="y" x="620" y="16" text-anchor="middle">2023</text><path d="M720 26 V304" stroke="#C5D3D8"/><text class="y" x="720" y="16" text-anchor="middle">2024</text><path d="M820 26 V304" stroke="#C5D3D8"/><text class="y" x="820" y="16" text-anchor="middle">2025</text><path d="M920 26 V304" stroke="#C5D3D8"/><text class="y" x="920" y="16" text-anchor="middle">2026</text><path d="M1020 26 V304" stroke="#C5D3D8"/><text class="y" x="1020" y="16" text-anchor="middle">2027</text><path d="M1120 26 V304" stroke="#C5D3D8"/><text class="y" x="1120" y="16" text-anchor="middle">2028</text><text class="n" x="0" y="60">Education</text><text class="n" x="0" y="128">Research</text><text class="n" x="0" y="196">Teaching</text><text class="n" x="0" y="238">Professional</text><text class="n" x="0" y="292">Next steps</text><rect x="120" y="42" width="400" height="26" fill="#122B39"/><text class="w" x="130" y="60">B.Sc. in Civil Engineering</text><rect x="720" y="42" width="312" height="26" fill="#006D77"/><text class="w" x="730" y="60">M.Sc. in Water and Hydraulic Engineering</text><path d="M1028 34 v42" stroke="#122B39" stroke-width="2.5"/><text x="1044" y="54">Defence scheduled</text><text x="1044" y="73">28 January 2027</text><rect x="828" y="110" width="9" height="26" fill="#006D77"/><text x="818" y="128" text-anchor="end">Research Assistant, February 2025</text><rect x="887" y="110" width="100" height="26" fill="#006D77"/><text x="887" y="156">Research Assistant, Sep 2025 – Aug 2026</text><path d="M989 123 l9 -9 9 9 -9 9 z" fill="#122B39"/><text x="1015" y="116">Manuscript submitted</text><text x="1015" y="134">9 September 2026</text><rect x="887" y="178" width="50" height="26" fill="#122B39"/><text x="877" y="196" text-anchor="end">Teaching Assistant, Hydrodynamics</text><rect x="522" y="221" width="96" height="24" fill="#fff" stroke="#526571" stroke-dasharray="4 3"/><rect x="622" y="221" width="96" height="24" fill="#fff" stroke="#526571" stroke-dasharray="4 3"/><text x="510" y="238" text-anchor="end">Structural designer</text><text x="730" y="238">Assistant Project Manager (six months each)</text><circle cx="1074" cy="287" r="7" fill="#fff" stroke="#006D77" stroke-width="2.5"/><text x="1058" y="292" text-anchor="end">Official IELTS Academic, July 2027</text><circle cx="1120" cy="287" r="7" fill="#fff" stroke="#006D77" stroke-width="2.5"/><text class="n" x="1106" y="268" text-anchor="end">PhD entry</text></svg></figure></div></div>
+<section class="blk" id="cv-education" aria-labelledby="h-education"><div class="in"><h2 id="h-education">Education</h2><div><div class="ent"><p class="per">2024 – 2027<small>Expected graduation: February 2027</small></p><div><h3>M.Sc. in Water and Hydraulic Engineering</h3><p class="org">University of Tehran</p><ul class="dots"><li><b>Thesis:</b> Conceptual design for river training and water recirculation, social and economic development implications in urban areas</li><li><b>Supervisor:</b> Dr. Mohammad Karamouz</li><li><b>Thesis defence:</b> scheduled for 28 January 2027</li><li><b>GPA:</b> 16.25/20</li></ul></div></div><div class="ent"><p class="per">2018 – 2022</p><div><h3>B.Sc. in Civil Engineering</h3><p class="org">Azad Islamic University of Tehran</p><ul class="dots"><li><b>GPA:</b> 3 / 4</li></ul></div></div></div></div></section>
+<section class="blk" id="cv-research" aria-labelledby="h-research"><div class="in"><h2 id="h-research">Research experience</h2><div><div class="ent"><p class="per">Current<small>Highwood River, Alberta, Canada</small></p><div><h3>HEC-RAS 2D flood modelling and surrogate research</h3><p class="org">Foundation for proposed doctoral research</p><ul class="dots"><li><b>Developed</b> the terrain, computational mesh, breaklines, Manning’s roughness layer and boundary conditions of a HEC-RAS 2D model.</li><li><b>Ran</b> initial unsteady simulations, with the June 2013 flood as the historical reference. The model is not yet calibrated or validated.</li><li><b>Investigating</b> how the riverbed representation at the Highway 543 bridge affects the model.</li><li><b>Implemented</b> CNN and U-Net prototypes in PyTorch as part of hands-on model development exercises. Training and evaluation on the Highwood hydraulic simulation dataset are planned.</li></ul><p class="no-print" style="margin-top:12px"><a class="lnk" href="https://neginarwanlu.github.io/#progress" data-site="research" data-hash="progress">See the work under way</a></p></div></div><div class="ent"><p class="per">M.Sc. thesis<small>Zayandeh-Rud, Isfahan, Iran</small></p><div><h3>River training and water recirculation in an urban river</h3><p class="org">University of Tehran, supervised by Dr. Mohammad Karamouz</p><ul class="dots"><li><b>Prepared</b> river cross-sections in ArcGIS and HEC-GeoRAS, and led the 1D HEC-RAS modelling and scenario evaluation.</li><li><b>Applied</b> Multi-Criteria Decision Analysis in the Eco-Index assessment.</li><li><b>Analysed</b> uncertainty with Monte Carlo simulation.</li><li><b>Performed</b> the cost–benefit analysis of the proposed recirculation design.</li></ul><p class="no-print" style="margin-top:12px"><a class="lnk" href="https://neginarwanlu.github.io/#thesis" data-site="research" data-hash="thesis">Read the master’s research</a></p></div></div><div class="ent"><p class="per">Sep 2025 – Aug 2026</p><div><h3>Research Assistant</h3><p class="org">Conceptual design and river training</p></div></div><div class="ent"><p class="per">February 2025</p><div><h3>Research Assistant</h3><p class="org">Recirculation of water in semi-arid areas, M.Sc. thesis, University of Tehran</p></div></div></div></div></section>
+<section class="blk t" id="cv-publication" aria-labelledby="h-publication"><div class="in"><h2 id="h-publication">Submitted manuscript</h2><div><div class="pubc"><p class="ti">Karamouz, M., <b>Arvanloo, N.</b>, Kolahdouz, S., Moridi, A. (2026). Conceptual design of urban river training and water recirculation impacts on economic prosperity, social viability, and eco-solidarity.</p>
+<dl class="kv"><div><dt>Submitted to</dt><dd>Journal of Water Resources Planning and Management (ASCE)</dd></div><div><dt>Submitted on</dt><dd>9 September 2026</dd></div></dl>
+<p><b>My contribution:</b> led the hydraulic modelling and scenario evaluation, carried out the Eco-Index, uncertainty and cost–benefit analyses, wrote the full manuscript and submitted it to the journal.</p></div></div></div></section>
+<section class="blk" id="cv-interests" aria-labelledby="h-interests"><div class="in"><h2 id="h-interests">Research interests</h2><div><figure class="int"><svg class="fig" viewBox="0 0 1000 524" role="img" aria-label="Six research interests branching from one centre. Most prominent: Computational Hydraulics; 2D Flood Inundation Modelling; Machine Learning Surrogates for Hydrodynamics. Then: Uncertainty Quantification and Model Reliability; Floodplain Reconnection and Nature-Based Solutions; Urban River Management and Restoration."><path d="M500 262 C350 262 300 150 190 150" fill="none" stroke="#006D77" stroke-width="3.2"/><path d="M500 262 V62" fill="none" stroke="#006D77" stroke-width="3.2"/><path d="M500 262 C650 262 700 150 810 150" fill="none" stroke="#006D77" stroke-width="3.2"/><path d="M500 262 C350 262 300 372 190 372" fill="none" stroke="#006D77" stroke-width="1.8"/><path d="M500 262 V448" fill="none" stroke="#006D77" stroke-width="1.8"/><path d="M500 262 C650 262 700 372 810 372" fill="none" stroke="#006D77" stroke-width="1.8"/><circle cx="500" cy="262" r="84" fill="#122B39"/><text x="500" y="258" text-anchor="middle" style="fill:#fff;font-size:21px;font-weight:650">Research</text><text x="500" y="284" text-anchor="middle" style="fill:#fff;font-size:21px;font-weight:650">interests</text><circle cx="190" cy="150" r="12" fill="#006D77" stroke="#006D77" stroke-width="2.4"/><text class="big" x="190" y="96" text-anchor="middle">Computational</text><text class="big" x="190" y="124" text-anchor="middle">Hydraulics</text><circle cx="500" cy="62" r="12" fill="#006D77" stroke="#006D77" stroke-width="2.4"/><text class="big" x="500" y="36" text-anchor="middle">2D Flood Inundation Modelling</text><circle cx="810" cy="150" r="12" fill="#006D77" stroke="#006D77" stroke-width="2.4"/><text class="big" x="810" y="96" text-anchor="middle">Machine Learning Surrogates</text><text class="big" x="810" y="124" text-anchor="middle">for Hydrodynamics</text><circle cx="190" cy="372" r="9" fill="#fff" stroke="#006D77" stroke-width="2.4"/><text class="sm" x="190" y="406" text-anchor="middle">Uncertainty Quantification</text><text class="sm" x="190" y="430" text-anchor="middle">and Model Reliability</text><circle cx="500" cy="448" r="9" fill="#fff" stroke="#006D77" stroke-width="2.4"/><text class="sm" x="500" y="482" text-anchor="middle">Floodplain Reconnection</text><text class="sm" x="500" y="506" text-anchor="middle">and Nature-Based Solutions</text><circle cx="810" cy="372" r="9" fill="#fff" stroke="#006D77" stroke-width="2.4"/><text class="sm" x="810" y="406" text-anchor="middle">Urban River Management</text><text class="sm" x="810" y="430" text-anchor="middle">and Restoration</text></svg></figure><ul class="intl"><li>Computational Hydraulics</li><li>2D Flood Inundation Modelling</li><li>Machine Learning Surrogates for Hydrodynamics</li><li>Uncertainty Quantification and Model Reliability</li><li>Floodplain Reconnection and Nature-Based Solutions</li><li>Urban River Management and Restoration</li></ul></div></div></section>
+<section class="blk t" id="cv-skills" aria-labelledby="h-skills"><div class="in"><h2 id="h-skills">Technical skills</h2><div><p class="key"><span class="st1 a"><i></i>Applied in research or modelling work</span><span class="st1 b"><i></i>Implemented in exercises</span><span class="st1 c"><i></i>Studied</span><span class="st1 d"><i></i>Reviewed in the literature</span></p><h3 class="skh">Capabilities in use</h3><div class="sk"><h4>Hydraulic and Hydrodynamic Modelling</h4><dl><div><dt><span class="st1 a"><i></i>Applied</span></dt><dd><b>HEC-RAS 1D, HEC-RAS 2D, RAS Mapper.</b> Terrain preparation, computational mesh development, breaklines, boundary conditions, Manning’s roughness mapping, inundation mapping and interpretation of hydraulic outputs</dd></div><div><dt><span class="st1 c">Complementary</span></dt><dd>HEC-HMS</dd></div></dl></div><div class="sk"><h4>GIS and Spatial Analysis</h4><dl><div><dt><span class="st1 a"><i></i>Applied</span></dt><dd><b>ArcGIS, HEC-GeoRAS.</b> River cross-section preparation</dd></div><div><dt><span class="st1 c">Complementary</span></dt><dd>Global Mapper</dd></div></dl></div><div class="sk"><h4>Uncertainty Quantification and Decision Analysis</h4><dl><div><dt><span class="st1 a"><i></i>Applied</span></dt><dd><b>Monte Carlo simulation, multi-criteria assessment</b> in master’s research</dd></div><div><dt><span class="st1 c"><i></i>Studied</span></dt><dd>Deep Ensembles, Conformal Prediction, Active Learning</dd></div></dl></div><div class="sk"><h4>Programming and Scientific Computing</h4><dl><div><dt><span class="st1">Tools</span></dt><dd><b>Python, PyTorch, MATLAB</b></dd></div><div><dt><span class="st1 c">Complementary</span></dt><dd>Vensim (system dynamics)</dd></div></dl></div><h3 class="skh">Developing for doctoral research</h3><div class="sk"><h4>Deep Learning</h4><dl><div><dt><span class="st1 b"><i></i>Implemented</span></dt><dd><b>CNN and U-Net prototypes in PyTorch,</b> with encoder–decoder structure and skip connections</dd></div><div><dt><span class="st1 c"><i></i>Studied</span></dt><dd>Artificial neural networks, raster tensor preparation, patch-based training concepts, hydrograph encoding</dd></div></dl></div><div class="sk"><h4>Machine Learning</h4><dl><div><dt><span class="st1 c"><i></i>Studied</span></dt><dd>Supervised learning, regression and classification, feature preparation, model evaluation, training, validation and testing strategies, overfitting and generalisation</dd></div></dl></div><div class="sk"><h4>Hydraulic Surrogate Modelling</h4><dl><div><dt><span class="st1 d"><i></i>Reviewed</span></dt><dd>SGUnet, DeepONet / PI-DeepONet, mSWE-GNN, GINO, multi-resolution neural operators, FloodSformer, conditional diffusion models. Comparators: LSG, PCA with a Gaussian process, Tweedie XGBoost</dd></div><div><dt><span class="st1 d"><i></i>Planned</span></dt><dd>Direct U-Net as the first surrogate for the Highwood River</dd></div></dl></div><p class="no-print" style="margin-top:12px"><a class="lnk" href="https://neginarwanlu.github.io/#architectures" data-site="research" data-hash="architectures">Compare the model families in the research proposal</a></p></div></div></section>
+<section class="blk" id="cv-teaching" aria-labelledby="h-teaching"><div class="in"><h2 id="h-teaching">Teaching</h2><div><div class="ent"><p class="per">Sep 2025 – Feb 2026</p><div><h3>Teaching Assistant</h3><p class="org">Hydrodynamics</p></div></div></div></div></section>
+<section class="blk" id="cv-honors" aria-labelledby="h-honors"><div class="in"><h2 id="h-honors">Honours</h2><div><div class="two2"><div class="hn"><b class="n">250th<span>of more than 10,000</span></b><p>National entrance examination for graduate study in civil engineering, Iran.</p></div><div class="hn"><b class="n">3rd<span>of 20</span></b><p>First-year ranking among M.Sc. students.</p></div></div></div></div></section>
+<section class="blk" id="cv-professional" aria-labelledby="h-professional"><div class="in"><h2 id="h-professional">Professional experience</h2><div><div class="ent"><p class="per">2023 – 2024<small>Six months</small></p><div><h3>Assistant Project Manager</h3><p class="org">Aloom Gostar Company, Tehran, Iran</p></div></div><div class="ent"><p class="per">2022 – 2023<small>Six months</small></p><div><h3>Structural designer</h3><p class="org">Faraadco Company, Tehran, Iran</p></div></div></div></div></section>
+<section class="blk" id="cv-courses" aria-labelledby="h-courses"><div class="in"><h2 id="h-courses">Selected courses</h2><div><table><thead><tr><th scope="col">Course</th><th scope="col">Grade</th></tr></thead><tbody><tr><th scope="row">Hydrodynamics<span class="rk">ranked 1st of 16</span></th><td>18 / 20</td></tr><tr><th scope="row">Hydraulic structure design</th><td>17 / 20</td></tr><tr><th scope="row">Advanced Hydrology</th><td>16 / 20</td></tr><tr><th scope="row">Advanced Groundwater Hydrology</th><td>17.7 / 20</td></tr><tr><th scope="row">Climate Change</th><td>17.49 / 20</td></tr></tbody></table></div></div></section>
+<section class="blk" id="cv-language" aria-labelledby="h-language"><div class="in"><h2 id="h-language">Languages</h2><div><div class="two2"><div><b>Persian</b><p>Native language</p></div><div><b>English</b><p>Official IELTS Academic examination planned for July 2027.</p></div></div></div></div></section>
+<section class="blk" id="cv-references" aria-labelledby="h-references"><div class="in"><h2 id="h-references">References</h2><div><div class="two2"><div class="ref"><h3>Dr. Mohammad Karamouz</h3><p class="org">Professor, University of Tehran</p><dl><dt>ResearchGate</dt><dd>Mohammad Karamouz</dd><dt>Google Scholar</dt><dd>Mohammad Karamouz</dd><dt>Email</dt><dd><a href="mailto:karamouz@ut.ac.ir">karamouz@ut.ac.ir</a></dd></dl></div><div class="ref"><h3>Dr. Seyed Taghi Omid Naeeni</h3><p class="org">Associate Professor, University of Tehran</p><dl><dt>ResearchGate</dt><dd><a href="https://www.researchgate.net/profile/Seyed-Taghi-Omid-Naeeni">Seyed Taghi Omid Naeeni</a></dd><dt>Google Scholar</dt><dd>Seyed Taghi Omid Naeeni</dd><dt>Email</dt><dd><a href="mailto:stnaeeni@ut.ac.ir">stnaeeni@ut.ac.ir</a></dd></dl></div></div></div></div></section>
+<div class="end"><div class="in"><p>I welcome discussions about research alignment and potential doctoral projects.</p><div><div><a href="mailto:neginarwanlu@gmail.com">Email</a><a href="https://neginarwanlu.github.io/" data-site="research">Proposed doctoral research</a><a href="https://neginarwanlu.github.io/#thesis" data-site="research" data-hash="thesis">Master’s research</a></div></div></div></div>
 </main>
-</div>
-
-
-
 <script>
 (function () {
-  // cross-site links (addresses set in SITE_LINKS in the page head; local files fall back to the sibling folder)
   (function () {
     var L = window.SITE_LINKS || {}, local = location.protocol === 'file:';
     var F = { research: '../research-site/index.html', cv: '../cv-site/index.html' };
@@ -1229,66 +133,22 @@ a.inline-link:hover { border-color: var(--accent); }
       var h = a.getAttribute('data-hash'); a.href = base + (h ? '#' + h : '');
     });
   })();
-
+  var $ = function (s, r) { return (r || document).querySelector(s); }, $$ = function (s, r) { return [].slice.call((r || document).querySelectorAll(s)); };
   var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
-  if (reduce) { document.querySelectorAll('.runner').forEach(function (r) { r.remove(); }); }
+  if (reduce) $$('.runner').forEach(function (r) { r.remove(); });
   if (!reduce && 'IntersectionObserver' in window) {
     document.documentElement.classList.add('js');
-    var io = new IntersectionObserver(function (es) {
-      es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
-    }, { threshold: 0.18 });
-    document.querySelectorAll('.anim').forEach(function (el) { io.observe(el); });
+    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }); }, { threshold: 0.12 });
+    $$('.anim').forEach(function (el) { io.observe(el); });
   }
-  // single view: the CV
-  var views = { c: document.getElementById('view-cv') };
-  var current = 'c';
-  function route() {
-    var h = (location.hash || '').slice(1);
-    var el = h && h !== 'cv' ? document.getElementById(h) : null;
-    if (el) { requestAnimationFrame(function () { el.scrollIntoView({ block: 'start', behavior: 'instant' }); }); }
-    else if (h === 'cv') { window.scrollTo({ top: 0 }); }
-    upd();
-  }
-  // section highlighting in the sticky nav of the visible view
-  function upd() {
-    var view = views[current]; if (!view) return;
-    var links = [].slice.call(view.querySelectorAll('.snav a.lk'));
-    var y = window.scrollY + 140, cur = null;
-    links.forEach(function (a) { var s = document.getElementById(a.dataset.sec); if (s && s.getBoundingClientRect().top + window.scrollY <= y) cur = a.dataset.sec; });
-    links.forEach(function (a) { var on = a.dataset.sec === cur; a.classList.toggle('on', on); if (on) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
-    var act = view.querySelector('.snav a.lk.on'), ol = view.querySelector('.snav ol');
-    if (act && ol) { var r = act.getBoundingClientRect(), o = ol.getBoundingClientRect(); if (r.left < o.left || r.right > o.right) ol.scrollLeft += (r.left - o.left) - 16; }
-  }
-  window.addEventListener('scroll', upd, { passive: true }); window.addEventListener('resize', upd);
-  window.addEventListener('hashchange', route); route();
-  // image lightbox (DTM and thesis figures)
-  var lb = document.getElementById('lightbox'), lbImg = document.getElementById('lb-img'), lbCap = lb ? lb.querySelector('figcaption') : null, lastFocus = null;
-  var defCap = lbCap ? lbCap.textContent : '';
-  function lbOpen(btn) { var im = btn.querySelector('img'); lbImg.src = im.src; lbImg.alt = im.alt; lbCap.textContent = btn.getAttribute('data-cap') || defCap; lastFocus = btn; lb.classList.add('open'); lb.setAttribute('aria-hidden', 'false'); document.body.style.overflow = 'hidden'; lb.querySelector('.lb-close').focus(); }
-  function lbClose() { lb.classList.remove('open'); lb.setAttribute('aria-hidden', 'true'); document.body.style.overflow = ''; if (lastFocus) lastFocus.focus(); }
-  if (lb) {
-    document.querySelectorAll('.dtm-open, .zoomable').forEach(function (b) { b.addEventListener('click', function () { lbOpen(b); }); });
-    lb.addEventListener('click', function (e) { if (e.target === lb || e.target.classList.contains('lb-close')) lbClose(); });
-    document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && lb.classList.contains('open')) lbClose(); });
-  }
-  // simulation video: decoded to a blob so it plays everywhere, including Safari
-  (function () {
-    var v = document.getElementById('simvid'), b = document.getElementById('simctl'), d = document.getElementById('simdata');
-    if (!v || !d) return;
-    try { var bin = atob(d.textContent.trim()), u = new Uint8Array(bin.length); for (var i = 0; i < bin.length; i++) u[i] = bin.charCodeAt(i); v.src = URL.createObjectURL(new Blob([u], { type: 'video/mp4' })); } catch (e) {}
-    var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
-    v.addEventListener('loadedmetadata', function () { v.playbackRate = 0.6; if (reduce) { v.pause(); setIcon(); } });
-    function setIcon() { var p = v.paused; b.setAttribute('aria-label', p ? 'Play animation' : 'Pause animation'); b.innerHTML = p ? '<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5 L12 7 L3 12.5 Z" fill="currentColor"/></svg>' : '<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M4 2 V12 M10 2 V12" stroke="currentColor" stroke-width="2.2"/></svg>'; }
-    b.addEventListener('click', function () { if (v.paused) { var p = v.play(); if (p && p.catch) p.catch(function () {}); } else v.pause(); setIcon(); });
-    v.addEventListener('play', setIcon); v.addEventListener('pause', setIcon);
-  })();
-  // expand / collapse all work packages
-  var btn = document.getElementById('wpToggle');
-  if (btn) btn.addEventListener('click', function () {
-    var open = btn.getAttribute('aria-pressed') !== 'true';
-    document.querySelectorAll('#wplist details').forEach(function (d) { d.open = open; });
-    btn.setAttribute('aria-pressed', String(open)); btn.textContent = open ? 'Collapse all' : 'Expand all';
-  });
+  // main menu on narrow screens
+  var nb = $('.navb'), nl = $('#navl');
+  function menu(o) { nb.setAttribute('aria-expanded', String(o)); nl.classList.toggle('open', o); }
+  nb.addEventListener('click', function () { menu(nb.getAttribute('aria-expanded') !== 'true'); });
+  nl.addEventListener('click', function (e) { if (e.target.closest('a')) menu(false); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && nl.classList.contains('open')) { menu(false); nb.focus(); } });
+  document.addEventListener('click', function (e) { if (!e.target.closest('.nav')) menu(false); });
+  function press(list, on) { list.forEach(function (b) { b.setAttribute('aria-pressed', String(b === on)); }); }
 })();
 </script>
 </body></html>
