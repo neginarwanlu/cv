@@ -789,6 +789,9 @@ a.inline-link:hover { border-color: var(--accent); }
 .sk-body p { margin: 0; font-size: 15px; line-height: 1.5; }
 .sk-link { justify-self: start; font: 600 14.5px/1.4 var(--text); color: var(--accent); text-decoration: none; border-bottom: 1px solid currentColor; }
 .skills li.lead { background: var(--tint); box-shadow: inset 3px 0 0 var(--accent); padding: 16px 14px; }
+.sk-comp { color: var(--mute); } .sk-comp b { font-weight: 600; }
+.sk-tools span.hl { font-weight: 600; }
+.pub .journal + .journal { margin-top: -4px; }
 .print-only { display: none; }
 
 /* print version: source of Negin_Arvanloo_CV.pdf (A4) */
@@ -826,7 +829,7 @@ a.inline-link:hover { border-color: var(--accent); }
   .skills li, .skills li.lead { grid-template-columns: 11.5rem minmax(0,1fr); column-gap: 10px; padding: 4px 0; break-inside: avoid; } .skills li.lead { padding-left: 8px; }
   .sk-cat { font-size: 9.5px; } .sk-cat small { font-size: 8.5px; } .sk-cat > span { row-gap: 0; }
   .sk-body { row-gap: 1px; } .sk-body p { font-size: 9.5px; line-height: 1.42; }
-  .sk-tools { display: block; font: 400 9.5px/1.42 var(--text); } .sk-tools span, .sk-tools span.hl { display: inline; font: inherit; border: 0; padding: 0; background: none; color: var(--ink); } .sk-tools span + span::before { content: " · "; color: var(--accent); }
+  .sk-tools { display: block; font: 400 9.5px/1.42 var(--text); } .sk-tools span, .sk-tools span.hl { display: inline; font: inherit; border: 0; padding: 0; background: none; color: var(--ink); } .sk-tools span.hl { font-weight: 600 !important; } .sk-tools span + span::before { content: " · "; color: var(--accent); }
   .honors, .referees { gap: 14px; } .honor { padding-top: 5px; row-gap: 3px; break-inside: avoid; } .hbig { font-size: 20px; } .hbig span { font-size: 8px; margin-left: 5px; } .honor p { font-size: 9.5px; line-height: 1.4; } .honor svg { max-width: 250px; }
   .lval { font-size: 9.5px; } .lang { row-gap: 1px; } .langs { gap: 0 14px; }
   .referee { padding: 6px 10px; row-gap: 1px; break-inside: avoid; border-top-width: 2px; } .referee .lab { font-size: 8px; } .referee dl { margin-top: 3px; row-gap: 0; grid-template-columns: 6rem minmax(0,1fr); font-size: 9.5px; } .referee dt { font-size: 8px; letter-spacing: .02em; text-transform: none; }
@@ -916,7 +919,7 @@ a.inline-link:hover { border-color: var(--accent); }
 
   <!-- timeline overview -->
   <figure class="wide anim">
-  <div class="scroll-x"><svg class="fig fig-wide" viewBox="0 0 1000 360" role="img" aria-label="Timeline of education and experience from 2018: B.Sc. in Civil Engineering 2018 to 2022; structural designer for six months in 2022 to 2023; assistant project manager for six months in 2023 to 2024; M.Sc. in Water and Hydraulic Engineering from 2024, thesis defense scheduled for 28 January 2027, expected graduation February 2027; research assistant in February 2025; teaching assistant in Hydrodynamics from September 2025 to February 2026; research assistant from September 2025 to August 2026; publication under review in 2025.">
+  <div class="scroll-x"><svg class="fig fig-wide" viewBox="0 0 1000 360" role="img" aria-label="Timeline of education and experience from 2018: B.Sc. in Civil Engineering 2018 to 2022; structural designer for six months in 2022 to 2023; assistant project manager for six months in 2023 to 2024; M.Sc. in Water and Hydraulic Engineering from 2024, thesis defense scheduled for 28 January 2027, expected graduation February 2027; research assistant in February 2025; teaching assistant in Hydrodynamics from September 2025 to February 2026; research assistant from September 2025 to August 2026; manuscript submitted on 9 September 2026.">
     <g class="t-small"><text x="170" y="14">2018</text><text x="258" y="14">2019</text><text x="346" y="14">2020</text><text x="434" y="14">2021</text><text x="522" y="14">2022</text><text x="610" y="14">2023</text><text x="698" y="14">2024</text><text x="786" y="14">2025</text><text x="874" y="14">2026</text><text x="962" y="14">2027</text></g>
     <path class="st thin ln" d="M170 22 V340 M258 22 V340 M346 22 V340 M434 22 V340 M522 22 V340 M610 22 V340 M698 22 V340 M786 22 V340 M874 22 V340 M962 22 V340"/>
     
@@ -945,7 +948,7 @@ a.inline-link:hover { border-color: var(--accent); }
     <text class="t-cap pop" style="--d:1450ms" x="654" y="302" text-anchor="middle">Assistant Project Manager</text>
     <text class="t-sq pop" style="--d:1500ms" x="520" y="277" text-anchor="end">SIX MONTHS EACH</text>
     <g class="pop" style="--d:1600ms"><path d="M968.6 48 L974.6 42 L968.6 36 L962.6 42 Z" fill="var(--ink)"/><path class="st thin" d="M968.6 48 V74"/><text class="t-cap" x="954" y="46" text-anchor="end" style="fill:var(--ink)">Thesis defense scheduled · 28 Jan 2027</text></g>
-    <g class="pop" style="--d:1700ms"><path d="M830 316 L839.8 326 L830 336 L820.2 326 Z" fill="var(--accent)"/><text class="t-cap t-acc" x="815.3" y="331" text-anchor="end">Karamouz, Arvanloo et al. (2025) · under review</text></g>
+    <g class="pop" style="--d:1700ms"><path d="M934.6 316 L944.4 326 L934.6 336 L924.8 326 Z" fill="var(--accent)"/><text class="t-cap t-acc" x="919.8" y="331" text-anchor="end">Karamouz, Arvanloo et al. · submitted 9 Sep 2026</text></g>
     <defs><pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="6" height="6" fill="#fff"/><path d="M0 0 V6" stroke="var(--ink)" stroke-width="1.6"/></pattern></defs>
   </svg></div>
   </figure>
@@ -963,7 +966,7 @@ a.inline-link:hover { border-color: var(--accent); }
             <li><b>Thesis:</b> Conceptual design for river training and water recirculation, social and economic development implications in urban areas</li>
             <li><b>Supervisor:</b> Dr. Mohammad Karamouz</li>
             <li><b>Thesis defense scheduled for 28 January 2027</b></li>
-            <li><b>GPA:</b> 3.65 / 4 <span class="rank-chip">Ranked 3rd of 20</span></li>
+            <li><b>GPA:</b> 16.25/20</li>
           </ul>
         </div>
       </div>
@@ -972,22 +975,10 @@ a.inline-link:hover { border-color: var(--accent); }
         <div>
           <h4>B.Sc. in Civil Engineering</h4>
           <span class="org">Azad Islamic University of Tehran</span>
-          <ul class="dots"><li><b>GPA:</b> 3 / 4</li></ul>
         </div>
       </div>
       <figure class="anim gpa">
-        <svg class="fig" viewBox="0 0 560 120" role="img" aria-label="Grade point averages on a four-point scale: M.Sc. 3.65 out of 4, ranked third of 20; B.Sc. 3 out of 4.">
-          <g class="t-sq"><text x="130" y="12" text-anchor="middle">0</text><text x="235" y="12" text-anchor="middle">1</text><text x="340" y="12" text-anchor="middle">2</text><text x="445" y="12" text-anchor="middle">3</text><text x="550" y="12" text-anchor="middle">4</text></g>
-          <path class="st thin ln" d="M130 20 V104 M235 20 V104 M340 20 V104 M445 20 V104 M550 20 V104"/>
-          <text class="t-body" font-weight="600" x="0" y="46">M.Sc. GPA</text>
-          <rect x="130" y="30" width="420" height="22" fill="var(--tint)"/>
-          <rect class="grow" style="--d:100ms" x="130" y="30" width="383.25" height="22" fill="var(--accent)"/>
-          <text class="pop" style="--d:900ms" x="505" y="46" text-anchor="end" font-size="12" font-weight="600" fill="#fff">3.65</text>
-          <text class="t-body" font-weight="600" x="0" y="88">B.Sc. GPA</text>
-          <rect x="130" y="72" width="420" height="22" fill="var(--tint)"/>
-          <rect class="grow" style="--d:300ms" x="130" y="72" width="315" height="22" fill="var(--ink)"/>
-          <text class="pop" style="--d:1100ms" x="437" y="88" text-anchor="end" font-size="12" font-weight="600" fill="#fff">3</text>
-        </svg>
+        <svg class="fig" viewBox="0 0 560 76" role="img" aria-label="M.Sc. grade point average: 16.25 out of 20."><g class="t-sq"><text x="130" y="12" text-anchor="middle">0</text><text x="235" y="12" text-anchor="middle">5</text><text x="340" y="12" text-anchor="middle">10</text><text x="445" y="12" text-anchor="middle">15</text><text x="550" y="12" text-anchor="end">20</text></g><path class="st thin ln" d="M130 20 V62 M235 20 V62 M340 20 V62 M445 20 V62 M550 20 V62"/><text class="t-body" font-weight="600" x="0" y="46">M.Sc. GPA</text><rect x="130" y="30" width="420" height="22" fill="var(--tint)"/><rect class="grow" style="--d:100ms" x="130" y="30" width="341.25" height="22" fill="var(--accent)"/><text class="pop" style="--d:900ms" x="463" y="46" text-anchor="end" font-size="12" font-weight="600" fill="#fff">16.25</text></svg>
       </figure>
     </div>
   </div>
@@ -998,8 +989,9 @@ a.inline-link:hover { border-color: var(--accent); }
     <div class="cvc">
       <div class="pub">
         <svg class="pub-ic" viewBox="0 0 48 60" aria-hidden="true"><path class="st" d="M4 4 H32 L44 16 V56 H4 Z M32 4 V16 H44"/><path class="st thin" d="M12 26 H36 M12 33 H36 M12 40 H28"/></svg>
-        <div class="pub-text"><p>Karamouz, M., <b>Arvanloo, N.</b>, Kolahdouz, S., Moridi, A. (2025). Conceptual design of urban river training and water recirculation impacts on economic prosperity, social viability, and eco-solidarity, <span class="status-chip">under review</span>.</p>
-          <p class="journal"><span>Journal</span>ASCE Water Resource Management</p>
+        <div class="pub-text"><p>Karamouz, M., <b>Arvanloo, N.</b>, Kolahdouz, S., Moridi, A. (2026). Conceptual design of urban river training and water recirculation impacts on economic prosperity, social viability, and eco-solidarity. <span class="status-chip">Submitted manuscript</span></p>
+          <p class="journal"><span>Journal</span>Journal of Water Resources Planning and Management (ASCE)</p>
+          <p class="journal"><span>Submitted</span>9 September 2026</p>
           <div class="contrib-list"><b>My contributions</b><ul class="dots">
             <li>Led the hydraulic modelling and scenario evaluation. Prepared river cross-sections in ArcGIS and HEC-GeoRAS and ran 1D HEC-RAS simulations.</li>
             <li>Conducted the multi-criteria Eco-Index assessment and Monte Carlo uncertainty analysis.</li>
@@ -1080,13 +1072,14 @@ a.inline-link:hover { border-color: var(--accent); }
     <h3 class="cvh"><i>05</i>Technical skills</h3>
     <div class="cvc anim">
       <ul class="skills">
-        <li style="--d:0ms"><span class="sk-cat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7 L3 12 L8 17 M16 7 L21 12 L16 17 M14 4 L10 20"/></svg><span>Scientific Computing</span></span><div class="sk-body"><span class="sk-tools"><span>Python</span><span>MATLAB</span><span class="hl">PyTorch</span></span></div></li>
-        <li class="lead" style="--d:80ms"><span class="sk-cat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4 H8 V20 H3 Z M10 7 H14 V17 H10 Z M16 4 H21 V20 H16 Z"/></svg><span>Deep Learning<small>Hands-on practice</small></span></span><div class="sk-body"><p><b>Implemented CNN and U-Net prototypes in PyTorch.</b></p><span class="sk-tools"><span>Raster tensors</span><span>Encoder–decoder architectures</span><span>Skip connections</span><span>Patch extraction</span><span>Hydrograph encoding</span></span></div></li>
-        <li style="--d:160ms"><span class="sk-cat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 V4 M4 20 H20 M7 16 L11 11 L14 13 L19 6"/></svg><span>Machine Learning</span></span><div class="sk-body"><p>Supervised learning for regression and classification.</p><span class="sk-tools"><span>Feature engineering</span><span>Training and validation workflows</span><span>Model evaluation</span></span></div></li>
-        <li style="--d:240ms"><span class="sk-cat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5 H10 V10 H4 Z M14 5 H20 V10 H14 Z M9 15 H15 V20 H9 Z M7 10 V12.5 H17 V10 M12 12.5 V15"/></svg><span>Hydraulic Surrogate Architectures<small>Reviewed</small></span></span><div class="sk-body"><span class="sk-tools"><span>SGUnet</span><span>DeepONet / PI-DeepONet</span><span>mSWE-GNN</span><span>GINO</span><span>Multi-resolution neural operators</span><span>FloodSformer</span><span>Conditional diffusion</span></span><p>Statistical and machine-learning comparators reviewed: LSG, PCA–Gaussian process and Tweedie XGBoost.</p><a class="sk-link" href="https://neginarwanlu.github.io/#architectures" data-site="research" data-hash="architectures">See the architecture panels in the proposal →</a></div></li>
-        <li style="--d:320ms"><span class="sk-cat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 14 C 5 11, 7 11, 10 14 S 15 17, 18 14 S 21 12, 22 12 M2 19 C 5 16, 7 16, 10 19 S 15 22, 18 19 M12 3 C 12 3 8 8 8 10 A4 4 0 0 0 16 10 C 16 8 12 3 12 3 Z"/></svg><span>Hydraulic Modelling and GIS</span></span><div class="sk-body"><span class="sk-tools"><span class="hl">HEC-RAS 1D steady</span><span class="hl">HEC-RAS 2D unsteady</span><span>RAS Mapper</span><span>ArcGIS</span><span>HEC-GeoRAS</span></span><p>Terrain and mesh preparation, breaklines, roughness mapping and interpretation of spatial inundation outputs.</p></div></li>
-        <li style="--d:400ms"><span class="sk-cat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 19 C 8 19 8 5 12 5 C 16 5 16 19 22 19 M12 5 V19 M7 21 H17"/></svg><span>Uncertainty and Decision Analysis</span></span><div class="sk-body"><p>Applied in my master’s research:</p><span class="sk-tools"><span>Monte Carlo simulation</span><span>Multi-criteria assessment</span></span><p>Studied for the proposed Highwood experiments: deep ensembles, conformal prediction and active learning.</p></div></li>
-        <li style="--d:480ms"><span class="sk-cat"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="12" r="3"/><circle cx="6" cy="18" r="3"/><path d="M9 6 C 13 6, 15 8, 15.5 10 M15.5 14 C 15 16, 13 18, 9 18 M6 9 V15"/></svg><span>Additional Software</span></span><div class="sk-body"><span class="sk-tools"><span>HEC-HMS</span><span>Global Mapper</span><span>Vensim</span></span></div></li>
+        <li class="lead" style="--d:0ms"><span class="sk-cat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 14 C 5 11, 7 11, 10 14 S 15 17, 18 14 S 21 12, 22 12 M2 19 C 5 16, 7 16, 10 19 S 15 22, 18 19 M12 3 C 12 3 8 8 8 10 A4 4 0 0 0 16 10 C 16 8 12 3 12 3 Z"/></svg><span>Hydraulic Modelling<small>Main tool</small></span></span><div class="sk-body"><p>Terrain and mesh preparation, breaklines, roughness mapping and interpretation of inundation outputs.</p><span class="sk-tools"><span class="hl">HEC-RAS 2D unsteady</span><span>HEC-RAS 1D steady</span><span>RAS Mapper</span></span><p class="sk-comp"><b>Complementary:</b> HEC-HMS</p></div></li>
+        <li class="lead" style="--d:80ms"><span class="sk-cat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7 L3 12 L8 17 M16 7 L21 12 L16 17 M14 4 L10 20"/></svg><span>Programming<small>Main tools</small></span></span><div class="sk-body"><span class="sk-tools"><span class="hl">Python</span><span class="hl">PyTorch</span><span>MATLAB</span></span></div></li>
+        <li class="lead" style="--d:160ms"><span class="sk-cat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4 H8 V20 H3 Z M10 7 H14 V17 H10 Z M16 4 H21 V20 H16 Z"/></svg><span>Deep Learning<small>Hands-on practice</small></span></span><div class="sk-body"><p><b>Implemented CNN and U-Net prototypes in PyTorch.</b></p><span class="sk-tools"><span class="hl">CNN</span><span class="hl">U-Net</span><span>Encoder–decoder architectures</span><span>Skip connections</span><span>Raster tensors</span><span>Patch extraction</span><span>Hydrograph encoding</span></span></div></li>
+        <li style="--d:240ms"><span class="sk-cat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 V4 M4 20 H20 M7 16 L11 11 L14 13 L19 6"/></svg><span>Machine Learning</span></span><div class="sk-body"><p>Supervised learning for regression and classification.</p><span class="sk-tools"><span>Feature engineering</span><span>Training and validation workflows</span><span>Model evaluation</span></span></div></li>
+        <li style="--d:320ms"><span class="sk-cat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6 L9 3 L15 6 L21 3 V18 L15 21 L9 18 L3 21 Z M9 3 V18 M15 6 V21"/></svg><span>GIS and Terrain</span></span><div class="sk-body"><span class="sk-tools"><span>ArcGIS</span><span>HEC-GeoRAS</span></span><p class="sk-comp"><b>Complementary:</b> Global Mapper</p></div></li>
+        <li style="--d:400ms"><span class="sk-cat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5 H10 V10 H4 Z M14 5 H20 V10 H14 Z M9 15 H15 V20 H9 Z M7 10 V12.5 H17 V10 M12 12.5 V15"/></svg><span>Hydraulic Surrogate Architectures<small>Reviewed</small></span></span><div class="sk-body"><span class="sk-tools"><span>SGUnet</span><span>DeepONet / PI-DeepONet</span><span>mSWE-GNN</span><span>GINO</span><span>Multi-resolution neural operators</span><span>FloodSformer</span><span>Conditional diffusion</span></span><p>Statistical and machine-learning comparators reviewed: LSG, PCA–Gaussian process and Tweedie XGBoost.</p><a class="sk-link" href="https://neginarwanlu.github.io/#architectures" data-site="research" data-hash="architectures">See the architecture panels in the proposal →</a></div></li>
+        <li style="--d:480ms"><span class="sk-cat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 19 C 8 19 8 5 12 5 C 16 5 16 19 22 19 M12 5 V19 M7 21 H17"/></svg><span>Uncertainty and Decision Analysis</span></span><div class="sk-body"><p>Applied in my master’s research:</p><span class="sk-tools"><span>Monte Carlo simulation</span><span>Multi-criteria assessment</span></span><p>Studied for the proposed Highwood experiments: deep ensembles, conformal prediction and active learning.</p></div></li>
+        <li style="--d:560ms"><span class="sk-cat"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="6" r="3"/><circle cx="18" cy="12" r="3"/><circle cx="6" cy="18" r="3"/><path d="M9 6 C 13 6, 15 8, 15.5 10 M15.5 14 C 15 16, 13 18, 9 18 M6 9 V15"/></svg><span>System Dynamics</span></span><div class="sk-body"><span class="sk-tools"><span>Vensim</span></span></div></li>
       </ul>
     </div>
   </div>
@@ -1110,7 +1103,7 @@ a.inline-link:hover { border-color: var(--accent); }
         </div>
         <div class="honor">
           <div class="hbig">3<sup>rd</sup><span>of 20</span></div>
-          <p>Ranked 3rd among 20 M.Sc. students in Water Resources and Hydraulic Engineering (First Year of M.Sc.)</p>
+          <p>Ranked 3rd out of 20 M.Sc. students in the first year.</p>
           <svg class="fig" viewBox="0 0 400 54" role="img" aria-label="Twenty students, with the third position highlighted.">
             <circle class="pop" style="--d:300ms" cx="10" cy="28" r="5" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.1"/>
 <circle class="pop" style="--d:340ms" cx="30" cy="28" r="5" fill="var(--bg)" stroke="var(--ink)" stroke-width="1.1"/>
@@ -1159,32 +1152,27 @@ a.inline-link:hover { border-color: var(--accent); }
   <div class="wide cv-block" id="cv-courses">
     <h3 class="cvh"><i>08</i>Selected courses</h3>
     <div class="cvc">
-      <ul class="dots print-only"><li><b>Hydrodynamics</b> — Grade: 18 / 20 (4 / 4) · Ranked 1st of 16</li><li><b>Hydraulic structure design</b> — Grade: 17 / 20 (4 / 4)</li><li><b>Advanced Hydrology</b> — Grade: 16 / 20 (4 / 4)</li><li><b>Advanced Groundwater Hydrology</b> — Grade: 17.7 / 20 (4 / 4)</li><li><b>Climate Change</b> — Grade: 17.49 / 20 (4 / 4)</li></ul>
+      <ul class="dots print-only"><li><b>Hydrodynamics</b> — Grade: 18 / 20 · Ranked 1st of 16</li><li><b>Hydraulic structure design</b> — Grade: 17 / 20</li><li><b>Advanced Hydrology</b> — Grade: 16 / 20</li><li><b>Advanced Groundwater Hydrology</b> — Grade: 17.7 / 20</li><li><b>Climate Change</b> — Grade: 17.49 / 20</li></ul>
       <figure class="anim">
-      <div class="scroll-x"><svg class="fig fig-wide" viewBox="0 0 990 270" role="img" aria-label="Selected course grades: Hydrodynamics 18 out of 20, ranked first of 16; Hydraulic structure design 17 out of 20; Advanced Hydrology 16 out of 20; Advanced Groundwater Hydrology 17.7 out of 20; Climate Change 17.49 out of 20. Each course is 4 out of 4 on the 4.0 scale.">
-        <g class="t-sq"><text x="260" y="14" text-anchor="middle">0</text><text x="385" y="14" text-anchor="middle">5</text><text x="510" y="14" text-anchor="middle">10</text><text x="635" y="14" text-anchor="middle">15</text><text x="760" y="14" text-anchor="middle">20</text><text class="t-acc" x="812" y="14" text-anchor="middle">4.0 SCALE</text></g>
+      <div class="scroll-x"><svg class="fig fig-wide" viewBox="0 0 990 270" role="img" aria-label="Selected course grades: Hydrodynamics 18 out of 20, ranked first of 16; Hydraulic structure design 17 out of 20; Advanced Hydrology 16 out of 20; Advanced Groundwater Hydrology 17.7 out of 20; Climate Change 17.49 out of 20.">
+        <g class="t-sq"><text x="260" y="14" text-anchor="middle">0</text><text x="385" y="14" text-anchor="middle">5</text><text x="510" y="14" text-anchor="middle">10</text><text x="635" y="14" text-anchor="middle">15</text><text x="760" y="14" text-anchor="middle">20</text></g>
         <path class="st thin ln" d="M260 22 V250 M385 22 V250 M510 22 V250 M635 22 V250 M760 22 V250"/>
         <text class="t-body" font-weight="600" x="0" y="50">Hydrodynamics</text>
         <rect class="grow" style="--d:100ms" x="260" y="34" width="450" height="24" fill="var(--accent)"/>
         <text class="pop" style="--d:900ms" x="702" y="51" text-anchor="end" font-size="12.5" font-weight="600" fill="#fff">18</text>
-        <g class="pop" style="--d:1000ms"><rect x="784" y="34" width="56" height="24" rx="12" fill="var(--tint)"/><text x="812" y="50.5" text-anchor="middle" font-size="12.5" font-weight="600" fill="var(--accent)">4 / 4</text></g>
         <text class="t-body" font-weight="600" x="0" y="96">Hydraulic structure design</text>
         <rect class="grow" style="--d:220ms" x="260" y="80" width="425" height="24" fill="var(--ink)"/>
         <text class="pop" style="--d:1000ms" x="677" y="97" text-anchor="end" font-size="12.5" font-weight="600" fill="#fff">17</text>
-        <g class="pop" style="--d:1100ms"><rect x="784" y="80" width="56" height="24" rx="12" fill="var(--tint)"/><text x="812" y="96.5" text-anchor="middle" font-size="12.5" font-weight="600" fill="var(--accent)">4 / 4</text></g>
         <text class="t-body" font-weight="600" x="0" y="142">Advanced Hydrology</text>
         <rect class="grow" style="--d:340ms" x="260" y="126" width="400" height="24" fill="var(--ink)"/>
         <text class="pop" style="--d:1100ms" x="652" y="143" text-anchor="end" font-size="12.5" font-weight="600" fill="#fff">16</text>
-        <g class="pop" style="--d:1200ms"><rect x="784" y="126" width="56" height="24" rx="12" fill="var(--tint)"/><text x="812" y="142.5" text-anchor="middle" font-size="12.5" font-weight="600" fill="var(--accent)">4 / 4</text></g>
         <text class="t-body" font-weight="600" x="0" y="188">Advanced Groundwater Hydrology</text>
         <rect class="grow" style="--d:460ms" x="260" y="172" width="442.5" height="24" fill="var(--ink)"/>
         <text class="pop" style="--d:1200ms" x="694.5" y="189" text-anchor="end" font-size="12.5" font-weight="600" fill="#fff">17.7</text>
-        <g class="pop" style="--d:1300ms"><rect x="784" y="172" width="56" height="24" rx="12" fill="var(--tint)"/><text x="812" y="188.5" text-anchor="middle" font-size="12.5" font-weight="600" fill="var(--accent)">4 / 4</text></g>
         <text class="t-body" font-weight="600" x="0" y="234">Climate Change</text>
         <rect class="grow" style="--d:580ms" x="260" y="218" width="437.25" height="24" fill="var(--ink)"/>
         <text class="pop" style="--d:1300ms" x="689.25" y="235" text-anchor="end" font-size="12.5" font-weight="600" fill="#fff">17.49</text>
-        <g class="pop" style="--d:1400ms"><rect x="784" y="218" width="56" height="24" rx="12" fill="var(--tint)"/><text x="812" y="234.5" text-anchor="middle" font-size="12.5" font-weight="600" fill="var(--accent)">4 / 4</text></g>
-        <g class="pop" style="--d:1500ms"><rect x="856" y="34" width="124" height="24" rx="12" fill="var(--bg)" stroke="var(--accent)" stroke-width="1.3"/><text class="t-sq t-acc" x="918" y="50" text-anchor="middle">RANKED 1ST OF 16</text></g>
+        <g class="pop" style="--d:1500ms"><rect x="784" y="34" width="124" height="24" rx="12" fill="var(--bg)" stroke="var(--accent)" stroke-width="1.3"/><text class="t-sq t-acc" x="846" y="50" text-anchor="middle">RANKED 1ST OF 16</text></g>
         </svg></div>
       </figure>
     </div>
