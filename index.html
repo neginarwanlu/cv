@@ -20,7 +20,7 @@ body { margin: 0; background: var(--bg); color: var(--ink); font: 400 17px/1.6 v
 :root { --blue: #4F9BCB; --blue2: #BFDDEF; --blue-t: #1F6A9A; --warm: #B8652F; --warm-t: #96501F; --warm-bg: #FAF1E9; --paper: #F5F8F9; --teal2: #6FB3B8; --aqua: #8FD3D9; --w: 1240px; --gut: clamp(18px, 3.4vw, 48px); }
 b, strong { font-weight: 650; }
 .al { position: absolute; margin-top: -84px; }
-.in { max-width: calc(var(--w) + 2 * var(--gut)); margin: 0 auto; padding-inline: max(var(--gut), env(safe-area-inset-left, 0px)) max(var(--gut), env(safe-area-inset-right, 0px)); }
+.in:where(:not(.anim)) { max-width: calc(var(--w) + 2 * var(--gut)); margin: 0 auto; padding-inline: max(var(--gut), env(safe-area-inset-left, 0px)) max(var(--gut), env(safe-area-inset-right, 0px)); }
 button { font-family: var(--text); }
 :where(a, button, input, summary, [tabindex]):focus-visible { outline: 2.5px solid var(--accent); outline-offset: 3px; }
 .s-navy :where(a, button, input, summary):focus-visible { outline-color: var(--aqua); }
@@ -97,6 +97,55 @@ table { border-collapse: collapse; width: 100%; max-width: 760px; font-size: 17p
   .two2 { gap: 0 20px; } .hn b.n { font-size: 10.8px; margin: 0; color: var(--ink); letter-spacing: 0; } .hn b.n span { font-size: 10.8px; margin-left: 3px; } table { font-size: 9.5px; max-width: none; } th, td { padding: 2px 8px 2px 0; } thead th { font-size: 8.8px; } .ref { break-inside: avoid; } .ref dl { font-size: 9.3px; grid-template-columns: 78px minmax(0, 1fr); gap: 0 8px; margin-top: 2px; } .ref a, .lnk { text-decoration: none; }
   #cv-skills { break-before: page; border-top: 0 !important; padding-top: 0; }
 }
+/* ===== motion: everything here is decoration on top of a page that is complete without it =====
+   Loops run only while their drawing is on screen (--mvp), stop with the Pause motion button,
+   and are never started when the reader prefers reduced motion. */
+.mv-live { --mvp: running; } .mv-off .mv-live, .mv-off { --mvp: paused; }
+.mv-off *, .mv-off *::before, .mv-off *::after { animation-play-state: paused !important; }
+@keyframes mvdash { to { stroke-dashoffset: var(--dl); } }
+.mv-dash { animation: mvdash var(--dt, 1.4s) linear infinite; animation-play-state: var(--mvp, paused); }
+@keyframes mvpulse { from { stroke-dashoffset: var(--pa); } 70%, to { stroke-dashoffset: var(--pb); } }
+.mv-pulse { fill: none; stroke-linecap: round; pointer-events: none; animation: mvpulse var(--pt, 3s) cubic-bezier(.45,.1,.55,.9) var(--pd, 0s) infinite both; animation-play-state: var(--mvp, paused); }
+.mv-stream { fill: none; stroke-linecap: round; stroke-dasharray: 15 27; pointer-events: none; animation: mvstream var(--st, 2.4s) linear infinite; animation-play-state: var(--mvp, paused); }
+@keyframes mvstream { to { stroke-dashoffset: -84px; } }
+/* shapes */
+.mv-lobe, .mv-fp, .mv-int, .mv-pop, .mv-wave { transform-box: fill-box; animation-play-state: var(--mvp, paused) !important; }
+.mv-lobe { transform-origin: 16% 8%; animation: mvlobe 4.6s ease-in-out infinite alternate; }
+@keyframes mvlobe { from { transform: scale(.42, .36); } 80%, to { transform: none; } }
+.mv-fp { transform-origin: 50% 50%; animation: mvfp 4.6s ease-in-out infinite alternate; } @keyframes mvfp { from { transform: scaleY(.76); } 80%, to { transform: none; } }
+.mv-int { transform-origin: 50% 50%; animation: mvint 2.6s ease-in-out var(--pd, 0s) infinite alternate; } @keyframes mvint { from { transform: scaleY(.72); } to { transform: scaleY(1.06); } }
+.mv-pop { transform-origin: 50% 50%; animation: mvpop 1.5s ease-in-out infinite alternate; } @keyframes mvpop { from { transform: scale(.8); } to { transform: scale(1.18); } }
+.mv-wave { animation: mvwave var(--wt, 3.2s) ease-in-out var(--pd, 0s) infinite; } @keyframes mvwave { 0%, 34%, 100% { opacity: 1; } 15% { opacity: .42; } }
+.mv-lv, .mv-fl { fill: var(--blue); transform-box: fill-box; animation-play-state: var(--mvp, paused) !important; }
+.mv-lv { fill-opacity: .55; animation: mvlv 8s ease-in-out infinite; } @keyframes mvlv { 0%, 100% { transform: translateY(26px); } 40% { transform: translateY(8px); } 50%, 72% { transform: none; } }
+.mv-fl { fill-opacity: .42; transform-origin: 0 50%; animation: mvfl 8s ease-in-out infinite; } @keyframes mvfl { 0%, 42% { transform: scaleX(0); opacity: 1; } 62%, 76% { transform: none; opacity: 1; } 94%, 100% { transform: none; opacity: 0; } }
+/* dashed borders in the page */
+.mv-bd { border-color: transparent !important; background-origin: border-box; background-clip: border-box; background-repeat: repeat-x, repeat-x, repeat-y, repeat-y; background-size: 12px 1.6px, 12px 1.6px, 1.6px 12px, 1.6px 12px; background-position: 0 0, 0 100%, 0 0, 100% 0; animation: mvbd .9s linear infinite; animation-play-state: var(--mvp, paused); }
+@keyframes mvbd { to { background-position: 12px 0, -12px 100%, 0 -12px, 100% 12px; } }
+.mv-spin { animation: mvspin 6s linear infinite; } @keyframes mvspin { to { rotate: 360deg; } }
+.st-p svg { border-radius: 50%; animation: mvhalo 2.2s ease-out infinite; } @keyframes mvhalo { 0% { box-shadow: 0 0 0 0 rgba(0,109,119,.42); } 75%, 100% { box-shadow: 0 0 0 11px rgba(0,109,119,0); } }
+/* entrances */
+.mv-r { opacity: 0; translate: var(--mx, 0) var(--my, 30px); } .mv-in { opacity: 1; translate: none; transition: opacity .75s ease var(--md, 0ms), translate .85s var(--ease) var(--md, 0ms) !important; }
+.mv-wipe { clip-path: inset(0 100% 0 0); } .mv-wiped { clip-path: inset(0); transition: clip-path 1.3s var(--ease); }
+.mv-w { opacity: 0; }
+.pp:not([hidden]) { animation: mvin .5s var(--ease); } @keyframes mvin { from { opacity: 0; translate: 0 16px; } }
+.adlg[open] > .ad-in { animation: mvin .45s var(--ease); }
+.mq strong { background: linear-gradient(rgba(111,179,184,.42), rgba(111,179,184,.42)) 0 92% / 0 .2em no-repeat; } .mq.mv-hl strong { background-size: 100% .2em; transition: background-size 2.2s var(--ease) .35s; }
+.mv-grow i { transform: scaleX(0); transform-origin: 0 50%; } .mv-grown i { transform: none; transition: transform 1.1s var(--ease) var(--md, 0ms); }
+.mv-bar { position: absolute; left: 0; right: 0; bottom: -2px; height: 3px; background: linear-gradient(90deg, var(--accent), var(--blue)); transform: scaleX(0); transform-origin: 0 50%; pointer-events: none; }
+/* flow lines behind the dark sections */
+.s-navy, .con, .end { position: relative; isolation: isolate; } .mv-bg { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; opacity: .2; } .mv-bg path { fill: none; stroke: var(--teal2); stroke-width: 1.4; vector-effect: non-scaling-stroke; }
+/* interaction */
+.btn .arw, .mb .arw, .cat .arw, .cn .arw { transition: transform .25s var(--ease); } .btn:hover .arw, .mb:hover .arw, .cat button:hover .arw, .cn a:hover .arw { transform: translateX(5px); }
+.cat button .fig { transition: transform .45s var(--ease); } .cat button:hover .fig, .cat button:focus-visible .fig { transform: scale(1.035); }
+.wb:hover .wfi { transform: translateY(-3px); } .wfi { transition: transform .3s var(--ease); }
+.br { cursor: default; } .br path { transition: stroke-width .25s; } .br > circle { transform-box: fill-box; transform-origin: center; transition: transform .3s var(--ease); } .br:hover > path:first-child { stroke-width: 6px; } .br:hover > circle { transform: scale(1.45); } .br text { transition: fill .2s; } .br:hover text { fill: var(--accent); }
+.xsf { touch-action: pan-y; } .xsf .rdo { pointer-events: none; } .rdo rect { fill: var(--ink); } .rdo text { fill: #fff; font: 600 14px var(--text); } .xsh { font-size: 15px; color: var(--mute); margin: 4px 0 0 !important; }
+.mvt { position: fixed; right: max(12px, env(safe-area-inset-right, 0px)); bottom: max(12px, env(safe-area-inset-bottom, 0px)); z-index: 40; display: grid; place-items: center; width: 42px; height: 42px; padding: 0; border: 1px solid var(--line); border-radius: 50%; background: rgba(255,255,255,.94); color: var(--ink); cursor: pointer; } .mvt:hover { border-color: var(--ink); } .mvt svg { width: 12px; height: 12px; }
+.mvt span { position: absolute; right: 50px; padding: 8px 11px; background: var(--ink); color: #fff; font: 600 14px/1 var(--text); white-space: nowrap; opacity: 0; pointer-events: none; transition: opacity .2s; } .mvt:hover span, .mvt:focus-visible span { opacity: 1; }
+@media (max-width: 1360px) { .mv .s-end, .mv .end { padding-bottom: 72px; } }
+@media print { .mvt, .mv-bar, .mv-bg, .mv-pulse, .mv-stream { display: none !important; } .mv-r, .mv-w { opacity: 1 !important; translate: none !important; } .mv-wipe { clip-path: none !important; } .mv-grow i { transform: none !important; } * { animation: none !important; } }
+@media (prefers-reduced-motion: reduce) { .pp:not([hidden]), .adlg[open] > .ad-in, .st-p svg { animation: none; } .mq strong { background-size: 100% .2em; } }
 </style>
 </head><body>
 <a class="skip" href="#cv">Skip to content</a>
@@ -113,7 +162,7 @@ table { border-collapse: collapse; width: 100%; max-width: 760px; font-size: 17p
 <section class="blk t" id="cv-publication" aria-labelledby="h-publication"><div class="in"><h2 id="h-publication">Submitted manuscript</h2><div><div class="pubc"><p class="ti">Karamouz, M., <b>Arvanloo, N.</b>, Kolahdouz, S., Moridi, A. (2026). Conceptual design of urban river training and water recirculation impacts on economic prosperity, social viability, and eco-solidarity.</p>
 <dl class="kv"><div><dt>Submitted to</dt><dd>Journal of Water Resources Planning and Management (ASCE)</dd></div><div><dt>Submitted on</dt><dd>9 September 2026</dd></div></dl>
 <p><b>My contribution:</b> led the hydraulic modelling and scenario evaluation, carried out the Eco-Index, uncertainty and cost–benefit analyses, wrote the full manuscript and submitted it to the journal.</p></div></div></div></section>
-<section class="blk" id="cv-interests" aria-labelledby="h-interests"><div class="in"><h2 id="h-interests">Research interests</h2><div><figure class="int"><svg class="fig" viewBox="0 0 1000 524" role="img" aria-label="Six research interests branching from one centre. Most prominent: Computational Hydraulics; 2D Flood Inundation Modelling; Machine Learning Surrogates for Hydrodynamics. Then: Uncertainty Quantification and Model Reliability; Floodplain Reconnection and Nature-Based Solutions; Urban River Management and Restoration."><path d="M500 262 C350 262 300 150 190 150" fill="none" stroke="#006D77" stroke-width="3.2"/><path d="M500 262 V62" fill="none" stroke="#006D77" stroke-width="3.2"/><path d="M500 262 C650 262 700 150 810 150" fill="none" stroke="#006D77" stroke-width="3.2"/><path d="M500 262 C350 262 300 372 190 372" fill="none" stroke="#006D77" stroke-width="1.8"/><path d="M500 262 V448" fill="none" stroke="#006D77" stroke-width="1.8"/><path d="M500 262 C650 262 700 372 810 372" fill="none" stroke="#006D77" stroke-width="1.8"/><circle cx="500" cy="262" r="84" fill="#122B39"/><text x="500" y="258" text-anchor="middle" style="fill:#fff;font-size:21px;font-weight:650">Research</text><text x="500" y="284" text-anchor="middle" style="fill:#fff;font-size:21px;font-weight:650">interests</text><circle cx="190" cy="150" r="12" fill="#006D77" stroke="#006D77" stroke-width="2.4"/><text class="big" x="190" y="96" text-anchor="middle">Computational</text><text class="big" x="190" y="124" text-anchor="middle">Hydraulics</text><circle cx="500" cy="62" r="12" fill="#006D77" stroke="#006D77" stroke-width="2.4"/><text class="big" x="500" y="36" text-anchor="middle">2D Flood Inundation Modelling</text><circle cx="810" cy="150" r="12" fill="#006D77" stroke="#006D77" stroke-width="2.4"/><text class="big" x="810" y="96" text-anchor="middle">Machine Learning Surrogates</text><text class="big" x="810" y="124" text-anchor="middle">for Hydrodynamics</text><circle cx="190" cy="372" r="9" fill="#fff" stroke="#006D77" stroke-width="2.4"/><text class="sm" x="190" y="406" text-anchor="middle">Uncertainty Quantification</text><text class="sm" x="190" y="430" text-anchor="middle">and Model Reliability</text><circle cx="500" cy="448" r="9" fill="#fff" stroke="#006D77" stroke-width="2.4"/><text class="sm" x="500" y="482" text-anchor="middle">Floodplain Reconnection</text><text class="sm" x="500" y="506" text-anchor="middle">and Nature-Based Solutions</text><circle cx="810" cy="372" r="9" fill="#fff" stroke="#006D77" stroke-width="2.4"/><text class="sm" x="810" y="406" text-anchor="middle">Urban River Management</text><text class="sm" x="810" y="430" text-anchor="middle">and Restoration</text></svg></figure><ul class="intl"><li>Computational Hydraulics</li><li>2D Flood Inundation Modelling</li><li>Machine Learning Surrogates for Hydrodynamics</li><li>Uncertainty Quantification and Model Reliability</li><li>Floodplain Reconnection and Nature-Based Solutions</li><li>Urban River Management and Restoration</li></ul></div></div></section>
+<section class="blk" id="cv-interests" aria-labelledby="h-interests"><div class="in"><h2 id="h-interests">Research interests</h2><div><figure class="int"><svg class="fig" viewBox="0 0 1000 524" role="img" aria-label="Six research interests branching from one centre. Most prominent: Computational Hydraulics; 2D Flood Inundation Modelling; Machine Learning Surrogates for Hydrodynamics. Then: Uncertainty Quantification and Model Reliability; Floodplain Reconnection and Nature-Based Solutions; Urban River Management and Restoration."><g class="br"><path d="M500 262 C350 262 300 150 190 150" fill="none" stroke="#006D77" stroke-width="3.2"/><circle cx="190" cy="150" r="12" fill="#006D77" stroke="#006D77" stroke-width="2.4"/><text class="big" x="190" y="96" text-anchor="middle">Computational</text><text class="big" x="190" y="124" text-anchor="middle">Hydraulics</text></g><g class="br"><path d="M500 262 V62" fill="none" stroke="#006D77" stroke-width="3.2"/><circle cx="500" cy="62" r="12" fill="#006D77" stroke="#006D77" stroke-width="2.4"/><text class="big" x="500" y="36" text-anchor="middle">2D Flood Inundation Modelling</text></g><g class="br"><path d="M500 262 C650 262 700 150 810 150" fill="none" stroke="#006D77" stroke-width="3.2"/><circle cx="810" cy="150" r="12" fill="#006D77" stroke="#006D77" stroke-width="2.4"/><text class="big" x="810" y="96" text-anchor="middle">Machine Learning Surrogates</text><text class="big" x="810" y="124" text-anchor="middle">for Hydrodynamics</text></g><g class="br"><path d="M500 262 C350 262 300 372 190 372" fill="none" stroke="#006D77" stroke-width="1.8"/><circle cx="190" cy="372" r="9" fill="#fff" stroke="#006D77" stroke-width="2.4"/><text class="sm" x="190" y="406" text-anchor="middle">Uncertainty Quantification</text><text class="sm" x="190" y="430" text-anchor="middle">and Model Reliability</text></g><g class="br"><path d="M500 262 V448" fill="none" stroke="#006D77" stroke-width="1.8"/><circle cx="500" cy="448" r="9" fill="#fff" stroke="#006D77" stroke-width="2.4"/><text class="sm" x="500" y="482" text-anchor="middle">Floodplain Reconnection</text><text class="sm" x="500" y="506" text-anchor="middle">and Nature-Based Solutions</text></g><g class="br"><path d="M500 262 C650 262 700 372 810 372" fill="none" stroke="#006D77" stroke-width="1.8"/><circle cx="810" cy="372" r="9" fill="#fff" stroke="#006D77" stroke-width="2.4"/><text class="sm" x="810" y="406" text-anchor="middle">Urban River Management</text><text class="sm" x="810" y="430" text-anchor="middle">and Restoration</text></g><circle cx="500" cy="262" r="84" fill="#122B39"/><text x="500" y="258" text-anchor="middle" style="fill:#fff;font-size:21px;font-weight:650">Research</text><text x="500" y="284" text-anchor="middle" style="fill:#fff;font-size:21px;font-weight:650">interests</text></svg></figure><ul class="intl"><li>Computational Hydraulics</li><li>2D Flood Inundation Modelling</li><li>Machine Learning Surrogates for Hydrodynamics</li><li>Uncertainty Quantification and Model Reliability</li><li>Floodplain Reconnection and Nature-Based Solutions</li><li>Urban River Management and Restoration</li></ul></div></div></section>
 <section class="blk t" id="cv-skills" aria-labelledby="h-skills"><div class="in"><h2 id="h-skills">Technical skills</h2><div><p class="key"><span class="st1 a"><i></i>Applied in research or modelling work</span><span class="st1 b"><i></i>Implemented in exercises</span><span class="st1 c"><i></i>Studied</span><span class="st1 d"><i></i>Reviewed in the literature</span></p><h3 class="skh">Capabilities in use</h3><div class="sk"><h4>Hydraulic and Hydrodynamic Modelling</h4><dl><div><dt><span class="st1 a"><i></i>Applied</span></dt><dd><b>HEC-RAS 1D, HEC-RAS 2D, RAS Mapper.</b> Terrain preparation, computational mesh development, breaklines, boundary conditions, Manning’s roughness mapping, inundation mapping and interpretation of hydraulic outputs</dd></div><div><dt><span class="st1 c">Complementary</span></dt><dd>HEC-HMS</dd></div></dl></div><div class="sk"><h4>GIS and Spatial Analysis</h4><dl><div><dt><span class="st1 a"><i></i>Applied</span></dt><dd><b>ArcGIS, HEC-GeoRAS.</b> River cross-section preparation</dd></div><div><dt><span class="st1 c">Complementary</span></dt><dd>Global Mapper</dd></div></dl></div><div class="sk"><h4>Uncertainty Quantification and Decision Analysis</h4><dl><div><dt><span class="st1 a"><i></i>Applied</span></dt><dd><b>Monte Carlo simulation, multi-criteria assessment</b> in master’s research</dd></div><div><dt><span class="st1 c"><i></i>Studied</span></dt><dd>Deep Ensembles, Conformal Prediction, Active Learning</dd></div></dl></div><div class="sk"><h4>Programming and Scientific Computing</h4><dl><div><dt><span class="st1">Tools</span></dt><dd><b>Python, PyTorch, MATLAB</b></dd></div><div><dt><span class="st1 c">Complementary</span></dt><dd>Vensim (system dynamics)</dd></div></dl></div><h3 class="skh">Developing for doctoral research</h3><div class="sk"><h4>Deep Learning</h4><dl><div><dt><span class="st1 b"><i></i>Implemented</span></dt><dd><b>CNN and U-Net prototypes in PyTorch,</b> with encoder–decoder structure and skip connections</dd></div><div><dt><span class="st1 c"><i></i>Studied</span></dt><dd>Artificial neural networks, raster tensor preparation, patch-based training concepts, hydrograph encoding</dd></div></dl></div><div class="sk"><h4>Machine Learning</h4><dl><div><dt><span class="st1 c"><i></i>Studied</span></dt><dd>Supervised learning, regression and classification, feature preparation, model evaluation, training, validation and testing strategies, overfitting and generalisation</dd></div></dl></div><div class="sk"><h4>Hydraulic Surrogate Modelling</h4><dl><div><dt><span class="st1 d"><i></i>Reviewed</span></dt><dd>SGUnet, DeepONet / PI-DeepONet, mSWE-GNN, GINO, multi-resolution neural operators, FloodSformer, conditional diffusion models. Comparators: LSG, PCA with a Gaussian process, Tweedie XGBoost</dd></div><div><dt><span class="st1 d"><i></i>Planned</span></dt><dd>Direct U-Net as the first surrogate for the Highwood River</dd></div></dl></div><p class="no-print" style="margin-top:12px"><a class="lnk" href="https://neginarwanlu.github.io/#architectures" data-site="research" data-hash="architectures">Compare the model families in the research proposal</a></p></div></div></section>
 <section class="blk" id="cv-teaching" aria-labelledby="h-teaching"><div class="in"><h2 id="h-teaching">Teaching</h2><div><div class="ent"><p class="per">Sep 2025 – Feb 2026</p><div><h3>Teaching Assistant</h3><p class="org">Hydrodynamics</p></div></div></div></div></section>
 <section class="blk" id="cv-honors" aria-labelledby="h-honors"><div class="in"><h2 id="h-honors">Honours</h2><div><div class="two2"><div class="hn"><b class="n">250th<span>of more than 10,000</span></b><p>National entrance examination for graduate study in civil engineering, Iran.</p></div><div class="hn"><b class="n">3rd<span>of 20</span></b><p>First-year ranking among M.Sc. students.</p></div></div></div></div></section>
@@ -149,6 +198,136 @@ table { border-collapse: collapse; width: 100%; max-width: 760px; font-size: 17p
   document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && nl.classList.contains('open')) { menu(false); nb.focus(); } });
   document.addEventListener('click', function (e) { if (!e.target.closest('.nav')) menu(false); });
   function press(list, on) { list.forEach(function (b) { b.setAttribute('aria-pressed', String(b === on)); }); }
+})();
+/* motion layer: adds entrances, moving dashes, flowing water and dynamic shapes to the finished page */
+(function () {
+  var D = document, root = D.documentElement, NS = 'http://www.w3.org/2000/svg';
+  var $$ = function (s, r) { return [].slice.call((r || D).querySelectorAll(s)); };
+  function mk(n, a, p) { var e = D.createElementNS(NS, n); for (var k in a) e.setAttribute(k, a[k]); if (p) p.appendChild(e); return e; }
+  // readout on the measured cross-sections: works with or without motion
+  $$('.xsf[data-x]').forEach(function (s) {
+    var q = s.dataset.x.split(',').map(Number), t = s.querySelector('path[stroke-width="2.2"]'); if (!t) return;
+    var pts = t.getAttribute('d').slice(1).split(' L').map(function (p) { return p.split(' ').map(Number); });
+    var g = mk('g', { 'class': 'rdo', visibility: 'hidden' }, s), l = mk('path', { stroke: 'var(--accent)', 'stroke-width': 1.4 }, g), c = mk('circle', { r: 5, fill: '#fff', stroke: 'var(--accent)', 'stroke-width': 2.6 }, g), b = mk('rect', { width: 132, height: 24, rx: 2 }, g), x = mk('text', { 'text-anchor': 'middle' }, g);
+    function at(e) {
+      var m = s.getScreenCTM(); if (!m) return; var u = (e.clientX - m.e) / m.a, i = 1;
+      u = Math.max(pts[0][0], Math.min(pts[pts.length - 1][0], u)); while (i < pts.length - 1 && pts[i][0] < u) i++;
+      var a = pts[i - 1], d = pts[i], f = d[0] === a[0] ? 0 : (u - a[0]) / (d[0] - a[0]), y = a[1] + f * (d[1] - a[1]);
+      var st = q[2] + (u - q[0]) / q[1] * (q[3] - q[2]), z = 1040 - (y - 20) / 18, bx = Math.max(q[0], Math.min(q[0] + q[1] - 132, u - 66));
+      l.setAttribute('d', 'M' + u + ' 20 V272'); c.setAttribute('cx', u); c.setAttribute('cy', y); b.setAttribute('x', bx); b.setAttribute('y', 0); x.setAttribute('x', bx + 66); x.setAttribute('y', 17);
+      x.textContent = st.toFixed(0) + ' m · ' + z.toFixed(1) + ' m'; g.setAttribute('visibility', 'visible');
+    }
+    s.addEventListener('pointermove', at); s.addEventListener('pointerdown', at); s.addEventListener('pointerleave', function () { g.setAttribute('visibility', 'hidden'); });
+  });
+  if (!window.matchMedia || matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window) || !Element.prototype.animate) return;
+  root.classList.add('mv');
+
+  // ---- 1. dashes move along their own line
+  var skip = '.mv-dash, .mv-pulse, .mv-stream, .flowdash, .flow, [pathLength], marker *';
+  $$('svg path, svg line, svg circle, svg rect, svg polyline, svg ellipse').forEach(function (e) {
+    if (e.matches(skip)) return; var c = getComputedStyle(e), a = c.strokeDasharray; if (!a || a === 'none' || c.animationName !== 'none') return;
+    var n = a.split(/[ ,]+/).map(parseFloat).filter(function (v) { return !isNaN(v); }), s = n.reduce(function (x, y) { return x + y; }, 0) * (n.length % 2 ? 2 : 1); if (!(s > 2)) return;
+    e.style.setProperty('--dl', -s + 'px'); e.style.setProperty('--dt', Math.max(.5, s / 13).toFixed(2) + 's'); e.classList.add('mv-dash');
+  });
+  $$('.rq.c, .fc.madi, .zn, .k3, .st1 i').forEach(function (e) {
+    var c = getComputedStyle(e), sd = ['Top', 'Bottom', 'Left', 'Right'], ds = sd.map(function (k) { return /dashed|dotted/.test(c['border' + k + 'Style']) && parseFloat(c['border' + k + 'Width']) > 0; });
+    if (!ds.some(Boolean)) return; if (parseFloat(c.borderRadius) >= 8 || c.borderRadius === '50%') { if (e.offsetWidth < 16 && e.offsetWidth) e.classList.add('mv-spin'); return; }
+    e.style.backgroundImage = sd.map(function (k, i) { var co = c['border' + k + 'Color']; return ds[i] ? 'linear-gradient(' + (i < 2 ? '90deg' : '180deg') + ',' + co + ' 58%,transparent 0)' : 'linear-gradient(transparent,transparent)'; }).join(','); e.classList.add('mv-bd');
+  });
+  // ---- 2. water flows in the plan drawings, signals travel along the arrows
+  function len(p) { try { return p.getTotalLength(); } catch (e) { return 0; } }
+  // three staggered streamlines, so the channel reads as moving water
+  function stream(p, w, col, gap, d, tr) {
+    var ref = p; [-1, 0, 1].forEach(function (k) { var c = mk('path', { d: d || p.getAttribute('d'), stroke: col, 'stroke-width': w, 'class': 'mv-stream', transform: (tr || '') + 'translate(0 ' + k * gap + ')' }); c.style.setProperty('--st', '5.4s'); c.style.animationDelay = -(k + 1) * .9 + 's'; ref.parentNode.insertBefore(c, ref.nextSibling); ref = c; });
+  }
+  $$('path[d^="M0 96 C 50 78"]').forEach(function (p) { if (parseFloat(p.getAttribute('stroke-width')) > 8) stream(p, 1.2, 'var(--blue2)', 3); });
+  $$('.wfi path[d^="M6 36 C"]').forEach(function (p) { stream(p, .9, '#fff', 1.9); });
+  $$('#phase-0 .pph svg path').forEach(function (p) { if (p.getAttribute('fill-opacity') === '.45') stream(p, 1, '#fff', 4, 'M0 96 C 50 78, 78 52, 124 62 S 196 98, 240 72', 'translate(20 -10) scale(2) '); });
+  function pulse(p, w, col, t, dl) {
+    var L = len(p); if (L < 10) return; var c = mk('path', { d: p.getAttribute('d'), stroke: col, 'stroke-width': w, 'class': 'mv-pulse', 'stroke-dasharray': '.1 ' + (L + 40) });
+    c.style.cssText = '--pa:' + (w) + 'px;--pb:' + (-L - w) + 'px;--pt:' + t + 's;--pd:' + dl.toFixed(2) + 's'; p.parentNode.insertBefore(c, p.nextSibling); return c;
+  }
+  $$('path[marker-end]').forEach(function (p) { if (p.closest('marker')) return; var x = parseFloat(p.getAttribute('d').slice(1)) || 0, u = p.closest('.unet'); pulse(p, u ? 7 : 6.5, 'var(--blue)', u ? 4 : 3, x / 936 * (u ? 3 : 1.8)); });
+  $$('#exp .h1 path, #exp .h2 path, #exp .h3 path').forEach(function (p) { pulse(p, 11, p.closest('.h3') ? 'var(--ink)' : 'var(--accent)', 3.4, 0); });
+  $$('.pilot .pr path').forEach(function (p) { pulse(p, 9, 'var(--blue)', 3.4, 0); });
+  $$('.br > path:first-child').forEach(function (p, i) { pulse(p, 11, 'var(--blue)', 3.6, i * .45); });
+  // ---- 3. dynamic shapes
+  $$('path[d^="M112 74 C 136 84"]').forEach(function (e) { e.classList.add('mv-lobe'); });
+  $$('path[d^="M0 66 C 50 40"]').forEach(function (e) { if (e.getAttribute('fill') !== '#9CC3BC') e.classList.add('mv-fp'); });
+  $$('#phase-6 .pph path[stroke-width="7"], #phase-7 .pph path[stroke-width="9"], .mini path[stroke-width="9"], .wfi path[stroke-width="5"]').forEach(function (e, i) { if (!/V/.test(e.getAttribute('d')) || e.classList.contains('mv-dash')) return; e.style.setProperty('--pd', -(i % 7) * .43 + 's'); e.classList.add('mv-int'); });
+  $$('#exp circle[r="8"]').forEach(function (e) { e.classList.add('mv-pop'); });
+  function wave(list, t, f) { list.forEach(function (e, i) { e.style.setProperty('--wt', t + 's'); e.style.setProperty('--pd', f(e, i).toFixed(2) + 's'); e.classList.add('mv-wave'); }); }
+  var gx = function (e) { return parseFloat(e.getAttribute('x')) || 0; };
+  $$('.unet').forEach(function (s) { wave($$('rect[stroke="#fff"]', s), 4, function (e) { return (gx(e) - 262) / 380 * 2.2; }); });
+  $$('.wfi').forEach(function (s) { wave($$('rect', s), 3, function (e) { return gx(e) / 110 * 1.5; }); });
+  $$('.mini rect').forEach(function (e, i) { wave([e], 3.6, function () { return i * .5; }); });
+  $$('#phase-3 .pph rect[width="12"]').forEach(function (e) { wave([e], 4.2, function () { return gx(e) / 640 * 2.4 + (parseFloat(e.getAttribute('y')) - 196) / 90; }); });
+  $$('#phase-4 .pph rect[width="10"]').forEach(function (e) { wave([e], 3.4, function () { return (gx(e) - 326) / 100; }); });
+  // rising water in the reconnection sketch: the river fills, overtops the lowered bank and spreads
+  $$('#phase-1 .pph svg').forEach(function (s) {
+    var w = s.querySelector('path'); if (!w || w.getAttribute('d').indexOf('M530.0 612.0') !== 0) return;
+    var d = mk('defs', {}, s), c = mk('clipPath', { id: 'mvw' }, d); mk('path', { d: 'M530 560 H992 V620 L830 624 770 618 720 606 648 604 626 606 588 652 H530 Z' }, c);
+    var g = mk('g', { 'clip-path': 'url(#mvw)' }); mk('rect', { x: 530, y: 596, width: 112, height: 60, 'class': 'mv-lv' }, g); mk('rect', { x: 642, y: 596, width: 350, height: 30, 'class': 'mv-fl' }, g); s.insertBefore(g, w.nextSibling);
+  });
+  // flow lines behind the dark sections
+  $$('.s-navy, .end').forEach(function (s) {
+    var b = mk('svg', { 'class': 'mv-bg', viewBox: '0 0 1200 600', preserveAspectRatio: 'none', 'aria-hidden': 'true' });
+    for (var i = 0; i < 9; i++) { var y = 30 + i * 68, k = 26 + (i % 3) * 14, p = mk('path', { d: 'M-20 ' + y + ' C 200 ' + (y - k) + ', 380 ' + (y + k * 1.5) + ', 620 ' + y + ' S 1020 ' + (y - k * 1.4) + ', 1220 ' + (y + k * .5), 'stroke-dasharray': '70 34' }, b); p.style.setProperty('--dl', '-104px'); p.style.setProperty('--dt', 5 + i % 4 * 1.3 + 's'); p.classList.add('mv-dash'); }
+    s.insertBefore(b, s.firstChild);
+  });
+
+  // ---- 4. drawings assemble themselves when they first come into view
+  function play(s) {
+    var el = $$('path, line, circle, rect, polyline, text, image', s).filter(function (e) { return !e.closest('defs, marker, symbol, .rdo') && !e.matches('.mv-pulse, .mv-stream, .mv-lv, .mv-fl, [pathLength]'); }), n = el.length;
+    el.forEach(function (e, i) {
+      var o = { duration: 700, delay: i / n * 900, easing: 'cubic-bezier(.3,.6,.2,1)', fill: 'backwards' }, dash = e.classList.contains('mv-dash') || (e.getAttribute('stroke-dasharray'));
+      if (e.tagName === 'path' && e.getAttribute('fill') === 'none' && !dash && e.getAttribute('stroke-width') < 7) { var L = len(e); if (L > 24) { o.duration = Math.min(1700, 500 + L * 1.6); e.animate([{ strokeDasharray: L + ' ' + L, strokeDashoffset: L }, { strokeDasharray: L + ' ' + L, strokeDashoffset: 0 }], o); return; } }
+      e.animate([{ opacity: 0 }, {}], o);
+    });
+  }
+  var live = new IntersectionObserver(function (es) { es.forEach(function (e) { e.target.classList.toggle('mv-live', e.isIntersecting); }); }, { rootMargin: '60px' });
+  $$('svg, .mv-bd').forEach(function (s) { if (!s.closest('defs')) live.observe(s); });
+  var first = new IntersectionObserver(function (es) { es.forEach(function (e) { if (!e.isIntersecting) return; first.unobserve(e.target); e.target.classList.remove('mv-w'); play(e.target); }); }, { threshold: .18 });
+  $$('.xsf, .pph svg, .exf svg, .lk2w svg, #unetx .unet, .mini, .int svg, .tlw svg, .wfi').forEach(function (s) { s.classList.add('mv-w'); first.observe(s); });
+
+  // ---- 5. text and panels rise in, pictures wipe open
+  var T = '.two > *, .mh, .eqr > *, .stl > div, .mapf, .simt, .player, .xs, .oei > div, .fold, .mq, .mqs, .rqs2 > li, .exw, .lk2w > *, .roles > li, .ev2 > *, .un, .cat, .ctr > li, .cv2, .gn, .ms > li, .jr > li, .lit > div, .facts > li, .demo,' +
+    '.blk h2, .ent, .pubc, .sk, .skh, .key, .hn, .two2 > *, .ref, .tlw h2, .end .in,' +
+    '#view-thesis .unit-head, #view-thesis .prose > *, #view-thesis .side > *, #view-thesis .statement, #view-thesis .contrib li';
+  var all = $$(T), vh = innerHeight;
+  all = all.filter(function (e) { if (e.closest('.anim') && !e.classList.contains('anim')) return false; if (e.matches('.anim')) return false; var p = e.parentElement; while (p) { if (all.indexOf(p) >= 0) return false; p = p.parentElement; } return !(e.offsetParent && e.getBoundingClientRect().top < vh * .92); });
+  function show(e) { rise.unobserve(e); e.classList.add('mv-in'); setTimeout(function () { e.classList.remove('mv-r', 'mv-in'); ['--md', '--mx', '--my'].forEach(function (k) { e.style.removeProperty(k); }); }, 1700); }
+  var rise = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) show(e.target); }); }, { rootMargin: '0px 0px -6% 0px' });
+  all.forEach(function (e) {
+    var i = [].indexOf.call(e.parentElement.children, e); e.style.setProperty('--md', Math.min(i, 5) * 90 + 'ms');
+    if (innerWidth > 960 && e.parentElement.matches('.two, .ev2, .simr, .eqr')) { e.style.setProperty('--mx', (i ? 44 : -44) + 'px'); e.style.setProperty('--my', '0'); }
+    e.classList.add('mv-r'); rise.observe(e);
+  });
+  function once(sel, a, b, th) { var o = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { o.unobserve(e.target); b(e.target); } }); }, { threshold: th || .25 }); $$(sel).forEach(function (e) { if (a) e.classList.add(a); o.observe(e); }); }
+  $$('.jp img').forEach(function (e) { e.classList.add('mv-wipe'); });
+  once('.jp', null, function (p) { var e = p.querySelector('img'); if (!e) return; e.classList.add('mv-wiped'); setTimeout(function () { e.classList.remove('mv-wipe', 'mv-wiped'); }, 1500); });
+  once('.mq', null, function (e) { e.classList.add('mv-hl'); }, .5);
+  $$('.gb li').forEach(function (e, i) { e.style.setProperty('--md', i * 160 + 'ms'); }); once('.gb li', 'mv-grow', function (e) { e.classList.add('mv-grown'); }, .4);
+  once('.nums dt, .hn .n', null, function (e) {
+    var t = e.firstChild, s = t.nodeValue, m = /\d+/.exec(s); if (!m) return; var N = +m[0], t0 = performance.now(), d = 1100;
+    (function f(n) { var k = Math.min(1, (n - t0) / d); t.nodeValue = k < 1 ? s.replace(m[0], Math.round(N * (1 - Math.pow(1 - k, 3)))) : s; if (k < 1) requestAnimationFrame(f); })(t0);
+  }, .8);
+  // reading progress under the menu
+  var nav = D.querySelector('.nav'), pb = D.createElement('span'); pb.className = 'mv-bar'; nav.appendChild(pb);
+  function prog() { var h = root.scrollHeight - innerHeight; pb.style.transform = 'scaleX(' + (h > 0 ? Math.min(1, scrollY / h) : 0) + ')'; if (scrollY >= h - 4) $$('.mv-r:not(.mv-in)').forEach(function (e) { if (e.offsetParent && e.getBoundingClientRect().top < innerHeight) show(e); }); }
+  addEventListener('scroll', prog, { passive: true }); addEventListener('resize', prog); addEventListener('hashchange', function () { requestAnimationFrame(prog); }); prog();
+
+  // ---- 6. one button stops every loop
+  var bt = D.createElement('button'), off = false; bt.type = 'button'; bt.className = 'mvt'; D.body.appendChild(bt);
+  function set(v, save) {
+    off = v; root.classList.toggle('mv-off', v); bt.setAttribute('aria-pressed', String(v)); bt.setAttribute('aria-label', v ? 'Play motion' : 'Pause motion');
+    bt.innerHTML = (v ? '<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M3 1.5 L12 7 L3 12.5 Z" fill="currentColor"/></svg>' : '<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M4 2 V12 M10 2 V12" stroke="currentColor" stroke-width="2.4"/></svg>') + '<span>' + (v ? 'Play motion' : 'Pause motion') + '</span>';
+    $$('svg').forEach(function (s) { if (s.querySelector('animateMotion')) { if (v) s.pauseAnimations(); else s.unpauseAnimations(); } });
+    var vid = D.getElementById('simvid'); if (vid) { if (v) vid.pause(); else if (save) { var p = vid.play(); if (p && p.catch) p.catch(function () {}); } }
+    if (save) try { localStorage.setItem('motion', v ? 'off' : 'on'); } catch (e) {}
+  }
+  var pref = null; try { pref = localStorage.getItem('motion'); } catch (e) {} set(pref === 'off', false);
+  bt.addEventListener('click', function () { set(!off, true); });
 })();
 </script>
 </body></html>
